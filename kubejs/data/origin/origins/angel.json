@@ -1,5 +1,6 @@
 {
     "powers": [
+        "gate:size_1_2",
         "origins:elytra",
         "gate:angel",
         "origins:like_air",

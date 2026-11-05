@@ -1,5 +1,6 @@
 {
     "powers": [
+        "gate:size_1_1",
         "gate:blessing",
         "origins:sprint_jump",
         "origins:like_air",

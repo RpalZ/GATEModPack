@@ -113,7 +113,7 @@
 	fast-run_control = "Auto"
 	#Control of Crawl
 	#Allowed Values: PressKey, Toggle
-	crawl_control = "PressKey"
+	crawl_control = "Toggle"
 	#Control of Flipping
 	#Allowed Values: PressRightAndLeft, TapMovementAndJump, PressFlippingKey
 	flip_control = "TapMovementAndJump"

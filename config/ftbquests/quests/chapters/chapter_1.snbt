@@ -1,8 +1,9 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "square"
 	filename: "chapter_1"
 	group: "512657B907DC593B"
+	icon: "ae2:controller"
 	id: "2DE047DB37981E79"
 	order_index: 0
 	quest_links: [ ]
@@ -15,7 +16,8 @@
 			]
 			entity_vis_size: 1.0f
 			id: "72DE04CAE8F6BF13"
-			size: 1.5d
+			shape: "octagon"
+			size: 2.5d
 			subtitle: "Welcome"
 			tasks: [{
 				icon: {
@@ -61,7 +63,8 @@
 					type: "item"
 				}
 			]
-			size: 1.5d
+			shape: "diamond"
+			size: 2.0d
 			tasks: [{
 				id: "2B014C89CBD3FE3C"
 				item: "tacz:gun_smith_table"
@@ -82,6 +85,7 @@
 				item: "minecraft:glass"
 				type: "item"
 			}]
+			shape: "diamond"
 			size: 1.5d
 			tasks: [
 				{
@@ -116,6 +120,7 @@
 			description: ["&6&6Make your weapons look &oCOOL&r&6 by putting &ocool&r&6 things on it.&r&r&r&r"]
 			entity_vis_size: 1.0f
 			id: "13E2E4C2C47A6F5E"
+			shape: "diamond"
 			size: 1.5d
 			tasks: [{
 				id: "353E0AA7FEC28C55"
@@ -153,7 +158,8 @@
 				item: "superbwarfare:rpg_blueprint"
 				type: "item"
 			}]
-			size: 1.5d
+			shape: "octagon"
+			size: 2.0d
 			tasks: [{
 				consume_items: true
 				count: 512L
@@ -174,6 +180,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "diamond"
 			size: 1.5d
 			tasks: [{
 				id: "027136097D8D6DE8"
@@ -193,6 +200,7 @@
 				type: "xp"
 				xp: 500
 			}]
+			shape: "diamond"
 			size: 1.5d
 			tasks: [{
 				id: "24B2FCF6548FB1D0"
@@ -215,6 +223,7 @@
 			description: ["&9Cant hurt to bring a nade or two&r"]
 			entity_vis_size: 1.0f
 			id: "2E7D488619B1E9F8"
+			shape: "diamond"
 			size: 1.5d
 			tasks: [{
 				id: "07663F72FD168110"
@@ -234,7 +243,8 @@
 				item: "superbwarfare:detonator"
 				type: "item"
 			}]
-			size: 1.5d
+			shape: "octagon"
+			size: 2.0d
 			tasks: [{
 				id: "05A125E3CA305E7E"
 				item: {
@@ -259,7 +269,8 @@
 				item: "superbwarfare:large_motor"
 				type: "item"
 			}]
-			size: 1.5d
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "7A7DF59B0D32BECE"
 				item: "superbwarfare:vehicle_assembling_table"
@@ -335,7 +346,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "2FF6D88CF1FC6B0A"
-				item: "superbwarfare:small_shell"
+				item: "superbwarfare:small_shell_ap"
 				type: "item"
 			}]
 			x: 18.5d
@@ -389,7 +400,8 @@
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
+			shape: "octagon"
+			size: 2.0d
 			tasks: [{
 				id: "52BF04E3E2C9F74F"
 				item: "superbwarfare:medium_rocket_cm"
@@ -460,7 +472,8 @@
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
+			shape: "octagon"
+			size: 2.0d
 			tasks: [{
 				id: "4ACDFF090621E267"
 				item: "superbwarfare:small_rocket"
@@ -479,7 +492,8 @@
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "09E2615B0A771789"
 				item: "mekanismgenerators:heat_generator"
@@ -498,6 +512,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
 				id: "5536A85CDD366435"
@@ -517,6 +532,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
 				id: "451BD8C485A37459"
@@ -536,7 +552,8 @@
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
+			shape: "octagon"
+			size: 2.0d
 			tasks: [{
 				id: "17C916896E7AACE9"
 				item: "mekanismgenerators:gas_burning_generator"
@@ -555,7 +572,8 @@
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
+			shape: "circle"
+			size: 2.0d
 			tasks: [{
 				id: "44B2618A9DF4A212"
 				item: "powah:book"
@@ -575,6 +593,7 @@
 				type: "xp"
 				xp: 500
 			}]
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
 				id: "37016DB59080F15B"
@@ -594,6 +613,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [
 				{
@@ -654,6 +674,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
 				id: "2AB6122E4CC662D6"
@@ -672,7 +693,8 @@
 			description: ["&9The Ultimate Techarmor. Makes you almost invincible!&r"]
 			entity_vis_size: 1.0f
 			id: "459947473ACE913E"
-			size: 1.5d
+			shape: "octagon"
+			size: 2.0d
 			tasks: [
 				{
 					id: "155CCACCEDFAFC0C"
@@ -709,7 +731,8 @@
 			description: ["&6With all the constant demand for resources, logistics become a massive hurdle. Thats why automation should be your best friend!&r"]
 			entity_vis_size: 1.0f
 			id: "451EC034EB67335B"
-			size: 1.5d
+			shape: "circle"
+			size: 2.0d
 			tasks: [{
 				id: "56E96952A8C8FDBD"
 				title: "Logistics !01"
@@ -728,6 +751,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "58AB933B576D63BE"
@@ -742,6 +766,7 @@
 			description: ["&6Dig down the meteorite and mine the mysterious block in the middle!&r"]
 			entity_vis_size: 1.0f
 			id: "6BAE5095065CF278"
+			shape: "circle"
 			size: 1.5d
 			tasks: [
 				{
@@ -785,6 +810,7 @@
 					xp: 500
 				}
 			]
+			shape: "circle"
 			size: 1.5d
 			tasks: [
 				{
@@ -811,6 +837,7 @@
 				type: "xp"
 				xp: 500
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [
 				{
@@ -845,7 +872,8 @@
 					type: "item"
 				}
 			]
-			size: 1.5d
+			shape: "circle"
+			size: 2.0d
 			tasks: [{
 				id: "030735531EB9B743"
 				item: "ae2:controller"
@@ -864,6 +892,7 @@
 				type: "xp"
 				xp: 500
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "0FBCBDA130A87138"
@@ -878,6 +907,7 @@
 			description: ["&6Do note it doesnt matter how you wire them up in ae2. As long as it is connected, it is part of your system! However, do be mindful of how many channels you are taking up though! Thats basic bandwidth knowledge!&r"]
 			entity_vis_size: 1.0f
 			id: "6FB5FB3E2F3AFC27"
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "3EB7D299B2664B8A"
@@ -898,6 +928,7 @@
 				item: "ae2:fluix_covered_dense_cable"
 				type: "item"
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "22E0FBAE83E15CA9"
@@ -917,6 +948,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "2DB7CCD778E6A6D6"
@@ -936,6 +968,7 @@
 				type: "xp"
 				xp: 500
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "6E0BFA9201C5C3EC"
@@ -955,7 +988,8 @@
 				type: "xp"
 				xp: 5000
 			}]
-			size: 1.5d
+			shape: "octagon"
+			size: 2.25d
 			tasks: [
 				{
 					id: "2F7050F0EB61E784"
@@ -997,6 +1031,7 @@
 				type: "xp"
 				xp: 500
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [
 				{
@@ -1033,6 +1068,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "345E06EBFE650BAD"
@@ -1052,7 +1088,8 @@
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
+			shape: "octagon"
+			size: 2.0d
 			tasks: [{
 				id: "13232DE0CEFBA885"
 				item: { Count: 61, id: "packagedauto:recipe_holder" }
@@ -1071,6 +1108,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "4D3B3CD4EB2BA311"
@@ -1081,5 +1119,5 @@
 			y: -13.0d
 		}
 	]
-	title: "Chapter I"
+	title: "&b&lChapter I&r"
 }

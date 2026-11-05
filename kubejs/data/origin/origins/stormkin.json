@@ -1,5 +1,7 @@
 {
     "powers": [
+        "gate:size_0_5",
+        "gate:stormkin_agility",
         "gate:thunderstruck",
         "origins:unwieldy",
         "origins:like_air",

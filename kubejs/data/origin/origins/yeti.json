@@ -1,5 +1,6 @@
 {
     "powers": [
+       "gate:size_1_3",
        "origins:strong_arms",
        "origins:natural_armor",
        "origins:hunger_over_time",

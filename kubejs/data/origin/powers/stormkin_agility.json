@@ -1,0 +1,33 @@
+{
+  "type": "origins:multiple",
+  "speed": {
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 1,
+    "max_stacks": 1,
+    "duration_per_stack": 100,
+    "effect": {
+      "effect": "minecraft:speed",
+      "duration": -1,
+      "amplifier": 4,
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": false
+    }
+  },
+  "jump": {
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 1,
+    "max_stacks": 1,
+    "duration_per_stack": 100,
+    "effect": {
+      "effect": "minecraft:jump_boost",
+      "duration": -1,
+      "amplifier": 4,
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": false
+    }
+  },
+  "name": "Tempest Agility",
+  "description": "Your storm-born speed and jumping power compensate for your tiny stature."
+}

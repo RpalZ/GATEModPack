@@ -48,7 +48,7 @@ PlayerEvents.tick((event) => {
   }
 
   if (activated) {
-    const playerUuid = player.uuid.toString();
+    let playerUuid = player.uuid.toString();
     if (activeStormkinDashes.has(playerUuid)) {
       server.runCommandSilent(
         `resource set ${player.username} gate:dashstorm_trigger 0`,

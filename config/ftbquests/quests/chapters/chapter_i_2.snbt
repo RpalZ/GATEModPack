@@ -1489,7 +1489,7 @@
 			entity_vis_size: 1.0f
 			id: "79F4974E23BC93AA"
 			rewards: [{
-				auto: "enabled"
+				auto: "disabled"
 				id: "54817231C4FAF88E"
 				item: {
 					Count: 1

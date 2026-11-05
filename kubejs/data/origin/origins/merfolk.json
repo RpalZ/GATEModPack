@@ -1,5 +1,6 @@
 {
     "powers": [
+        "gate:size_1_1",
         "origins:unwieldy",
         "origins:aquatic",
         "origins:aqua_affinity",

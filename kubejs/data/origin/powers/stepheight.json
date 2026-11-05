@@ -1,6 +1,11 @@
 {
-    "type": "origins:step",
-    "step_height": 1.0,
+    "type": "origins:attribute",
     "name": "Greater Step Height",
-    "description": "You can step up full blocks."
+    "description": "You can step one block higher than normal.",
+    "modifier": {
+        "name": "Enderian step height bonus",
+        "attribute": "forge:step_height_addition",
+        "value": 1.0,
+        "operation": "addition"
+    }
 }

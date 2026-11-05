@@ -96,7 +96,8 @@
       "origins:fire_immunity": true,
       "origins:elytra": true,
       "origins:throw_ender_pearl": true,
-      "origins:fresh_air": true
+      "origins:fresh_air": true,
+      "gate:size_1": true
     },
     "origin:vampire": {
       "enabled": true,
@@ -111,7 +112,8 @@
       "gate:bb": true,
       "gate:vampburn": true,
       "gate:bloodmoon": true,
-      "gate:nightvision": true
+      "gate:nightvision": true,
+      "gate:size_1": true
     },
     "origincustom:human": {
       "enabled": true,
@@ -135,7 +137,8 @@
       "origins:fresh_air": true
     },
     "gate:human": {
-      "enabled": true
+      "enabled": true,
+      "gate:size_1": true
     },
     "gate:vampire": {
       "enabled": true,
@@ -146,7 +149,8 @@
       "gate:bb": true,
       "gate:vampburn": true,
       "gate:bloodmoon": true,
-      "gate:nightvision": true
+      "gate:nightvision": true,
+      "gate:size_1": true
     },
     "origin:elf": {
       "enabled": true,
@@ -160,7 +164,9 @@
       "gate:poisonimmune": true,
       "gate:spellcooldownreduction": true,
       "gate:invisibility": true,
-      "gate:elfhp": true
+      "gate:elfhp": true,
+      "gate:size_1_2": true,
+      "gate:size_1_1": true
     },
     "gate:elf": {
       "enabled": true,
@@ -174,7 +180,9 @@
       "gate:poisonimmune": true,
       "gate:spellcooldownreduction": true,
       "gate:invisibility": true,
-      "gate:elfhp": true
+      "gate:elfhp": true,
+      "gate:size_1_2": true,
+      "gate:size_1_1": true
     },
     "gate:orc": {
       "enabled": true,
@@ -184,7 +192,9 @@
       "origins:more_exhaustion": true,
       "gate:strength": true,
       "gate:orchp": true,
-      "gate:bruteforce": true
+      "gate:bruteforce": true,
+      "gate:size_1_2": true,
+      "gate:size_1_1": true
     },
     "origin:orc": {
       "enabled": true,
@@ -194,7 +204,9 @@
       "origins:more_exhaustion": true,
       "gate:strength": true,
       "gate:orchp": true,
-      "gate:bruteforce": true
+      "gate:bruteforce": true,
+      "gate:size_1_2": true,
+      "gate:size_1_1": true
     },
     "origin:angel": {
       "enabled": true,
@@ -209,7 +221,9 @@
       "origins:fresh_air": true,
       "origins:fall_immunity": true,
       "gate:regen": true,
-      "gate:angelwings": true
+      "gate:angelwings": true,
+      "gate:size_0_8": true,
+      "gate:size_1_2": true
     },
     "gate:merfolk": {
       "enabled": true,
@@ -223,7 +237,9 @@
       "gate:waterbreath": true,
       "gate:fishterian": true,
       "gate:spellcooldownreduction": true,
-      "gate:aquaticbuffs": true
+      "gate:aquaticbuffs": true,
+      "gate:size_1_2": true,
+      "gate:size_1_1": true
     },
     "gate:yeti": {
       "enabled": true,
@@ -235,7 +251,9 @@
       "gate:ice": true,
       "origins:more_exhaustion": true,
       "gate:yetirage": true,
-      "gate:yetihp": true
+      "gate:yetihp": true,
+      "gate:size_2": true,
+      "gate:size_1_3": true
     },
     "gate:dragonborne": {
       "enabled": true,
@@ -250,7 +268,9 @@
       "origins:launch_into_air": true,
       "gate:royalscales": true,
       "gate:enderhp": true,
-      "gate:orchp": true
+      "gate:orchp": true,
+      "gate:size_1_5": true,
+      "gate:size_1_2": true
     },
     "origin:merfolk": {
       "enabled": true,
@@ -264,7 +284,9 @@
       "gate:waterbreath": true,
       "gate:fishterian": true,
       "gate:spellcooldownreduction": true,
-      "gate:aquaticbuffs": true
+      "gate:aquaticbuffs": true,
+      "gate:size_1_2": true,
+      "gate:size_1_1": true
     },
     "origin:yeti": {
       "enabled": true,
@@ -276,7 +298,9 @@
       "gate:ice": true,
       "origins:more_exhaustion": true,
       "gate:yetirage": true,
-      "gate:yetihp": true
+      "gate:yetihp": true,
+      "gate:size_2": true,
+      "gate:size_1_3": true
     },
     "origin:dragonborne": {
       "enabled": true,
@@ -291,7 +315,9 @@
       "origins:launch_into_air": true,
       "gate:royalscales": true,
       "gate:enderhp": true,
-      "gate:orchp": true
+      "gate:orchp": true,
+      "gate:size_1_5": true,
+      "gate:size_1_2": true
     },
     "gate:enderian": {
       "enabled": true,
@@ -302,7 +328,10 @@
       "origins:water_vulnerability": true,
       "origins:shulker_inventory": true,
       "origins:claustrophobia": true,
-      "gate:enderhp": true
+      "gate:enderhp": true,
+      "gate:size_2_5": true,
+      "gate:size_1_5": true,
+      "gate:stepheight": true
     },
     "origin:enderian": {
       "enabled": true,
@@ -313,7 +342,10 @@
       "origins:water_vulnerability": true,
       "origins:shulker_inventory": true,
       "origins:claustrophobia": true,
-      "gate:enderhp": true
+      "gate:enderhp": true,
+      "gate:size_2_5": true,
+      "gate:size_1_5": true,
+      "gate:stepheight": true
     },
     "gate:angel": {
       "enabled": true,
@@ -328,7 +360,9 @@
       "origins:fresh_air": true,
       "origins:fall_immunity": true,
       "gate:regen": true,
-      "gate:angelwings": true
+      "gate:angelwings": true,
+      "gate:size_0_8": true,
+      "gate:size_1_2": true
     },
     "origin:stormkin": {
       "enabled": true,
@@ -341,7 +375,9 @@
       "origins:fragile": true,
       "origins:strong_arms_break_speed": true,
       "gate:haste": true,
-      "gate:dashstorm": true
+      "gate:dashstorm": true,
+      "gate:size_0_5": true,
+      "gate:stormkin_agility": true
     },
     "gate:stormkin": {
       "enabled": true,
@@ -354,7 +390,9 @@
       "origins:fragile": true,
       "origins:strong_arms_break_speed": true,
       "gate:haste": true,
-      "gate:dashstorm": true
+      "gate:dashstorm": true,
+      "gate:size_0_5": true,
+      "gate:stormkin_agility": true
     }
   }
 }

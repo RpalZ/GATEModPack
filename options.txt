@@ -372,9 +372,11 @@ key_key.ftbchunks.minimap.zoomOut:key.keyboard.minus
 key_key.ftbchunks.add_waypoint:key.keyboard.unknown
 key_key.ftbchunks.waypoint_manager:key.keyboard.unknown
 key_key.ftbquests.quests:key.keyboard.unknown
+key_key.crawlondemand.toggle_crawl:key.keyboard.c
+key_key.crawlondemand.crawl:key.keyboard.apostrophe:ALT
+key_key.inventorysorter.sort:key.mouse.middle
 key_key.inventorysorter.itemout:key.mouse.102
 key_key.inventorysorter.itemin:key.mouse.100
-key_key.inventorysorter.sort:key.mouse.middle
 key_key.tacz.inspect.desc:key.keyboard.j
 key_key.tacz.reload.desc:key.keyboard.r
 key_key.tacz.shoot.desc:key.mouse.left

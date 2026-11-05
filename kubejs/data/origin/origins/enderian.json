@@ -1,5 +1,6 @@
 {
     "powers": [
+        "gate:size_1_5",
         "gate:enderian",
         "gate:enderhp",
         "origins:extra_reach",

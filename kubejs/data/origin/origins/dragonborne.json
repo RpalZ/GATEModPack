@@ -1,5 +1,6 @@
 {
     "powers": [
+        "gate:size_1_2",
         "origins:strong_arms",
         "origins:natural_armor",
         "gate:fire",

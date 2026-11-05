@@ -57,8 +57,10 @@
 							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:umbrella)"
 						}
 					}
+					match_nbt: false
 					title: "Any #curios:umbrella"
 					type: "item"
+					weak_nbt_match: true
 				}
 			]
 			x: -1.0d

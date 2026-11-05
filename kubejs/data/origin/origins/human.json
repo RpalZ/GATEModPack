@@ -1,5 +1,7 @@
 {
-    
+    "powers": [
+        "gate:size_1"
+    ],
     "icon": "minecraft:grass",
     "order": 1,
     "impact": 1,
