@@ -237,3 +237,11 @@ test("no two quests overlap in the race chapters", () => {
   for (const r of RACES) { const l = quests.filter((q) => q.chapter === r);
     l.forEach((a, i) => l.slice(i + 1).forEach((b) => assert.ok(Math.hypot(parseFloat(a.x) - parseFloat(b.x), parseFloat(a.y) - parseFloat(b.y)) >= 1.75, `${r}: ${a.title ?? a.id} and ${b.title ?? b.id}`))); }
 });
+
+// ---- the GATE / GUNS / MAGIC letters in the main chapters are Raya's title art
+for (const [file, block, n] of [["chapter_i_2", "cataclysm:block/frosted_stone_bricks", 51], ["chapter_ii", "create:block/palettes/stone_types/brick/crimsite_cut_brick", 58], ["chapter_iii", "cataclysm:block/enderite_block", 68]])
+  test(`title art in ${file} is complete`, () => assert.equal(read(`config/ftbquests/quests/chapters/${file}.snbt`).split(`image: "${block}"`).length - 1, n));
+test("every questbook picture exists", () => {
+  for (const f of fs.readdirSync("config/ftbquests/quests/chapters")) for (const m of read("config/ftbquests/quests/chapters/" + f).matchAll(/image: "gate:([^"]+)"/g))
+    { assert.ok(fs.existsSync("kubejs/assets/gate/" + m[1]), f + ": " + m[1]); assert.equal(m[1], m[1].toLowerCase(), "Minecraft needs lowercase file names"); }
+});

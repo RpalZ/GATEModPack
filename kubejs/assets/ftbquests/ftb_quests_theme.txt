@@ -84,4 +84,4 @@ background: gate:textures/quests/background.png; color=#F0E19292; tile_size=128
 
 // Black Market
 [4EDB040F6439965B]
-background: gate:textures/quests/background.png; color=#F0ACE1BE; tile_size=128
+background: gate:textures/quests/background.png; color=#F0D8A8A8; tile_size=128

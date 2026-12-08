@@ -173,3 +173,18 @@ node --test kubejs/tests/pack.test.mjs
 Two traps found while building this:
 - **Never use Forge's mob spawn events (`MobSpawnEvent`) in a script.** They also run while land is being generated, where a script can freeze the whole game.
 - **Chunks load before the mobs inside them.** Clearing the hall too early left old leaders next to new ones.
+
+## How the questbook looks
+
+- **Race pages:** own color, banner, emblem, and a STORY and a MAGIC (or SUPPLIES) panel.
+- **Main chapters:** every boss and story step has a round medallion with its name. The order of the quests, what they ask for and what they give did not change. **The GATE / GUNS / MAGIC letters are Raya's title art: leave them alone.** An automatic test counts their blocks.
+- **Technology:** five panels (guns, vehicles, armor, power, automation) around the first quest. **Magic:** Iron's Spellbooks on the left, Ars Nouveau on the right. **Black Market:** one panel per shop, one row per rarity.
+- **Text:** the main, ???, technology, magic and market pages are written in Raya's voice (`brain/voice.md` in Automata): plain, short, dry.
+
+Changing things:
+
+- Names and prices drawn on the medallions and shop panels are **part of the pictures** (`kubejs/assets/gate/textures/quests/`). Change a price in a quest and the picture must be redone.
+- Picture file names must be lowercase, or the game shows pink squares.
+- Pictures are drawn at 6/7 size, so their width and height in the chapter files are multiplied by 7/6.
+- `autofocus_id` in a chapter file is the quest the page opens on. Do not use the Black Market's main quest: the mouse lands on it and all 65 lines light up.
+- Page colors: `kubejs/assets/ftbquests/ftb_quests_theme.txt`.

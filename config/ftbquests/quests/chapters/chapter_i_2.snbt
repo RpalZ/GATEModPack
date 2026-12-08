@@ -1,4 +1,5 @@
 {
+	autofocus_id: "79F4974E23BC93AA"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_i_2"
@@ -6,567 +7,194 @@
 	id: "6CB996386DE98E97"
 	images: [
 		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_main1.png"
+			order: -1
 			rotation: 0.0d
-			width: 2.0d
-			x: 22.5d
-			y: 3.25d
+			width: 18.667d
+			x: 9.75d
+			y: -10.75d
 		}
 		{
-			color: 16731978
-			height: 4.5d
-			image: "block_factorys_bosses:textures/particle/ring_5.png"
+			alpha: 255
+			height: 21.0d
+			image: "gate:textures/quests/m1over_m.png"
+			order: -5
 			rotation: 0.0d
-			width: 4.5d
-			x: 31.5d
-			y: 0.0d
+			width: 31.5d
+			x: 9.75d
+			y: 2.25d
 		}
 		{
-			alpha: 200
-			height: 6.0d
-			image: "undergarden:block/undergarden_portal"
+			alpha: 255
+			height: 11.667d
+			image: "gate:textures/quests/m1opt_m.png"
+			order: -5
 			rotation: 0.0d
-			width: 4.0d
-			x: 11.0d
-			y: 4.5d
+			width: 8.167d
+			x: 27.5d
+			y: -1.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 11.083d
+			image: "gate:textures/quests/m1under_m.png"
+			order: -5
 			rotation: 0.0d
-			width: 2.0d
-			x: 13.544217687074834d
-			y: 6.276190476190486d
+			width: 31.5d
+			x: 9.75d
+			y: 17.0d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 11.667d
+			image: "gate:textures/quests/m1tips_m.png"
+			order: -5
 			rotation: 0.0d
-			width: 2.0d
-			x: 13.540476190476177d
-			y: 7.888095238095225d
+			width: 22.167d
+			x: 42.5d
+			y: -1.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_46b9.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 10.15952380952379d
-			y: 7.911904761904751d
+			width: 7.0d
+			x: 0.0d
+			y: -0.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_79f4.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 11.826190476190462d
-			y: 7.911904761904751d
+			width: 7.0d
+			x: 6.5d
+			y: -0.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_6983.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 13.537074829931946d
-			y: 4.602380952380926d
+			width: 7.0d
+			x: 13.0d
+			y: -0.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_083c.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 13.53707482993196d
-			y: 2.990136054421747d
+			width: 7.0d
+			x: 19.5d
+			y: -0.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
-			order: 200
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_4ab1.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 13.528911564625844d
-			y: 1.3207482993197104d
+			width: 7.0d
+			x: 27.5d
+			y: -0.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_60b6.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 11.814625850340136d
-			y: 1.3207482993197104d
+			width: 7.0d
+			x: 19.5d
+			y: 7.25d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_6f83.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 10.15748299319727d
-			y: 1.3493197278911424d
+			width: 7.0d
+			x: 13.0d
+			y: 7.25d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_65cb.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 8.471768707482987d
-			y: 1.3493197278911424d
+			width: 7.0d
+			x: 6.5d
+			y: 7.25d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_05d4.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 8.471768707482987d
-			y: 3.0064625850340008d
+			width: 7.0d
+			x: 0.0d
+			y: 5.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_5007.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 8.471768707482987d
-			y: 4.663605442176859d
+			width: 7.0d
+			x: 0.0d
+			y: 17.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_4ff6.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 8.471768707482987d
-			y: 6.349319727891142d
+			width: 7.0d
+			x: 6.5d
+			y: 17.75d
 		}
 		{
-			alpha: 200
-			height: 2.0d
-			image: "minecraft:block/stone_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_3578.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 8.471768707482987d
-			y: 7.949319727891144d
+			width: 7.0d
+			x: 13.0d
+			y: 17.75d
 		}
 		{
-			height: 2.0d
-			image: "minecraft:item/crossbow_pulling_2"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_11eb.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: -7.75d
-			y: -1.0d
+			width: 7.0d
+			x: 19.5d
+			y: 17.75d
 		}
 		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main1_3c65.png"
+			order: -3
 			rotation: 0.0d
-			width: 2.0d
-			x: 14.0d
-			y: -6.5d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.292857142857166d
-			y: -6.527551020408161d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.578571428571443d
-			y: -6.527551020408161d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: -6.5d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.030952380952392d
-			y: -4.837074829931964d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.702380952380956d
-			y: -4.884693877551001d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: -3.25d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.2833333333333385d
-			y: -3.22755102040815d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.3309523809523895d
-			y: -4.856122448979562d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.3595238095238145d
-			y: -6.4846938775509955d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.352380952380962d
-			y: -4.84183673469385d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.68571428571429d
-			y: -8.222789115646233d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/cracked_deepslate_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.019047619047626d
-			y: -8.175170068027185d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_silver"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.7142857142857224d
-			y: 4.998129251700725d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_electric"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.3214285714285765d
-			y: 6.748129251700725d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_red"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.3214285714285765d
-			y: 3.2481292517007248d
-		}
-		{
-			height: 1.0d
-			image: "iceandfire:block/dragonscale_silver"
-			rotation: 0.0d
-			width: 1.0d
-			x: 1.5493197278912163d
-			y: 5.607653061224646d
-		}
-		{
-			height: 1.0d
-			image: "mowziesmobs:item/umvuthana_mask_fury_icon"
-			order: 434
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.0d
-			y: 4.0d
-		}
-		{
-			height: 1.0d
-			image: "mowziesmobs:item/umvuthana_mask_misery_icon"
-			rotation: 0.0d
-			width: 1.0d
-			x: -4.25d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -7.0d
-			y: 9.0d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: -3.75d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.75d
-			y: -2.0d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: -2.0d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: -2.0d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: -0.25d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: -0.25d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.5d
-			y: -0.25d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: 8.5d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: 6.75d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.75d
-			y: 8.5d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.75d
-			y: 6.75d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.0d
-			y: 10.5d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -4.227551020408136d
-			y: 13.975850340136056d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -2.5942176870747957d
-			y: 13.982312925170092d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -0.9085034013605124d
-			y: 13.982312925170092d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -4.222789115646229d
-			y: 15.610884353741518d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -2.561564625850309d
-			y: 15.60680272108847d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -0.8880952380952039d
-			y: 15.60680272108847d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -4.2248299319727565d
-			y: 17.270068027210918d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.898299319727855d
-			y: 17.290476190476227d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/powder_snow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -2.5921768707482684d
-			y: 17.29047619047622d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:textures/particle/kraken_stun_star1.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.75d
-			y: 16.75d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:textures/particle/kraken_stun_star1.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.0d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:textures/particle/kraken_stun_star1.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 11.25d
-			y: 14.0d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -6.971428571428568d
-			y: 5.602040816326536d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.471428571428568d
-			y: 5.602040816326536d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.861564625850299d
-			y: 5.586734693877574d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.8411564625849977d
-			y: 3.9744897959183874d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.494217687074794d
-			y: 3.9744897959183874d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -6.9840136054421365d
-			y: 3.9744897959183874d
+			width: 7.0d
+			x: 27.5d
+			y: 19.25d
 		}
 		{
 			height: 2.0d
@@ -976,518 +604,42 @@
 			x: 56.25d
 			y: 13.75d
 		}
-		{
-			color: 8584976
-			height: 4.0d
-			image: "block_factorys_bosses:textures/particle/yeti/circle_3.png"
-			rotation: 0.0d
-			width: 4.0d
-			x: -0.5d
-			y: -5.0d
-		}
-		{
-			color: 5635925
-			height: 2.0d
-			image: "ftbquests:textures/gui/arrow_expanded.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: -0.5894557823129105d
-			y: -7.774659863945551d
-		}
-		{
-			color: 16731978
-			height: 2.0d
-			image: "ftbquests:textures/gui/arrow_right.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 34.49387755102043d
-			y: -0.08418367346936151d
-		}
-		{
-			height: 1.0d
-			image: "mowziesmobs:item/umvuthana_mask_misery_icon"
-			rotation: 0.0d
-			width: 1.0d
-			x: -4.0d
-			y: 4.0d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_electric"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 6.75d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_electric"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.7142857142857224d
-			y: 6.748129251700725d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_silver"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 5.0d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_silver"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.3214285714285765d
-			y: 4.998129251700725d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_red"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 3.25d
-		}
-		{
-			height: 2.0d
-			image: "iceandfire:block/dragonscale_red"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.7142857142857224d
-			y: 3.2481292517007248d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.25d
-			y: 9.0d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.5d
-			y: 9.0d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.25d
-			y: 7.25d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -7.0d
-			y: 7.25d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.5d
-			y: 7.25d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.25d
-			y: 10.75d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.5d
-			y: 10.75d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -7.0d
-			y: 10.75d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.25d
-			y: 12.5d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.5d
-			y: 12.5d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/prismarine_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.25d
-			y: 14.25d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:textures/particle/kraken_stun_star1.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.5d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -7.0d
-			y: 2.25d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -5.5d
-			y: 2.25d
-		}
-		{
-			height: 2.0d
-			image: "farmersdelight:block/acacia_cabinet_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.7857142857142847d
-			y: 2.2838435374149952d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: 8.5d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: 6.75d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: 5.0d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: 3.25d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: 1.5d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: 1.5d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: 3.25d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.5d
-			y: -2.0d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.75d
-			y: 5.0d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.75d
-			y: 3.25d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.75d
-			y: -3.75d
-		}
-		{
-			height: 2.0d
-			image: "undergarden:block/cracked_depthrock_bricks"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: -3.75d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: 4.75d
-			y: 10.5d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: 1.25d
-			y: 10.5d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.0d
-			y: 12.25d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: 1.25d
-			y: 12.25d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.0d
-			y: 8.75d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: 4.75d
-			y: 8.75d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: -0.5d
-			y: 12.25d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: 1.25d
-			y: 14.0d
-		}
-		{
-			height: 2.0d
-			image: "alexsmobs:block/sand_circle"
-			rotation: 0.0d
-			width: 2.0d
-			x: -0.5d
-			y: 14.0d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 24.25d
-			y: 3.25d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 26.0d
-			y: 3.25d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 27.75d
-			y: 3.25d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 24.25d
-			y: 5.0d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 22.5d
-			y: 5.0d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 22.5d
-			y: 1.5d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.75d
-			y: 1.5d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 24.25d
-			y: 1.5d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 26.0d
-			y: 1.5d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 27.75d
-			y: 1.5d
-		}
-		{
-			alpha: 200
-			height: 2.0d
-			image: "emi_loot:textures/gui/wither.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 26.0d
-			y: 5.0d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:item/crossbow_pulling_2"
-			rotation: 0.0d
-			width: 2.0d
-			x: -6.0d
-			y: -3.25d
-		}
 	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&8&6For generations, the world was torn by the Great War. But then, from the Void, a mindless horror emerged. An anomaly dubbed 'the Warden' brought forth a Miasma that threatens to consume us all.&r"
-				"&r"
-				"&o&6Forced to unite against this threat, the ruling factions signed the Pact of the Gate. The United Council tasks you, an Envoy of this fragile truce, to master the foundational mechanics and magics scattered across the horizon. Push back the Miasma, and search for clues in its wake.&r&r"
+				"&6So the ten races fought the Great War for generations. Then this thing came out of the Void. Everyone calls it the Warden, and it brought the Miasma with it, which is basically eating the world.&r"
 				""
-				"&4&o\"The Void spawn is mindless, but the Miasma is relentless. The Pact is our only shield.\"&r&r"
+				"&6Nobody could stop it alone, so they signed the Pact of the Gate. You're the envoy now. Learn how things work here, push the Miasma back and look for clues.&r"
+				""
+				"&4&o\"The Warden doesn't think, it just keeps coming. The Pact is all we have, right?\"&r&r"
 			]
 			entity_vis_size: 1.0f
 			icon: "iceandfire:dread_portal"
 			id: "46B96E1D0D8B7BCA"
 			shape: "hexagon"
-			size: 3.0d
+			size: 2.75d
 			tasks: [{
 				id: "11A022A00DBEAE16"
 				title: "The Great War"
 				type: "checkmark"
 			}]
-			x: -0.5d
-			y: -5.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["46B96E1D0D8B7BCA"]
 			description: [
-				"&6&oIf we are to stand against what waits beyond the Gate, strength cannot be borrowed forever. Each warrior must prove they can carry their own weight so the whole can endure as one. Hunt down the traitors of the Pact and claim the first key to the source of this corruption.&r&r"
+				"&6Before the Council sends you anywhere, they want to see if you can fight. Some pillagers betrayed the Pact, so start with them. They also have the first key.&r"
 				""
-				"&4&o\"Begin with the broken remnants of the old war. Power is forged in the first victory.\"&r&r"
+				"&4&o\"If you can't beat 15 pillagers, we have a problem.\"&r&r"
 			]
+			dependencies: ["46B96E1D0D8B7BCA"]
 			entity_vis_size: 1.0f
 			id: "79F4974E23BC93AA"
+			shape: "circle"
+			size: 2.0d
 			rewards: [{
 				auto: "disabled"
 				id: "54817231C4FAF88E"
@@ -1500,7 +652,6 @@
 				}
 				type: "item"
 			}]
-			size: 1.5d
 			subtitle: "Prove Yourself."
 			tasks: [{
 				entity: "minecraft:pillager"
@@ -1527,18 +678,22 @@
 				value: 15L
 			}]
 			title: "First Quest"
-			x: -6.0d
-			y: -1.0d
+			x: 6.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["79F4974E23BC93AA"]
 			description: [
-				"&o&6The pillagers fell, and among their spoils was a corrupted eye. But more importantly, you found fragments of an anomalous journal. The mechanical schematics inside look as if someone was desperately trying to force magic into an engineering blueprint. The handwriting isn't eldritch; it's precise. It looks like a scholar's ledger, but the ink is made of Void. The Council dismisses it as regressive heresy, but these relics may reveal where the miasma truly began.&r&r"
+				"&6The pillagers had a corrupted eye on them. But they also had pages from a journal, and that's the weird part. Someone was trying to force magic into a machine.&r"
 				""
-				"&4&o\"Every fragment matters. Even the ones the Council refuses to understand.\"&r&r"
+				"&6The handwriting is really neat, like a scholar's, but the ink is made of Void. The Council says it's heresy. Maybe it shows where the Miasma started.&r"
+				""
+				"&4&o\"If they don't want me to read it, I feel like I should read it.\"&r&r"
 			]
+			dependencies: ["79F4974E23BC93AA"]
 			entity_vis_size: 1.0f
 			id: "6983BBC406DF52C0"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "061AD04A9B69FE3E"
@@ -1553,7 +708,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				id: "5FD49FDBF739A26B"
 				item: {
@@ -1565,18 +719,20 @@
 				}
 				type: "item"
 			}]
-			x: -2.0d
+			x: 13.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6983BBC406DF52C0"]
 			description: [
-				"&6&oAs the miasma spreads across the horizons, even the savannah is not spared. A sacred bird once blessed by divinity has been twisted into a blasphemous tyrant, gathering an army beneath its corrupted wings.&r&r"
+				"&6The Miasma reached the savannah. Umvuthi used to be a sacred bird, and now it has its own army down there.&r"
 				""
-				"&4&o\"If the wild has fallen to corruption, then the one who defiles it must be brought down.\"&r&r"
+				"&4&o\"It was blessed, then it got corrupted. So now we have to fight a bird.\"&r&r"
 			]
+			dependencies: ["6983BBC406DF52C0"]
 			entity_vis_size: 1.0f
 			id: "083CFC179D001044"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1599,7 +755,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "mowziesmobs:umvuthi"
 				entity_use_tag: false
@@ -1625,18 +780,20 @@
 				value: 1L
 			}]
 			title: "Blasphemic Claws"
-			x: -5.44047619047619d
-			y: 3.9981292517007176d
+			x: 19.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["083CFC179D001044"]
 			description: [
-				"&6&oAmong the ruins, old scribes left a warning: \"Those who conquer the three elements of the mighty scales may yet prove worthy to face the Warden.\" The Council claims these beasts are the world's immune system, the 'Natural Logic' of the realm. If so, why does it feel like they are attacking the Miasma and us with equal fury?&r&r"
+				"&6An old scribe wrote that whoever beats the three dragons can maybe face the Warden. The Council says dragons are how the world protects itself. So why are they attacking us too?&r"
 				""
-				"&4&o\"Slay the elemental dragons and turn their scales into armor worthy of the hunt.\"&r&r"
+				"&4&o\"It's optional, to be honest. But you can make armor from the scales.\"&r&r"
 			]
+			dependencies: ["083CFC179D001044"]
 			entity_vis_size: 1.0f
 			id: "4AB16D387D6EC80E"
+			shape: "circle"
+			size: 2.0d
 			optional: true
 			rewards: [
 				{
@@ -1653,8 +810,6 @@
 					type: "gamestage"
 				}
 			]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					entity: "iceandfire:fire_dragon"
@@ -1712,19 +867,21 @@
 				}
 			]
 			title: "Dragon Slayer"
-			x: 2.0329931972788913d
-			y: 5.0904761904761315d
+			x: 27.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["083CFC179D001044"]
 			description: [
-				"&6&oThe corruption that reached the land has also stirred the seas. Ancient waters have been disturbed, and from the deep has risen a one-eyed creature that now terrorizes the fishermen who still brave the coast. Its eye radiates with abundance.&r&r"
+				"&6Now it's in the sea too. An Elder Guardian woke up and the fishermen don't want to go out anymore, which is fair.&r"
 				""
-				"&4&o\"Another relic of the old world has gone hostile. The deep will not be left untouched. Take away its eyes.\"&r&r"
+				"&4&o\"It has one eye and I need it.\"&r&r"
 			]
+			dependencies: ["083CFC179D001044"]
 			entity_vis_size: 1.0f
 			icon: "minecraft:prismarine_shard"
 			id: "60B654D17B7CB092"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "620451DF97ECEC58"
@@ -1750,7 +907,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "minecraft:elder_guardian"
 				entity_use_tag: false
@@ -1768,18 +924,20 @@
 				value: 1L
 			}]
 			title: "Ancient Depths"
-			x: -5.0d
-			y: 9.0d
+			x: 19.5d
+			y: 6.5d
 		}
 		{
-			dependencies: ["60B654D17B7CB092"]
 			description: [
-				"&6&oVictory never comes without drawing the attention of greater horrors. Now the deserts themselves have become hunting grounds for the Sirok, a thousand-scaled beast whose stealth and blade-like teeth can tear through an army. A desert mutant transmuted by the miasma.&r&r"
+				"&6There's a giant worm in the desert. It's called the Sirok, the Miasma mutated it, and you won't see it coming.&r"
 				""
-				"&4&o\"If the sands hide such monsters, then the desert is no longer empty.\"&r&r"
+				"&4&o\"I used to think the desert was empty. I liked that more.\"&r&r"
 			]
+			dependencies: ["60B654D17B7CB092"]
 			entity_vis_size: 1.0f
 			id: "6F83DB86DDEEC3E3"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "7034A16F2FA1E68D"
@@ -1805,7 +963,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "block_factorys_bosses:sandworm"
 				entity_use_tag: false
@@ -1830,18 +987,20 @@
 				value: 1L
 			}]
 			title: "Mutant Desert"
-			x: 3.0d
-			y: 10.5d
+			x: 13.0d
+			y: 6.5d
 		}
 		{
-			dependencies: ["6F83DB86DDEEC3E3"]
 			description: [
-				"&6&oWith the desert monstrosity defeated, another threat emerges from the otherside of the spectrum. A large body of frost with Yeti-like features not to be confused with his brothers. He sleeps within the cold ice in which he gatekeeps the icy key to the GATE.&r&r"
+				"&6From the desert straight to the snow. Frostmaw looks like a Yeti, but don't say that to the Yetis. It's asleep in the ice and it has the next eye.&r"
 				""
-				"&4&o\"Another one to kill...\".&r&r"
+				"&4&o\"Another one to kill...\"&r&r"
 			]
+			dependencies: ["6F83DB86DDEEC3E3"]
 			entity_vis_size: 1.0f
 			id: "65CB799F7BDA155A"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "69ACCAD2AEFB7543"
@@ -1867,7 +1026,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "mowziesmobs:frostmaw"
 				entity_use_tag: false
@@ -1892,25 +1050,26 @@
 				value: 1L
 			}]
 			title: "Frostbound Terror"
-			x: -3.0d
-			y: 15.5d
+			x: 6.5d
+			y: 6.5d
 		}
 		{
-			dependencies: ["65CB799F7BDA155A"]
 			description: [
-				"&6&oAs the miasma thickens, judgment itself begins to fail. The Ashlord, once vice general of the dragonborne race, has been corrupted and now rules his castle through an army of the undead. A great bounty has been placed upon his head, and his fall would mark another victory for the Pact.&r&r"
+				"&6The Ashlord was vice general of the Dragonborne. Then the Miasma got to him, and now he sits in his castle with an undead army. There's a big bounty on him.&r"
 				""
-				"&4&o\"Even the strongest can be claimed by the shadow if left unguarded.\"&r&r"
+				"&4&o\"If it can take him, it can take any of us.\"&r&r"
 			]
+			dependencies: ["65CB799F7BDA155A"]
 			entity_vis_size: 1.0f
 			id: "05D47E456E31A632"
+			shape: "circle"
+			size: 2.0d
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "6408D22E83F116B7"
 				table_id: 3355587268833781544L
 				type: "all_table"
 			}]
-			size: 1.5d
 			tasks: [{
 				entity: "block_factorys_bosses:infernal_dragon"
 				entity_use_tag: false
@@ -1929,35 +1088,38 @@
 				value: 1L
 			}]
 			title: "Fallen Dragon King"
-			x: 9.0d
-			y: 14.5d
+			x: 0.0d
+			y: 6.5d
 		}
 		{
-			dependencies: ["05D47E456E31A632"]
 			description: [
-				"&6&oAnother ruin, another scribe, another clue. One inscription speaks of a loop to the Undergarden, formed with fourteen stone bricks and a gem catalyst. Whatever this passage was meant to hide, it could lead deeper into the truth.&r&r"
+				"&6Another ruin, another note. It says there's a place called the Undergarden. You make the portal with fourteen stone bricks and light it with a catalyst.&r"
 				""
-				"&4&o\"The old world left breadcrumbs everywhere. We only need to follow them.\"&r&r"
+				"&4&o\"Someone keeps leaving us clues. I'm not gonna question it.\"&r&r"
 			]
+			dependencies: ["05D47E456E31A632"]
 			entity_vis_size: 1.0f
 			id: "500788D5D57F78D7"
+			shape: "circle"
+			size: 2.0d
 			rewards: [{
 				id: "01BCF02127DA3F2B"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "58FDEE51D0C8A384"
 				item: "undergarden:catalyst"
 				type: "item"
 			}]
 			title: "A New World?"
-			x: 11.0d
-			y: 4.5d
+			x: 0.0d
+			y: 17.0d
 		}
 		{
-			description: ["&6Here are some tips to make your life easier!&r"]
+			description: [
+				"&6Some tips so you don't suffer.&r"
+			]
 			entity_vis_size: 1.0f
 			id: "3D29D62B789C153D"
 			shape: "hexagon"
@@ -1967,21 +1129,23 @@
 				title: "Tips"
 				type: "checkmark"
 			}]
-			x: 11.0d
-			y: -6.0d
+			x: 36.0d
+			y: -1.5d
 		}
 		{
+			description: [
+				"&6It finds structures. So basically, it finds the bosses for you.&r"
+			]
 			dependencies: ["3D29D62B789C153D"]
-			description: ["&6This is great for locating bosses and structures!&r"]
 			entity_vis_size: 1.0f
 			id: "72C07498213720CB"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "45CB4649A08443F5"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "diamond"
-			size: 1.5d
 			tasks: [{
 				id: "346226743338EE88"
 				item: {
@@ -1991,21 +1155,23 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: -6.0d
+			x: 40.5d
+			y: -1.5d
 		}
 		{
+			description: [
+				"&6Same idea, but for biomes.&r"
+			]
 			dependencies: ["3D29D62B789C153D"]
-			description: ["&6As the name suggests, this locates biomes!&r"]
 			entity_vis_size: 1.0f
 			id: "79270999F64D5EB1"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "3A24C082AF79F0F3"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "diamond"
-			size: 1.5d
 			tasks: [{
 				id: "44DB3ACC78232C19"
 				item: {
@@ -2015,18 +1181,20 @@
 				}
 				type: "item"
 			}]
-			x: 8.0d
-			y: -3.5d
+			x: 44.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["500788D5D57F78D7"]
 			description: [
-				"&6&oThe Undergarden is a grotesque place, full of forms that should never have existed. Yet beneath its corruption lies a world waiting to be uncovered. Whether it offers treasure or death, the only way forward is deeper.&r&r"
+				"&6So this is the Undergarden. Everything here looks wrong. Find the catacombs, because the only way forward is deeper.&r"
 				""
-				"&4&o\"If the old scribes were right, then the underground still has answers.\"&r&r"
+				"&4&o\"If the notes are right, the answers are down here.\"&r&r"
 			]
+			dependencies: ["500788D5D57F78D7"]
 			entity_vis_size: 1.0f
 			id: "4FF6DE3CD28DABE8"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "6439287645C00D92"
@@ -2041,7 +1209,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				icon: {
 					Count: 1
@@ -2054,16 +1221,16 @@
 				structure: "undergarden:catacombs"
 				type: "structure"
 			}]
-			x: 18.16904761904763d
-			y: -1.9697278911564524d
+			x: 6.5d
+			y: 17.0d
 		}
 		{
-			dependencies: ["4FF6DE3CD28DABE8"]
 			description: [
-				"&6&oThe catacombs are not empty. Their halls are guarded by forgotten golems and their vermins carrying the remnants of the miasma within their stone bodies. Whatever happened here, it twisted even the protectors of the underground.&r&r"
+				"&6The catacombs aren't empty. The Forgotten Guardians were supposed to protect this place, but the Miasma got inside the stone.&r"
 				""
-				"&4&o\"Even the guardians of a dead place can still strike back...\"&r&r"
+				"&4&o\"They're still guarding a dead place. That's kind of sad.\"&r&r"
 			]
+			dependencies: ["4FF6DE3CD28DABE8"]
 			entity_vis_size: 1.0f
 			icon: {
 				Count: 1
@@ -2073,6 +1240,8 @@
 				}
 			}
 			id: "35788DB7EB17912E"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -2093,7 +1262,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "undergarden:forgotten_guardian"
 				entity_use_tag: false
@@ -2110,19 +1278,21 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: 19.5d
-			y: 7.5d
+			x: 13.0d
+			y: 17.0d
 		}
 		{
-			dependencies: ["35788DB7EB17912E"]
 			description: [
-				"&6&oThe fallen golems left behind a mark of coal and death, and deeper within the ruins another scribe was found. Their warning speaks of a soul ritual and the three cursed skulls, a ritual that can only mean the Wither stands in the path ahead.&r&r"
+				"&6There's one more note behind the golems. It talks about a soul ritual and three skulls. You know what that means.&r"
 				""
-				"&4&o\"At last, the clues point to one final trial in this chain of ruin. I have to be prepared...\"&r&r"
+				"&4&o\"I have to be prepared...\"&r&r"
 			]
+			dependencies: ["35788DB7EB17912E"]
 			entity_vis_size: 1.0f
 			icon: "minecraft:wither_skeleton_skull"
 			id: "11EBA947CA6F6434"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "5BDB0D3EE9BDB2CA"
@@ -2149,7 +1319,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "minecraft:wither"
 				entity_use_tag: false
@@ -2166,19 +1335,21 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 25.5d
-			y: 3.0d
+			x: 19.5d
+			y: 17.0d
 		}
 		{
-			dependencies: ["11EBA947CA6F6434"]
 			description: [
-				"&o&6As the Wither fell, its tainted power faded with it, and for a time the common people could breathe again. But the miasma still lingers in the deeper dimensions, too vast for a single victory to end. Something far greater will be needed to defeat what remains.&r&r"
+				"&6The Wither is dead and people can breathe again. But the Miasma is still there, in the deeper dimensions, and one win isn't gonna fix that.&r"
 				""
-				"&4&o\"This was never the final battle. It was only the end of the beginning.\"&r&r"
+				"&4&o\"This wasn't the end. It's kind of just the start.\"&r&r"
 			]
+			dependencies: ["11EBA947CA6F6434"]
 			entity_vis_size: 1.0f
 			icon: "iceandfire:dread_portal"
 			id: "3C6500736BA4FCB9"
+			shape: "octagon"
+			size: 2.5d
 			rewards: [
 				{
 					id: "1E485E0BD7E756C7"
@@ -2193,30 +1364,30 @@
 					type: "gamestage"
 				}
 			]
-			shape: "octagon"
-			size: 2.5d
 			tasks: [{
 				id: "7E6BF3EAA8695D04"
 				title: "End?"
 				type: "checkmark"
 			}]
-			x: 31.5d
-			y: 0.0d
+			x: 27.5d
+			y: 18.5d
 		}
 		{
+			description: [
+				"&6This pack has Ultimine. Hold ~ while mining.&r"
+			]
 			dependencies: ["3D29D62B789C153D"]
-			description: ["&6This Modpack contains Ultimine. Simple Hold ~ while mining to activate.&r"]
 			entity_vis_size: 1.0f
 			id: "68533B1A4060371C"
 			shape: "diamond"
-			size: 1.5d
+			size: 1.75d
 			tasks: [{
 				id: "68408DC800BD5504"
 				title: "ULTIMINE"
 				type: "checkmark"
 			}]
-			x: 10.3d
-			y: -8.4d
+			x: 48.5d
+			y: -1.5d
 		}
 	]
 	title: "&l&6Chapter I&r&r"
