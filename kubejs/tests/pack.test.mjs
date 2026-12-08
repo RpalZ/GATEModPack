@@ -109,6 +109,10 @@ test("quest IDs in scripts exist", () => {
     assert.ok(ids.has(m[1]), `${f} uses missing quest ID ${m[1]}`);
 });
 
+test("no script runs while land is being generated (it can freeze the game)", () => {
+  for (const f of scripts) assert.doesNotMatch(read(f), /loadClass\([^)]*(MobSpawnEvent|LivingSpawnEvent)|EntityEvents\.checkSpawn\(\(/, f);
+});
+
 // ---------- Leaders' Hall
 test("all ten leaders talk and every dialogue button leads somewhere", () => {
   const hall = parseNbt(zlib.gunzipSync(fs.readFileSync(path.join(ROOT, "kubejs/data/gate/structures/story/main/leaders_hallway.nbt"))));
@@ -133,25 +137,25 @@ function load(file, extra = {}) {
   class Monster {}
   const chain = new Proxy(function () {}, { get: () => chain, apply: () => chain });
   const random = { value: 0 };
-  const M = { floor: Math.floor, random: () => random.value };
+  const M = { abs: Math.abs, floor: Math.floor, random: () => random.value };
   vm.runInNewContext(read(file), { Java: { loadClass: (c) => (c.endsWith("Monster") ? Monster : c) }, NativeEvents: hub("Native"), EntityEvents: hub("Entity"), ItemEvents: hub("Item"), PlayerEvents: hub("Player"),
     FTBQuestsEvents: hub("FTB"), TimelessGunEvents: hub("Gun"), Text: { of: () => chain }, Item: { of: (id, n) => ({ id, n }) }, bossStageGates: { boss: "x" }, Math: M, String, ...extra });
   return { on, Monster, random, fire: (k, e, id = null) => on[k].filter((h) => h.id === id).forEach((h) => h.fn(e)) };
 }
 function spawnCase(o) {
   const g = load("kubejs/server_scripts/miasma/Corrupted.js");
-  g.random.value = o.roll ?? 0;
-  const mob = o.animal ? {} : new g.Monster();
-  Object.assign(mob, { type: o.type ?? "zombie", maxHealth: 20, health: 20, persistentData: data(), server: { persistentData: data({ gateMiasmaEnded: o.ended }) },
-    blockPosition: () => ({ y: o.y ?? 70 }), setCustomName() {}, getName: () => "", potionEffects: { add() {} },
+    const mob = o.animal ? {} : new g.Monster();
+  Object.assign(mob, { type: o.type ?? "zombie", maxHealth: 20, health: 20, persistentData: data(), server: { persistentData: data({ gateMiasmaEnded: o.ended }), scheduleInTicks: (_, f) => f() },
+    uuid: { hashCode: () => o.roll ?? -100 }, getSpawnType: () => o.kind ?? "NATURAL", isAlive: () => true, isRemoved: () => false, blockPosition: () => ({ y: o.y ?? 70 }), setCustomName() {}, getName: () => "", potionEffects: { add() {} },
     level: { getDimension: () => o.dim ?? "minecraft:overworld", canSeeSky: () => o.sky ?? true,
       getBiome: () => ({ tags: () => ({ anyMatch: (f) => (o.forest ? [{ location: () => "minecraft:is_forest" }] : []).some(f) }) }) } });
-  g.on["Native.onEvent"][0].fn({ getSpawnType: () => o.kind ?? "NATURAL", getEntity: () => mob });
+  g.fire("Entity.spawned", { entity: mob, level: mob.level, server: mob.server });
+  if (o.reload) g.fire("Entity.spawned", { entity: mob, level: mob.level, server: mob.server });
   return mob;
 }
 for (const [name, o, want] of [
   ["a forest monster can be corrupted", { forest: true }, true], ["a cave monster can be corrupted", { y: 10, sky: false }, true],
-  ["a plains monster is not", {}, false], ["a deep pit under open sky is not a cave", { y: 10 }, false], ["an unlucky roll is not", { forest: true, roll: 0.08 }, false],
+  ["a plains monster is not", {}, false], ["a deep pit under open sky is not a cave", { y: 10 }, false], ["an unlucky roll is not", { forest: true, roll: 8 }, false], ["loading a corrupted monster again does not make it tougher", { forest: true, reload: true }, true],
   ["a spawner monster is not", { forest: true, kind: "SPAWNER" }, false], ["an animal is not", { forest: true, animal: true }, false], ["a boss is not", { forest: true, type: "boss" }, false],
   ["a Nether monster is not", { forest: true, dim: "minecraft:the_nether" }, false], ["nothing is after the Warden falls", { forest: true, ended: true }, false],
 ]) test("Miasma: " + name, () => {

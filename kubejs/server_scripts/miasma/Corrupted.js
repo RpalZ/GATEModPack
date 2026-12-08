@@ -2,10 +2,9 @@
 // They are a bit tougher and always pay out, and they never put effects on the player.
 // Killing the Night Warden outside the dungeons ends the Miasma for the whole world.
 (function initializeMiasma() {
-  let $FinalizeSpawn = Java.loadClass("net.minecraftforge.event.entity.living.MobSpawnEvent$FinalizeSpawn");
   let $Monster = Java.loadClass("net.minecraft.world.entity.monster.Monster");
 
-  let chance = 0.08;
+  let chance = 8; // percent
   let healthMultiplier = 1.5;
   let caveHeight = 50;
 
@@ -14,16 +13,9 @@
     return pos.y < caveHeight && !level.canSeeSky(pos);
   }
 
-  NativeEvents.onEvent($FinalizeSpawn, (event) => {
-    if (String(event.getSpawnType()) != "NATURAL") return;
-    let mob = event.getEntity();
-    if (!(mob instanceof $Monster)) return;
-    if (Math.random() >= chance) return;
-
-    let level = mob.level;
-    if (String(level.getDimension()) != "minecraft:overworld") return;
-    if (mob.server.persistentData.getBoolean("gateMiasmaEnded")) return;
-    if (bossStageGates[mob.type] || !inMiasma(level, mob.blockPosition())) return;
+  function corrupt(mob) {
+    if (!mob.isAlive() || mob.isRemoved() || mob.persistentData.getBoolean("gateCorrupted")) return;
+    if (!inMiasma(mob.level, mob.blockPosition())) return;
 
     mob.persistentData.putBoolean("gateCorrupted", true);
     mob.maxHealth = mob.maxHealth * healthMultiplier;
@@ -31,6 +23,19 @@
     mob.setCustomName(Text.of("Corrupted ").append(mob.getName()).darkPurple());
     // Only for the dark particles; it does nothing to a monster
     mob.potionEffects.add("minecraft:darkness", -1, 0, false, true);
+  }
+
+  // Do not use Forge's spawn events here (MobSpawnEvent). They also run on the threads that
+  // generate land, where a script can freeze the whole game.
+  EntityEvents.spawned((event) => {
+    let mob = event.entity;
+    if (!(mob instanceof $Monster)) return;
+    if (String(mob.getSpawnType()) != "NATURAL") return;
+    // The roll comes from the monster's own ID, so loading it again never rolls again
+    if (Math.abs(mob.uuid.hashCode() % 100) >= chance) return;
+    if (String(event.level.getDimension()) != "minecraft:overworld") return;
+    if (event.server.persistentData.getBoolean("gateMiasmaEnded") || bossStageGates[mob.type]) return;
+    event.server.scheduleInTicks(1, () => corrupt(mob));
   });
 
   EntityEvents.drops((event) => {
