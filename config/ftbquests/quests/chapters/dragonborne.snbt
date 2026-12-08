@@ -113,11 +113,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: [
-				"6211AF8D50907902"
-				"2E0FD7F4C7D6DC24"
-				"5348F0E04B5E05E6"
-			]
+			dependencies: ["2E0FD7F4C7D6DC24"]
 			description: [
 				"SCROLL SWAP SHOP"
 				""
