@@ -165,3 +165,12 @@ EntityEvents.hurt(event => {
   entity.attack(event.source.getActual().damageSources().playerAttack(event.source.getPlayer()), finalDamage)
 
 })
+
+// The dash sets the saved Invulnerable flag. Logging out mid-dash would keep it
+// forever, so clear it on login (unless first-join race selection still needs it).
+PlayerEvents.loggedIn((event) => {
+  let player = event.player;
+  activeStormkinDashes.delete(player.uuid.toString());
+  if (player.persistentData.getBoolean("gateAwaitingRaceSelection")) return;
+  player.setInvulnerable(false);
+});
