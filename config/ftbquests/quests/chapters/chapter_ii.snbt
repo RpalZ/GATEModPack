@@ -18,23 +18,525 @@
 		}
 		{
 			alpha: 255
-			height: 30.333d
+			height: 14.0d
+			image: "gate:textures/quests/aura_nether.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.667d
+			x: 11.0d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 12.8d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 14.1d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 16.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 12.8d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 14.1d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 16.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 12.8d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 14.1d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 16.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 12.8d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 14.1d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 16.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.495d
+			image: "gate:textures/quests/lab_nether.png"
+			order: 4
+			rotation: 0.0d
+			width: 7.0d
+			x: 11.0d
+			y: 11.55d
+		}
+		{
+			alpha: 255
+			height: 12.833d
+			image: "gate:textures/quests/aura_endoff.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.833d
+			x: 41.5d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 40.2d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/corrupted_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 40.2d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 41.5d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/guardian_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 41.5d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 42.8d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/old_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 42.8d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 44.1d
+			y: 24.7d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/cold_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 44.1d
+			y: 24.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 44.1d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/wither_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 44.1d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 44.1d
+			y: 27.3d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/exotic_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 44.1d
+			y: 27.3d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 42.8d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/lost_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 42.8d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 41.5d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/cursed_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 41.5d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 40.2d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/evil_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 40.2d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 38.9d
+			y: 27.3d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/undead_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 38.9d
+			y: 27.3d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 38.9d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/black_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 38.9d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 38.9d
+			y: 24.7d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/nether_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 38.9d
+			y: 24.7d
+		}
+		{
+			alpha: 255
+			height: 1.495d
+			image: "gate:textures/quests/lab_endoff.png"
+			order: 4
+			rotation: 0.0d
+			width: 7.0d
+			x: 41.5d
+			y: 30.2d
+		}
+		{
+			alpha: 255
+			color: 16711680
+			height: 1.75d
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: 5
+			rotation: 0.0d
+			width: 1.75d
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			color: 5635925
+			height: 1.167d
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: 5
+			rotation: 0.0d
+			width: 1.167d
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 31.792d
 			image: "gate:textures/quests/m2old_m.png"
 			order: -5
 			rotation: 0.0d
 			width: 23.917d
 			x: 6.5d
-			y: 6.25d
+			y: 6.875d
 		}
 		{
 			alpha: 255
-			height: 10.5d
+			height: 10.208d
 			image: "gate:textures/quests/m2fire_m.png"
 			order: -5
 			rotation: 0.0d
 			width: 31.5d
 			x: 22.75d
-			y: 24.75d
+			y: 25.875d
 		}
 		{
 			alpha: 255
@@ -103,18 +605,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 7.0d
-			x: 6.5d
-			y: 15.25d
-		}
-		{
-			alpha: 255
-			height: 7.933d
-			image: "gate:textures/quests/main2_6e6e.png"
-			order: -3
-			rotation: 0.0d
-			width: 7.0d
-			x: 13.0d
-			y: 13.75d
+			x: 1.5d
+			y: 16.15d
 		}
 		{
 			alpha: 255
@@ -124,7 +616,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 13.0d
-			y: 25.25d
+			y: 26.75d
 		}
 		{
 			alpha: 255
@@ -134,7 +626,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 19.5d
-			y: 25.25d
+			y: 26.75d
 		}
 		{
 			alpha: 255
@@ -144,7 +636,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 26.0d
-			y: 25.25d
+			y: 26.75d
 		}
 		{
 			alpha: 255
@@ -154,17 +646,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 32.5d
-			y: 25.25d
-		}
-		{
-			alpha: 255
-			height: 7.933d
-			image: "gate:textures/quests/main2_46ed.png"
-			order: -3
-			rotation: 0.0d
-			width: 7.0d
-			x: 39.5d
-			y: 25.25d
+			y: 26.75d
 		}
 		{
 			height: 2.0d
@@ -968,8 +1450,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 6.5d
-			y: 14.5d
+			x: 1.5d
+			y: 15.4d
 		}
 		{
 			description: [
@@ -1001,8 +1483,8 @@
 				title: "Story Continue"
 				type: "checkmark"
 			}]
-			x: 13.0d
-			y: 14.5d
+			x: 11.0d
+			y: 15.4d
 		}
 		{
 			description: [
@@ -1064,7 +1546,7 @@
 				value: 1L
 			}]
 			x: 13.0d
-			y: 24.5d
+			y: 26.0d
 		}
 		{
 			description: [
@@ -1132,7 +1614,7 @@
 				value: 1L
 			}]
 			x: 19.5d
-			y: 24.5d
+			y: 26.0d
 		}
 		{
 			description: [
@@ -1194,7 +1676,7 @@
 				value: 1L
 			}]
 			x: 26.0d
-			y: 24.5d
+			y: 26.0d
 		}
 		{
 			description: [
@@ -1256,7 +1738,7 @@
 				value: 1L
 			}]
 			x: 32.5d
-			y: 24.5d
+			y: 26.0d
 		}
 		{
 			description: [
@@ -1282,8 +1764,8 @@
 				title: "End Again?"
 				type: "checkmark"
 			}]
-			x: 39.5d
-			y: 24.5d
+			x: 41.5d
+			y: 26.0d
 		}
 		{
 			description: [

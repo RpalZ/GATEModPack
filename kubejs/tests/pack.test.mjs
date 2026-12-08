@@ -245,3 +245,6 @@ test("every questbook picture exists", () => {
   for (const f of fs.readdirSync("config/ftbquests/quests/chapters")) for (const m of read("config/ftbquests/quests/chapters/" + f).matchAll(/image: "gate:([^"]+)"/g))
     { assert.ok(fs.existsSync("kubejs/assets/gate/" + m[1]), f + ": " + m[1]); assert.equal(m[1], m[1].toLowerCase(), "Minecraft needs lowercase file names"); }
 });
+// ---- Raya, 8 Dec 2026: "you remove my signature artwork, which is like the portals"
+for (const [file, images] of [["chapter_i_2", ["undergarden:block/undergarden_portal", "minecraft:block/stone_bricks"]], ["chapter_ii", ["minecraft:block/nether_portal"]], ["chapter_iii", ["minecraft:textures/entity/end_portal.png", "darkdoppelganger:textures/gui/spell_icons/doppel_portal.png"]]])
+  test(`Raya's portals are still in ${file}`, () => { for (const image of images) assert.ok(read(`config/ftbquests/quests/chapters/${file}.snbt`).includes(`image: "${image}"`), image); });

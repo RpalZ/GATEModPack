@@ -18,6 +18,558 @@
 		}
 		{
 			alpha: 255
+			height: 15.167d
+			image: "gate:textures/quests/aura_under.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.833d
+			x: 0.0d
+			y: 17.25d
+		}
+		{
+			alpha: 200
+			height: 6.0d
+			image: "undergarden:block/undergarden_portal"
+			order: 1
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: 17.15d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.544d
+			y: 18.926d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.54d
+			y: 20.538d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: -0.84d
+			y: 20.562d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.826d
+			y: 20.562d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.537d
+			y: 17.252d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.537d
+			y: 15.64d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.529d
+			y: 13.971d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.815d
+			y: 13.971d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: -0.843d
+			y: 13.999d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.528d
+			y: 13.999d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.528d
+			y: 15.656d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.528d
+			y: 17.314d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.528d
+			y: 18.999d
+		}
+		{
+			alpha: 200
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.528d
+			y: 20.599d
+		}
+		{
+			alpha: 255
+			height: 1.495d
+			image: "gate:textures/quests/lab_under.png"
+			order: 4
+			rotation: 0.0d
+			width: 7.0d
+			x: 0.0d
+			y: 22.6d
+		}
+		{
+			alpha: 255
+			height: 14.0d
+			image: "gate:textures/quests/aura_hall.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.667d
+			x: 31.5d
+			y: 20.5d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 29.625d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 29.625d
+			y: 19.25d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 29.625d
+			y: 20.5d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 29.625d
+			y: 21.75d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 29.625d
+			y: 23.0d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 30.875d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "ars_nouveau:block/warp_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.466d
+			x: 30.875d
+			y: 19.25d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "ars_nouveau:block/warp_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.466d
+			x: 30.875d
+			y: 20.5d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "ars_nouveau:block/warp_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.466d
+			x: 30.875d
+			y: 21.75d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 30.875d
+			y: 23.0d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 32.125d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "ars_nouveau:block/warp_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.466d
+			x: 32.125d
+			y: 19.25d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "ars_nouveau:block/warp_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.466d
+			x: 32.125d
+			y: 20.5d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "ars_nouveau:block/warp_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.466d
+			x: 32.125d
+			y: 21.75d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 32.125d
+			y: 23.0d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 33.375d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 33.375d
+			y: 19.25d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 33.375d
+			y: 20.5d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 33.375d
+			y: 21.75d
+		}
+		{
+			alpha: 255
+			height: 1.466d
+			image: "minecraft:block/gilded_blackstone"
+			order: 2
+			rotation: 0.0d
+			width: 1.466d
+			x: 33.375d
+			y: 23.0d
+		}
+		{
+			alpha: 255
+			height: 1.495d
+			image: "gate:textures/quests/lab_hall.png"
+			order: 4
+			rotation: 0.0d
+			width: 7.0d
+			x: 31.5d
+			y: 24.6d
+		}
+		{
+			alpha: 255
+			color: 5635925
+			height: 1.167d
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: 5
+			rotation: 0.0d
+			width: 1.167d
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			color: 16731978
+			height: 1.75d
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: 5
+			rotation: 0.0d
+			width: 1.75d
+			x: 35.4d
+			y: 20.5d
+		}
+		{
+			alpha: 255
+			height: 1.517d
+			image: "minecraft:item/crossbow_pulling_2"
+			order: 3
+			rotation: 0.0d
+			width: 1.517d
+			x: 4.75d
+			y: 1.5d
+		}
+		{
+			alpha: 255
+			height: 1.517d
+			image: "minecraft:item/crossbow_pulling_2"
+			order: 3
+			rotation: 0.0d
+			width: 1.517d
+			x: 8.25d
+			y: 1.5d
+		}
+		{
+			alpha: 255
+			height: 1.283d
+			image: "mowziesmobs:item/umvuthana_mask_fury_icon"
+			order: 3
+			rotation: 0.0d
+			width: 1.283d
+			x: 17.7d
+			y: 1.2d
+		}
+		{
+			alpha: 255
+			height: 1.283d
+			image: "mowziesmobs:item/umvuthana_mask_misery_icon"
+			order: 3
+			rotation: 0.0d
+			width: 1.283d
+			x: 21.3d
+			y: 1.2d
+		}
+		{
+			alpha: 255
+			height: 1.05d
+			image: "block_factorys_bosses:textures/particle/kraken_stun_star1.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.05d
+			x: -1.75d
+			y: 5.0d
+		}
+		{
+			alpha: 255
+			height: 1.05d
+			image: "block_factorys_bosses:textures/particle/kraken_stun_star1.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.05d
+			x: 1.75d
+			y: 5.0d
+		}
+		{
+			alpha: 255
+			height: 1.05d
+			image: "block_factorys_bosses:textures/particle/kraken_stun_star1.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.05d
+			x: -1.75d
+			y: 8.0d
+		}
+		{
+			alpha: 255
+			height: 1.05d
+			image: "block_factorys_bosses:textures/particle/kraken_stun_star1.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.05d
+			x: 1.75d
+			y: 8.0d
+		}
+		{
+			alpha: 255
+			height: 1.283d
+			image: "emi_loot:textures/gui/wither.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.283d
+			x: 20.5d
+			y: 15.6d
+		}
+		{
+			alpha: 255
+			height: 1.283d
+			image: "emi_loot:textures/gui/wither.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.283d
+			x: 22.25d
+			y: 15.1d
+		}
+		{
+			alpha: 255
+			height: 1.283d
+			image: "emi_loot:textures/gui/wither.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.283d
+			x: 24.0d
+			y: 15.6d
+		}
+		{
+			alpha: 255
+			height: 1.167d
+			image: "iceandfire:block/dragonscale_red"
+			order: 3
+			rotation: 0.0d
+			width: 1.167d
+			x: 26.3d
+			y: 1.75d
+		}
+		{
+			alpha: 255
+			height: 1.167d
+			image: "iceandfire:block/dragonscale_silver"
+			order: 3
+			rotation: 0.0d
+			width: 1.167d
+			x: 27.5d
+			y: 1.75d
+		}
+		{
+			alpha: 255
+			height: 1.167d
+			image: "iceandfire:block/dragonscale_electric"
+			order: 3
+			rotation: 0.0d
+			width: 1.167d
+			x: 28.7d
+			y: 1.75d
+		}
+		{
+			alpha: 255
 			height: 21.0d
 			image: "gate:textures/quests/m1over_m.png"
 			order: -5
@@ -38,13 +590,13 @@
 		}
 		{
 			alpha: 255
-			height: 11.083d
+			height: 11.317d
 			image: "gate:textures/quests/m1under_m.png"
 			order: -5
 			rotation: 0.0d
-			width: 31.5d
-			x: 9.75d
-			y: 17.0d
+			width: 24.208d
+			x: 15.625d
+			y: 16.75d
 		}
 		{
 			alpha: 255
@@ -149,21 +701,11 @@
 		{
 			alpha: 255
 			height: 7.933d
-			image: "gate:textures/quests/main1_5007.png"
-			order: -3
-			rotation: 0.0d
-			width: 7.0d
-			x: 0.0d
-			y: 17.75d
-		}
-		{
-			alpha: 255
-			height: 7.933d
 			image: "gate:textures/quests/main1_4ff6.png"
 			order: -3
 			rotation: 0.0d
 			width: 7.0d
-			x: 6.5d
+			x: 9.25d
 			y: 17.75d
 		}
 		{
@@ -173,7 +715,7 @@
 			order: -3
 			rotation: 0.0d
 			width: 7.0d
-			x: 13.0d
+			x: 15.75d
 			y: 17.75d
 		}
 		{
@@ -183,18 +725,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 7.0d
-			x: 19.5d
+			x: 22.25d
 			y: 17.75d
-		}
-		{
-			alpha: 255
-			height: 7.933d
-			image: "gate:textures/quests/main1_3c65.png"
-			order: -3
-			rotation: 0.0d
-			width: 7.0d
-			x: 27.5d
-			y: 19.25d
 		}
 		{
 			height: 2.0d
@@ -1114,7 +1646,7 @@
 			}]
 			title: "A New World?"
 			x: 0.0d
-			y: 17.0d
+			y: 17.25d
 		}
 		{
 			description: [
@@ -1221,7 +1753,7 @@
 				structure: "undergarden:catacombs"
 				type: "structure"
 			}]
-			x: 6.5d
+			x: 9.25d
 			y: 17.0d
 		}
 		{
@@ -1278,7 +1810,7 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: 13.0d
+			x: 15.75d
 			y: 17.0d
 		}
 		{
@@ -1335,7 +1867,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 19.5d
+			x: 22.25d
 			y: 17.0d
 		}
 		{
@@ -1369,8 +1901,8 @@
 				title: "End?"
 				type: "checkmark"
 			}]
-			x: 27.5d
-			y: 18.5d
+			x: 31.5d
+			y: 20.5d
 		}
 		{
 			description: [
