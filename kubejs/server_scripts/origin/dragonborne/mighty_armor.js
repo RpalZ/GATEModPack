@@ -1,26 +1,23 @@
+// LivingDamageEvent carries the final damage, after armor, potions and absorption,
+// so this only triggers on hits that would really kill.
+let $MightyArmorDamageEvent = Java.loadClass(
+  "net.minecraftforge.event.entity.living.LivingDamageEvent",
+);
 
-EntityEvents.hurt('player', event => {
-    let player = event.player;
-    if (!player) return;
-    let server = event.server
-    let race =getOriginRace(player.nbt);
-    if (race !== "gate:dragonborne") return;
+NativeEvents.onEvent($MightyArmorDamageEvent, (event) => {
+  let player = event.getEntity();
+  if (!player.isPlayer()) return;
+  if (event.getAmount() < player.health) return;
 
-    if (event.damage >= player.health) {
-        if (Math.random() < 0.25) { // 25% chance
+  if (String(getOriginRace(player.nbt)) != "gate:dragonborne") return;
+  if (Math.random() >= 0.25) return; // 25% chance
 
+  event.setCanceled(true);
+  player.setInvulnerable(true);
+  player.setStatusMessage(Text.of("Your mighty scales deflected the fatal blow!").yellow().italic());
+  player.level.spawnParticles("minecraft:flash", true, player.x, player.y + 1, player.z, 0, 0, 0, 1, 0);
 
-            player.setInvulnerable(true)
-
-            player.setStatusMessage(Text.of("Your mighty scales deflected the fatal blow!").yellow().italic());
-            player.level.spawnParticles('minecraft:flash', true, player.x, player.y + 1, player.z, 0, 0, 0, 1, 0);
-            
-
-            server.scheduleInTicks(2, c => {
-                player.setInvulnerable(false)
-            })
-            event.cancel();
-            // Give a tiny bit of health back so they don't die instantly to a tick of fire or something
-        }
-    }
-})
+  player.server.scheduleInTicks(2, (c) => {
+    player.setInvulnerable(false);
+  });
+});
