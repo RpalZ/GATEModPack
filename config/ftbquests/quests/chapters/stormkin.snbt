@@ -1,4 +1,5 @@
 {
+	autofocus_id: "4A7E03006D1C9E37"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "stormkin"
@@ -11,6 +12,48 @@
 		}
 	}
 	id: "66C47E8EFBACE08D"
+	images: [
+		{
+			alpha: 255
+			height: 7.583d
+			image: "gate:textures/quests/story_stormkin.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.083d
+			x: 13.0d
+			y: -2.5d
+		}
+		{
+			alpha: 255
+			height: 18.667d
+			image: "gate:textures/quests/path_stormkin.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.083d
+			x: 13.0d
+			y: 9.25d
+		}
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_stormkin.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_stormkin.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 11.0d
+			y: -8.25d
+		}
+	]
 	order_index: 7
 	quest_links: [ ]
 	quests: [
@@ -18,7 +61,8 @@
 			description: ["You are born as Stormkin."]
 			entity_vis_size: 1.0f
 			id: "3082533183B9DA39"
-			size: 1.5d
+			shape: "octagon"
+			size: 2.75d
 			tasks: [{
 				icon: {
 					Count: 1
@@ -44,12 +88,13 @@
 			]
 			entity_vis_size: 1.0f
 			id: "0DB5BB640AEA9C4C"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "172061226A5CF00B"
 				table_id: 557507714661325008L
 				type: "random"
 			}]
-			size: 1.5d
 			tasks: [{
 				consume_items: true
 				count: 20L
@@ -75,20 +120,21 @@
 				type: "item"
 			}]
 			title: "Scroll Shop"
-			x: 1.5d
-			y: 2.5d
+			x: 16.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["3082533183B9DA39"]
 			description: ["&bIf you havent already noticed, you are given a lightning echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
 			entity_vis_size: 1.0f
 			id: "66AAEDE44E555E93"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "250A89909AF04B7D"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "5AE417282177B994"
 				item: {
@@ -100,72 +146,76 @@
 				type: "item"
 				weak_nbt_match: true
 			}]
-			x: 3.5d
-			y: -3.0d
+			x: 4.0d
+			y: 10.125d
 		}
 		{
 			dependencies: ["66AAEDE44E555E93"]
 			description: ["&bA tiny price for the strongest element!&r"]
 			entity_vis_size: 1.0f
 			id: "7357034BDA5D0B43"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "50B5F22D344AEDBA"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "7A09541A2B205BC7"
 				item: "irons_spellbooks:lightning_bottle"
 				type: "item"
 			}]
 			x: 7.0d
-			y: 1.0d
+			y: 10.125d
 		}
 		{
 			dependencies: ["3082533183B9DA39"]
 			description: ["&bStormkins are elemental beings. Thus, they can propel themselves up into the air!&r"]
 			entity_vis_size: 1.0f
 			id: "004A026F63A19544"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "4827D05CCCBA7C99"
 				title: "Vertical Dash"
 				type: "checkmark"
 			}]
-			x: -4.0d
-			y: 1.5d
+			x: 4.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["7357034BDA5D0B43"]
 			description: ["&bThunder Stone!&r"]
 			entity_vis_size: 1.0f
 			id: "79E4524FE970ECAA"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "3172AE903C3A61E9"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "42F5688BBF69F12D"
 				item: "irons_spellbooks:lightning_rune"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 5.5d
+			x: 10.0d
+			y: 10.125d
 		}
 		{
 			dependencies: ["79E4524FE970ECAA"]
 			description: ["&bStrongest orb?&r"]
 			entity_vis_size: 1.0f
 			id: "6C8609B36F318112"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "27F61F0BFC0A1C88"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "773F895A0AE8E6BF"
 				item: {
@@ -177,20 +227,21 @@
 				}
 				type: "item"
 			}]
-			x: -2.5d
-			y: 5.5d
+			x: 13.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["79E4524FE970ECAA"]
 			description: ["&bElectricityyyy!&r"]
 			entity_vis_size: 1.0f
 			id: "1238000C6BAC79BF"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "4BD544F0A8980A0C"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "07C35CA2600A69E2"
 				item: {
@@ -207,20 +258,21 @@
 				}
 				type: "item"
 			}]
-			x: 5.5d
-			y: 8.0d
+			x: 13.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["2586BFEEA4D7FB85"]
 			description: ["&bBorrowing other elements cant hurt right?&r"]
 			entity_vis_size: 1.0f
 			id: "665B238F678C0B91"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "789BE18624A1A5EC"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "29CC51468258D807"
@@ -257,20 +309,21 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 10.5d
+			x: 16.0d
+			y: 14.375d
 		}
 		{
 			dependencies: ["79E4524FE970ECAA"]
 			description: ["&bElectro Wizard!!!&r"]
 			entity_vis_size: 1.0f
 			id: "2586BFEEA4D7FB85"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1C01C7EDE4345AA3"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "178FDC6D9D9276F1"
@@ -326,20 +379,21 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 8.5d
+			x: 13.0d
+			y: 14.375d
 		}
 		{
 			dependencies: ["665B238F678C0B91"]
 			description: ["&bThis is not magic anymore...&r"]
 			entity_vis_size: 1.0f
 			id: "1BAAD8730219196D"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "526216ED8808D3CB"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "5B3BC9A607F8765E"
@@ -376,14 +430,15 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 13.0d
+			x: 19.0d
+			y: 14.375d
 		}
 		{
 			dependencies: ["1238000C6BAC79BF"]
 			description: ["&bInduced EMF!&r"]
 			entity_vis_size: 1.0f
 			id: "4B851155DD16183E"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "45B1B06181C84EF6"
@@ -406,28 +461,30 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: 10.0d
+			x: 16.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["79E4524FE970ECAA"]
 			description: ["&bQuite drippy if you ask me&r"]
 			entity_vis_size: 1.0f
 			id: "27625F62829F653D"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "3043C2BFB98F2838"
 				item: "traveloptics:titanlord_scepter_retro"
 				type: "item"
 			}]
-			x: 7.0d
-			y: 5.5d
+			x: 13.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1BAAD8730219196D"]
 			description: ["&bQuite the befitting weapon for the set?&r"]
 			entity_vis_size: 1.0f
 			id: "359C2096D15E702C"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "6E9F6E247E6AE77A"
@@ -450,14 +507,15 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 14.5d
+			x: 22.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["1BAAD8730219196D"]
 			description: ["&bThe alternative.&r"]
 			entity_vis_size: 1.0f
 			id: "6CF1282D10738A4E"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "39E2E4B9065D4E46"
@@ -480,8 +538,102 @@
 				}
 				type: "item"
 			}]
-			x: 0.5d
-			y: 16.5d
+			x: 22.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3082533183B9DA39"]
+			description: ["&6&oHumans stole lightning and put it in wires. Every Stormkin learns this before walking.&r" "" "Wrapped in copper you find a letter nobody answered. Read it."]
+			icon: "minecraft:written_book"
+			id: "4A7E01006D1C9E37"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 1, id: "4A7E01026D1C9E37", item: { Count: 1, id: "minecraft:written_book", tag: { author: "A friend, I hope", title: "The Copper Letter", pages: ["{\"text\": \"To the Stormkin,\\n\\nMy people lock your lightning in wire. I am sorry. I think there is a better way.\"}", "{\"text\": \"Give me one spark, freely. I can show both our peoples that magic and machines can share a wire.\\n\\nPlease write back.\"}"] } }, type: "item" }]
+			tasks: [{ id: "4A7E01016D1C9E37", title: "Take the book", type: "checkmark" }]
+			title: "The Copper Letter"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E01006D1C9E37"]
+			description: ["&6&oStrike one with lightning and it glows. They are carrying something of yours.&r" "" "Kill eight Creepers."]
+			icon: "minecraft:gunpowder"
+			id: "4A7E02006D1C9E37"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 16, id: "4A7E02026D1C9E37", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E02016D1C9E37", entity: "minecraft:creeper", entity_use_tag: false, type: "kill", value: 8L }]
+			title: "Stolen Spark"
+			x: 7.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E02006D1C9E37"]
+			description: ["&6&oA storm that stops is only weather.&r" "" "Kill 15 monsters while sprinting. Earlier kills count."]
+			icon: "minecraft:sugar"
+			id: "4A7E03006D1C9E37"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 24, id: "4A7E03026D1C9E37", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E03016D1C9E37", icon: "minecraft:sugar", title: "Kill 15 monsters while sprinting", type: "custom" }]
+			title: "Never Standing Still"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E03006D1C9E37" "3C6500736BA4FCB9"]
+			description: ["&6&oOnly one person alive still remembers that day.&r" "" "Use the Hero Gem and talk to Zeliot in the Leaders' Hall. Say you found the book."]
+			icon: "kubejs:hero_gem"
+			id: "4A7E04006D1C9E37"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ id: "4A7E04026D1C9E37", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E04016D1C9E37", icon: "kubejs:hero_gem", title: "Talk to Zeliot", type: "custom" }]
+			title: "Ask Zeliot"
+			x: 13.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E04006D1C9E37" "79D58811F20E6909"]
+			description: ["&6&oThe Warden's scythe hums like a machine and cuts like a spell. Both at once, just as the letter promised. He was human, and he made it work alone.&r" "" "You can only choose once what to do about it."]
+			icon: "minecraft:paper"
+			id: "4A7E05006D1C9E37"
+			shape: "hexagon"
+			size: 1.75d
+			max_completable_dependents: 1
+			rewards: [{ id: "4A7E05026D1C9E37", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E05016D1C9E37", title: "Remember the Warden", type: "checkmark" }]
+			title: "One Spark"
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E37"]
+			description: ["&6&oYou send one spark down a human wire, freely given.&r" "" "&cChoosing this locks \"Outrun the Guilt\".&r" "" "&aYou get 10% stronger lightning magic for as long as you stay Stormkin.&r"]
+			icon: "minecraft:lightning_rod"
+			id: "4A7E06006D1C9E37"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E06026D1C9E37", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E06016D1C9E37", title: "Choose", type: "checkmark" }]
+			title: "Share the Spark"
+			x: 21.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E37"]
+			description: ["&6&oYou run until the thunder is behind you.&r" "" "&cChoosing this locks \"Share the Spark\".&r" "" "&aYou get 5% more speed for as long as you stay Stormkin.&r"]
+			icon: "minecraft:leather_boots"
+			id: "4A7E07006D1C9E37"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E07026D1C9E37", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E07016D1C9E37", title: "Choose", type: "checkmark" }]
+			title: "Outrun the Guilt"
+			x: 21.0d
+			y: -0.75d
 		}
 	]
 	title: "Stormkin"

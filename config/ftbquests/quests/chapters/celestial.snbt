@@ -1,4 +1,5 @@
 {
+	autofocus_id: "4A7E03006D1C9E36"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "celestial"
@@ -11,6 +12,48 @@
 		}
 	}
 	id: "03DD4612C1C0B4FE"
+	images: [
+		{
+			alpha: 255
+			height: 7.583d
+			image: "gate:textures/quests/story_celestial.png"
+			order: -3
+			rotation: 0.0d
+			width: 24.792d
+			x: 12.875d
+			y: -2.5d
+		}
+		{
+			alpha: 255
+			height: 16.042d
+			image: "gate:textures/quests/path_celestial.png"
+			order: -3
+			rotation: 0.0d
+			width: 18.083d
+			x: 10.0d
+			y: 8.125d
+		}
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_celestial.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_celestial.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 10.875d
+			y: -8.25d
+		}
+	]
 	order_index: 6
 	quest_links: [ ]
 	quests: [
@@ -18,7 +61,8 @@
 			description: ["You are born as Celestial."]
 			entity_vis_size: 1.0f
 			id: "4D7482A9F39C697E"
-			size: 1.5d
+			shape: "octagon"
+			size: 2.75d
 			tasks: [{
 				icon: {
 					Count: 1
@@ -39,12 +83,13 @@
 			description: ["&eIf you havent already noticed, you are given a holy echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
 			entity_vis_size: 1.0f
 			id: "4C0617C9D124413E"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "43D9F1C8704F9E61"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "75A31145FF8A82C8"
 				item: {
@@ -56,72 +101,76 @@
 				type: "item"
 				weak_nbt_match: true
 			}]
-			x: -3.5d
-			y: -2.0d
+			x: 4.0d
+			y: 9.875d
 		}
 		{
 			dependencies: ["4C0617C9D124413E"]
 			description: ["&eThe basis of your HOLY runes!&r"]
 			entity_vis_size: 1.0f
 			id: "030C90D92ECB239B"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "65D814A6FED76353"
 				item: "irons_spellbooks:divine_pearl"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 0.0d
+			x: 7.0d
+			y: 9.875d
 		}
 		{
 			dependencies: ["4D7482A9F39C697E"]
 			description: ["&eAngels have the innate ability to launch themselves up for flight. Simply press the default keybind \"G\"&r"]
 			entity_vis_size: 1.0f
 			id: "0CA3857F1F027655"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "607B2ABC360DFBC4"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "6977813F794B19C0"
 				title: "Ultimate Flight!"
 				type: "checkmark"
 			}]
-			x: 2.0d
-			y: -3.0d
+			x: 4.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["030C90D92ECB239B"]
 			description: ["&eQuite the holy tablet!&r"]
 			entity_vis_size: 1.0f
 			id: "34A865F38EC8FECB"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7A268975DEBAF07F"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "612952569090006E"
 				item: "irons_spellbooks:holy_rune"
 				type: "item"
 			}]
-			x: -5.0d
-			y: -6.5d
+			x: 10.0d
+			y: 9.875d
 		}
 		{
 			dependencies: ["34A865F38EC8FECB"]
 			description: ["&eThe divine orb!&r"]
 			entity_vis_size: 1.0f
 			id: "5348F0E04B5E05E6"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1E3409CF0BDA0DE1"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "4C5D120D89D68DAD"
 				item: {
@@ -133,8 +182,8 @@
 				}
 				type: "item"
 			}]
-			x: -8.5d
-			y: -6.5d
+			x: 13.0d
+			y: 11.0d
 		}
 		{
 			can_repeat: true
@@ -146,12 +195,13 @@
 			]
 			entity_vis_size: 1.0f
 			id: "08C29E46E85E5750"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "06C1D81F09AE99F6"
 				table_id: 3116736367618900305L
 				type: "random"
 			}]
-			size: 1.5d
 			tasks: [{
 				consume_items: true
 				count: 20L
@@ -177,20 +227,21 @@
 				type: "item"
 			}]
 			title: "Scroll Shop"
-			x: -11.0d
-			y: -9.0d
+			x: 16.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["34A865F38EC8FECB"]
 			description: ["&eThe priest set! Gives the everlasting divine protection!&r"]
 			entity_vis_size: 1.0f
 			id: "54FF469CDAE4CE11"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1E41D7EE7AC695B0"
 				type: "xp"
 				xp: 1000
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "7365FB3187BFF334"
@@ -246,20 +297,21 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: -9.5d
+			x: 13.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["34A865F38EC8FECB"]
 			description: ["&eSimple but holy!&r"]
 			entity_vis_size: 1.0f
 			id: "799E6CC389C6E580"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "4967176D16591609"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "32DB27A244787DBF"
 				item: {
@@ -276,20 +328,21 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: -6.5d
+			x: 13.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["34A865F38EC8FECB"]
 			description: ["&eA befitting weapon for an angel!&r"]
 			entity_vis_size: 1.0f
 			id: "375432C62A362F9B"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "74B850776A731047"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "6AF258165F850A30"
 				item: {
@@ -311,20 +364,21 @@
 				}
 				type: "item"
 			}]
-			x: -12.5d
-			y: -2.5d
+			x: 13.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["375432C62A362F9B"]
 			description: ["&eAn Archangels' trusty arsenal!&r"]
 			entity_vis_size: 1.0f
 			id: "16EF23B215F39796"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "4E273BFA54348AEC"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "21A2B9F57D8DC2B2"
 				item: {
@@ -346,8 +400,102 @@
 				}
 				type: "item"
 			}]
-			x: -16.0d
-			y: -2.5d
+			x: 16.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["4D7482A9F39C697E"]
+			description: ["&6&oThe temple gives shelter to everyone. It says so over the gate, in gold.&r" "" "Behind the altar you find the log of everyone who asked. Read it."]
+			icon: "minecraft:written_book"
+			id: "4A7E01006D1C9E36"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 1, id: "4A7E01026D1C9E36", item: { Count: 1, id: "minecraft:written_book", tag: { author: "Novice K.", title: "Gate Log", pages: ["{\"text\": \"Temple Gate Log\\n\\nA widow. Let in.\\nA thief. Let in.\\nA dog. Let in, twice.\"}", "{\"text\": \"A human mage, hunted by his own. Asked for one night.\\n\\nNo soul. Not let in.\\n\\nIt rained.\"}"] } }, type: "item" }]
+			tasks: [{ id: "4A7E01016D1C9E36", title: "Take the book", type: "checkmark" }]
+			title: "Gate Log"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E01006D1C9E36"]
+			description: ["&6&oThe dead were promised peace. Someone keeps waking them up.&r" "" "Kill three Necromancers. They come out at night."]
+			icon: "minecraft:skeleton_skull"
+			id: "4A7E02006D1C9E36"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 16, id: "4A7E02026D1C9E36", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E02016D1C9E36", entity: "irons_spellbooks:necromancer", entity_use_tag: false, type: "kill", value: 3L }]
+			title: "Let Them Rest"
+			x: 7.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E02006D1C9E36"]
+			description: ["&6&oIt is kinder than it looks.&r" "" "Kill 20 undead monsters. Earlier kills count."]
+			icon: "minecraft:golden_sword"
+			id: "4A7E03006D1C9E36"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 24, id: "4A7E03026D1C9E36", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E03016D1C9E36", icon: "minecraft:golden_sword", title: "Kill 20 undead monsters", type: "custom" }]
+			title: "Mercy"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E03006D1C9E36" "3C6500736BA4FCB9"]
+			description: ["&6&oOnly one person alive still remembers that day.&r" "" "Use the Hero Gem and talk to Kaska in the Leaders' Hall. Say you found the book."]
+			icon: "kubejs:hero_gem"
+			id: "4A7E04006D1C9E36"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ id: "4A7E04026D1C9E36", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E04016D1C9E36", icon: "kubejs:hero_gem", title: "Talk to Kaska", type: "custom" }]
+			title: "Ask Kaska"
+			x: 13.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E04006D1C9E36" "79D58811F20E6909"]
+			description: ["&6&oYou prayed over the Warden's body and felt a soul leave. A human soul, tired and grieving. It was the one your temple wrote off as missing.&r" "" "You can only choose once what to do about it."]
+			icon: "minecraft:paper"
+			id: "4A7E05006D1C9E36"
+			shape: "hexagon"
+			size: 1.75d
+			max_completable_dependents: 1
+			rewards: [{ id: "4A7E05026D1C9E36", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E05016D1C9E36", title: "Remember the Warden", type: "checkmark" }]
+			title: "No Soul"
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E36"]
+			description: ["&6&oYou light one candle for him. It does not go out.&r" "" "&cChoosing this locks \"Open the Gate\".&r" "" "&aYou get 10% stronger holy magic for as long as you stay a Celestial.&r"]
+			icon: "minecraft:candle"
+			id: "4A7E06006D1C9E36"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E06026D1C9E36", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E06016D1C9E36", title: "Choose", type: "checkmark" }]
+			title: "Light a Candle"
+			x: 21.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E36"]
+			description: ["&6&oYou take the temple gate off its hinges.&r" "" "&cChoosing this locks \"Light a Candle\".&r" "" "&aYou get 2 extra hearts for as long as you stay a Celestial.&r"]
+			icon: "minecraft:iron_door"
+			id: "4A7E07006D1C9E36"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E07026D1C9E36", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E07016D1C9E36", title: "Choose", type: "checkmark" }]
+			title: "Open the Gate"
+			x: 21.0d
+			y: -0.75d
 		}
 	]
 	title: "Celestial"

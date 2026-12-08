@@ -1,10 +1,53 @@
 {
+	autofocus_id: "4A7E03006D1C9E32"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "elves"
 	group: "0FFECF43B1AA7173"
 	icon: "minecraft:feather"
 	id: "3EC3407131B0D126"
+	images: [
+		{
+			alpha: 255
+			height: 7.583d
+			image: "gate:textures/quests/story_elf.png"
+			order: -3
+			rotation: 0.0d
+			width: 24.792d
+			x: 12.875d
+			y: -2.5d
+		}
+		{
+			alpha: 255
+			height: 23.917d
+			image: "gate:textures/quests/path_elf.png"
+			order: -3
+			rotation: 0.0d
+			width: 15.167d
+			x: 8.75d
+			y: 11.5d
+		}
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_elf.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_elf.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 10.875d
+			y: -8.25d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -12,7 +55,8 @@
 			description: ["You are born as an elf"]
 			entity_vis_size: 1.0f
 			id: "7C4474A24A9EF35C"
-			size: 1.5d
+			shape: "octagon"
+			size: 2.75d
 			tasks: [{
 				icon: "minecraft:feather"
 				id: "2ED0C04B474E8B81"
@@ -32,12 +76,13 @@
 			]
 			entity_vis_size: 1.0f
 			id: "42B748EA94C96961"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "49E1616869A2E076"
 				table_id: 2531735422939381735L
 				type: "random"
 			}]
-			size: 1.5d
 			tasks: [{
 				consume_items: true
 				count: 20L
@@ -63,8 +108,8 @@
 				type: "item"
 			}]
 			title: "Scroll Shop"
-			x: 10.5d
-			y: 2.0d
+			x: 10.0d
+			y: 11.0d
 		}
 		{
 			dependencies: [
@@ -74,6 +119,7 @@
 			description: ["&2Despite its looks, it is one the key ingredients to nurture the nature element! Dont throw it away!&r"]
 			entity_vis_size: 1.0f
 			id: "6F29BD98EB206BA7"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "0FC5BDFA71AA3C21"
@@ -81,27 +127,29 @@
 				type: "item"
 			}]
 			title: "Nature's Delicacy"
-			x: 3.5d
-			y: -2.5d
+			x: 7.0d
+			y: 6.5d
 		}
 		{
 			description: ["&2The specific rune for Nature!&r"]
 			entity_vis_size: 1.0f
 			id: "7988DA96BA823373"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "491903410219A4C9"
 				item: "irons_spellbooks:nature_rune"
 				type: "item"
 			}]
-			x: 7.5d
-			y: -2.5d
+			x: 4.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["7C4474A24A9EF35C"]
 			description: ["&2If you havent already noticed, you are given a nature echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
 			entity_vis_size: 1.0f
 			id: "0AF286964246E0A0"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "005A2B9560DA250B"
@@ -114,20 +162,21 @@
 				type: "item"
 				weak_nbt_match: true
 			}]
-			x: 3.5d
-			y: 2.0d
+			x: 4.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["7988DA96BA823373"]
 			description: ["&2First tier Nature set! This will get you by in the beginning!&r"]
 			entity_vis_size: 1.0f
 			id: "2C9971687AED33F8"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "651FC62E6CA8C551"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "143F975F3833A415"
@@ -183,20 +232,21 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: -5.0d
+			x: 7.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["2C9971687AED33F8"]
 			description: ["&2Second tier! A bit hard to get for a small margin!&r"]
 			entity_vis_size: 1.0f
 			id: "6FEA7F0C0B73D2E4"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "5026A100FA4BFB29"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "0DF58B8D146FB5BC"
@@ -252,20 +302,21 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: -5.0d
+			x: 10.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["6FEA7F0C0B73D2E4"]
 			description: ["&2Direct Upgrade! The strongest Nature Armor you can get!&r"]
 			entity_vis_size: 1.0f
 			id: "051A7219217F8735"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "3B372DC29F5A5B08"
 				type: "xp"
 				xp: 2000
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "6B36D42E6E3DF9B8"
@@ -302,14 +353,15 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: -5.0d
+			x: 13.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7988DA96BA823373"]
 			description: ["&2The ULTIMATE Nature ORB&r"]
 			entity_vis_size: 1.0f
 			id: "141B2F2DDD1FBE62"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "5B843831894EF8A8"
@@ -322,20 +374,21 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: -1.0d
+			x: 7.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["7988DA96BA823373"]
 			description: ["&2A direct component to your build!&r"]
 			entity_vis_size: 1.0f
 			id: "32D7F7BDAAF0D7AB"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "41684686A9554705"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "3B1FF94D337BD609"
 				item: {
@@ -352,14 +405,15 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: -6.5d
+			x: 7.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["32D7F7BDAAF0D7AB"]
 			description: ["&2The previous' cooler brother&r"]
 			entity_vis_size: 1.0f
 			id: "73D6F90C30877A74"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "11A1CFB2A9F2344C"
@@ -377,58 +431,61 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: -10.0d
+			x: 10.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["7988DA96BA823373"]
 			description: ["&2Spell Power is very important! So here are some cool weapons you can get!&r"]
 			entity_vis_size: 1.0f
 			id: "3BEB138BE665BF6B"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "4DBA0C1BD443EB93"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "0CACE26C1793439A"
 				title: "Weaponmaster"
 				type: "checkmark"
 			}]
-			x: 12.5d
-			y: -2.5d
+			x: 7.0d
+			y: 17.75d
 		}
 		{
 			dependencies: ["3BEB138BE665BF6B"]
 			description: ["&2Lizard King!&r"]
 			entity_vis_size: 1.0f
 			id: "7F05D5A606BB59C4"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "6387BE5AF78FE66F"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "181D86103663D63D"
 				item: "traveloptics:titanlord_scepter"
 				type: "item"
 			}]
-			x: 13.0d
-			y: 0.5d
+			x: 10.0d
+			y: 15.5d
 		}
 		{
 			dependencies: ["3BEB138BE665BF6B"]
 			description: ["&2Quite the contradiction!&r"]
 			entity_vis_size: 1.0f
 			id: "4CC7C7A46C2943E3"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "5C7CD3B4442436AF"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "76E9B2B1734EB42A"
 				item: {
@@ -450,20 +507,21 @@
 				}
 				type: "item"
 			}]
-			x: 16.0d
-			y: -1.0d
+			x: 10.0d
+			y: 17.75d
 		}
 		{
 			dependencies: ["3BEB138BE665BF6B"]
 			description: ["&2Now thats more like it!&r"]
 			entity_vis_size: 1.0f
 			id: "081CE96AEB9384D3"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1028DCA2C0309038"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "1EB2FB05C5C25870"
 				item: {
@@ -485,8 +543,102 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: -3.0d
+			x: 10.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["7C4474A24A9EF35C"]
+			description: ["&6&oElves say the forest picked them. They say it often, usually to people who did not ask.&r" "" "In the roots of an old tree you find the choir's book of refusals. Read it."]
+			icon: "minecraft:written_book"
+			id: "4A7E01006D1C9E32"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 1, id: "4A7E01026D1C9E32", item: { Count: 1, id: "minecraft:written_book", tag: { author: "The Choir", title: "Songs Not Taught", pages: ["{\"text\": \"Songs Not Taught\\n\\nBeing a list of those who asked and were refused.\"}", "{\"text\": \"A bird. (Too loud.)\\nA troll. (Ate the songbook.)\\n\\nA human in a hood. We laughed for three verses. He thanked us and wrote down the tune.\"}"] } }, type: "item" }]
+			tasks: [{ id: "4A7E01016D1C9E32", title: "Take the book", type: "checkmark" }]
+			title: "Songs Not Taught"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E01006D1C9E32"]
+			description: ["&6&oYou can hear a tree fall from a day's walk away. Lately there is always one falling.&r" "" "Kill five Pillagers."]
+			icon: "minecraft:crossbow"
+			id: "4A7E02006D1C9E32"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 16, id: "4A7E02026D1C9E32", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E02016D1C9E32", entity: "minecraft:pillager", entity_use_tag: false, type: "kill", value: 5L }]
+			title: "Axes in the Wood"
+			x: 7.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E02006D1C9E32"]
+			description: ["&6&oAn elf who gets close enough to be hit has already made a mistake.&r" "" "Kill 15 monsters from a distance, with arrows or spells. Earlier kills count."]
+			icon: "minecraft:bow"
+			id: "4A7E03006D1C9E32"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 24, id: "4A7E03026D1C9E32", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E03016D1C9E32", icon: "minecraft:bow", title: "Kill 15 monsters from a distance", type: "custom" }]
+			title: "Unseen Hand"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E03006D1C9E32" "3C6500736BA4FCB9"]
+			description: ["&6&oOnly one person alive still remembers that day.&r" "" "Use the Hero Gem and talk to Linaeth in the Leaders' Hall. Say you found the book."]
+			icon: "kubejs:hero_gem"
+			id: "4A7E04006D1C9E32"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ id: "4A7E04026D1C9E32", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E04016D1C9E32", icon: "kubejs:hero_gem", title: "Talk to Linaeth", type: "custom" }]
+			title: "Ask Linaeth"
+			x: 13.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E04006D1C9E32" "79D58811F20E6909"]
+			description: ["&6&oIn the Warden's library a pressed flower marks a page. You know the kind. It only opens for a song. He was the human your choir laughed at.&r" "" "You can only choose once what to do about it."]
+			icon: "minecraft:paper"
+			id: "4A7E05006D1C9E32"
+			shape: "hexagon"
+			size: 1.75d
+			max_completable_dependents: 1
+			rewards: [{ id: "4A7E05026D1C9E32", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E05016D1C9E32", title: "Remember the Warden", type: "checkmark" }]
+			title: "The Flower"
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E32"]
+			description: ["&6&oYou plant it where the choir can see it.&r" "" "&cChoosing this locks \"Sing His Verse\".&r" "" "&aYou get 10% stronger nature magic for as long as you stay an Elf.&r"]
+			icon: "minecraft:poppy"
+			id: "4A7E06006D1C9E32"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E06026D1C9E32", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E06016D1C9E32", title: "Choose", type: "checkmark" }]
+			title: "Plant the Flower"
+			x: 21.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E32"]
+			description: ["&6&oYou sing it, badly, all the way home. It makes the road feel short.&r" "" "&cChoosing this locks \"Plant the Flower\".&r" "" "&aYou get 5% more speed for as long as you stay an Elf.&r"]
+			icon: "minecraft:note_block"
+			id: "4A7E07006D1C9E32"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E07026D1C9E32", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E07016D1C9E32", title: "Choose", type: "checkmark" }]
+			title: "Sing His Verse"
+			x: 21.0d
+			y: -0.75d
 		}
 	]
 	title: "Elves"

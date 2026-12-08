@@ -172,27 +172,68 @@ test("Miasma: extra drops only from corrupted monsters killed by a player", () =
   assert.deepEqual([drops(true, {}), drops(true, null), drops(false, {})], [2, 0, 0]);
 });
 
-function human(done = []) {
-  const g = load("kubejs/server_scripts/ftbQuests/humanStory.js", { FTBQuests: { getServerDataFromPlayer: () => ({ isCompleted: (q) => done.includes(q) }) } });
-  g.player = { mods: [], persistentData: data(), isPlayer: () => true, modifyAttribute(...a) { this.mods.push(a[0]); } };
+// id, race, leader, kills needed, quest chapter
+const STORIES = [[0, "human", "Prometheus", 25, "the_beginning"], [1, "vampire", "Vlad", 15, "vampier"], [2, "elf", "Linaeth", 15, "elves"], [3, "orc", "Or'Fal", 20, "orcs"], [4, "merfolk", "Mer'Kol", 15, "merfolk"],
+  [5, "dragonborne", "Sirith", 15, "dragonborne"], [6, "angel", "Kaska", 20, "celestial"], [7, "stormkin", "Zeliot", 15, "stormkin"], [8, "yeti", "Ye'R", 15, "yeti"], [9, "enderian", "Endronuscalia", 15, "enderian"]];
+const sid = (id, q, part = 0) => `4A7E0${q}0${part}6D1C9E3${id}`;
+function story(done = [], race = "human", o = {}) {
+  const g = load("kubejs/server_scripts/ftbQuests/raceStories.js", { getOriginRace: () => ({ toString: () => `"gate:${race}"` }), FTBQuests: { getServerDataFromPlayer: () => ({ isCompleted: (q) => done.includes(q) }) } });
+  g.player = { mods: [], removed: [], y: o.y ?? 70, persistentData: data(), isPlayer: () => true, isInWater: () => !!o.water, onGround: () => !o.air, isSprinting: () => !!o.sprint, blockPosition: () => ({}),
+    level: { isNight: () => !!o.night, getBiome: () => ({ value: () => ({ coldEnoughToSnow: () => !!o.snow }) }) },
+    modifyAttribute(...a) { this.mods.push(a); }, removeAttribute(...a) { this.removed.push(a); } };
+  g.mob = Object.assign(new g.Monster(), { isUndead: () => !!o.undead });
+  g.source = { getPlayer: () => g.player, getType: () => (o.ranged ? "arrow" : "player") };
   return g;
 }
-test("Human: only monsters shot by a player count, up to 25", () => {
-  const g = human(), k = (who, mob, client = false) => g.fire("Gun.entityKillByGun", { getLogicalSide: () => ({ isClient: () => client }), getAttacker: () => who, getKilledEntity: () => mob });
-  k(g.player, {}); k(null, new g.Monster()); k(g.player, new g.Monster(), true);
-  assert.equal(g.player.persistentData.getInt("gateGunKills"), 0);
-  for (let i = 0; i < 30; i++) k(g.player, new g.Monster());
-  assert.equal(g.player.persistentData.getInt("gateGunKills"), 25);
-});
-for (const [name, done, who, dim, want] of [
-  ["counts after the gun quest", ["4A7E03006D1C9E30"], "Prometheus, Human", "gate:leaders_world", true], ["does not count before it", [], "Prometheus, Human", "gate:leaders_world", false],
-  ["does not count with another leader", ["4A7E03006D1C9E30"], "Vlad, Vampire", "gate:leaders_world", false], ["does not count outside the hall", ["4A7E03006D1C9E30"], "Prometheus, Human", "minecraft:overworld", false],
-]) test("Human: talking to Prometheus " + name, () => {
-  const g = human(done);
-  g.fire("Item.entityInteracted", { level: { isClientSide: () => false, getDimension: () => dim }, getTarget: () => ({ getName: () => ({ getString: () => who }) }), getPlayer: () => g.player });
-  assert.equal(g.player.persistentData.getBoolean("gateMetPrometheus"), want);
-});
-for (const [name, done, want] of [["no choice", [], []], ["burning the list", ["4A7E06006D1C9E30"], ["taa:bullet_gundamage"]], ["writing his name", ["4A7E07006D1C9E30"], ["irons_spellbooks:max_mana"]]])
-  test("Human: bonus after " + name + " comes back on login and respawn", () => {
-    for (const ev of ["Player.loggedIn", "Player.respawned"]) { const g = human(done); g.fire(ev, { player: g.player }); assert.deepEqual(g.player.mods, want); }
+for (const [id, race, leader, need, chapter] of STORIES) {
+  const quest = (n) => byId.get(sid(id, n));
+  test(`${race}: seven story quests, in order, in the right chapter`, () => {
+    for (let n = 1; n <= 7; n++) { assert.equal(quest(n)?.chapter, chapter); if (n > 1) assert.ok(quest(n).dependencies.includes(sid(id, Math.min(n - 1, 5)))); }
+    assert.ok(quest(4).dependencies.includes("3C6500736BA4FCB9"), "needs the Hero Gem");
+    assert.ok(quest(5).dependencies.includes("79D58811F20E6909"), "needs the Night Warden");
+    assert.equal(quest(5).max_completable_dependents, "1");
   });
+  test(`${race}: the twist stays hidden until the Warden dies`, () => {
+    for (let n = 1; n <= 4; n++) assert.doesNotMatch(JSON.stringify(quest(n)), /warden/i);
+  });
+  for (const [name, done, who, dim, want] of [["counts", [sid(id, 3)], leader, "gate:leaders_world", true], ["needs the trial first", [], leader, "gate:leaders_world", false], ["must be in the hall", [sid(id, 3)], leader, "minecraft:overworld", false], ["must be the right leader", [sid(id, 3)], "Someone", "gate:leaders_world", false]])
+    test(`${race}: talking to ${leader} ${name}`, () => {
+      const g = story(done, race);
+      g.fire("Item.entityInteracted", { level: { isClientSide: () => false, getDimension: () => dim }, getTarget: () => ({ getName: () => ({ getString: () => who + ", Leader" }) }), getPlayer: () => g.player });
+      assert.equal(g.player.persistentData.getBoolean("gateMet_" + race), want);
+    });
+  test(`${race}: the bonus follows the choice and the race`, () => {
+    for (const q of [6, 7]) for (const ev of ["Player.loggedIn", "Player.respawned"]) {
+      const same = story([sid(id, q)], race); same.fire(ev, { player: same.player }); assert.equal(same.player.mods.length, 1);
+      const other = story([sid(id, q)], "someone_else"); other.fire(ev, { player: other.player }); assert.equal(other.player.mods.length, 0); assert.equal(other.player.removed.length, 1);
+    }
+    const none = story([], race); none.fire("Player.loggedIn", { player: none.player }); assert.equal(none.player.mods.length + none.player.removed.length, 0);
+  });
+}
+for (const [trial, on, off, need] of [["night", { night: 1 }, {}, 15], ["ranged", { ranged: 1 }, {}, 15], ["melee", {}, { ranged: 1 }, 20], ["water", { water: 1 }, {}, 15], ["air", { air: 1 }, {}, 15], ["undead", { undead: 1 }, {}, 20], ["sprint", { sprint: 1 }, {}, 15], ["snow", { snow: 1 }, {}, 15], ["deep", { y: -5 }, {}, 15]])
+  test(`trial: ${trial} counts only the right kills, up to ${need}`, () => {
+    for (const [o, times, want] of [[on, 1, 1], [on, need + 5, need], [off, 3, 0]]) {
+      const g = story([], "x", o);
+      for (let i = 0; i < times; i++) g.fire("Entity.death", { entity: g.mob, source: g.source });
+      g.fire("Entity.death", { entity: {}, source: g.source });
+      g.fire("Entity.death", { entity: g.mob, source: { getPlayer: () => null } });
+      assert.equal(g.player.persistentData.getInt("gateTrial_" + trial), want);
+    }
+  });
+test("trial: gun counts monsters shot by a player, up to 25", () => {
+  const g = story(), k = (who, mob, client = false) => g.fire("Gun.entityKillByGun", { getLogicalSide: () => ({ isClient: () => client }), getAttacker: () => who, getKilledEntity: () => mob });
+  k(g.player, {}); k(null, g.mob); k(g.player, g.mob, true);
+  assert.equal(g.player.persistentData.getInt("gateTrial_gun"), 0);
+  for (let i = 0; i < 30; i++) k(g.player, g.mob);
+  assert.equal(g.player.persistentData.getInt("gateTrial_gun"), 25);
+});
+
+// ---------- questbook look
+test("every questbook picture made for GATE exists", () => {
+  for (const c of chapters) for (const i of c.images ?? []) if (i.image.startsWith("gate:")) assert.ok(fs.existsSync(path.join(ROOT, "kubejs/assets/gate", i.image.slice(5))), i.image);
+  for (const m of read("kubejs/assets/ftbquests/ftb_quests_theme.txt").matchAll(/gate:(\S+?\.png)/g)) assert.ok(fs.existsSync(path.join(ROOT, "kubejs/assets/gate", m[1])), m[1]);
+});
+test("no two quests overlap in the race chapters", () => {
+  for (const r of RACES) { const l = quests.filter((q) => q.chapter === r);
+    l.forEach((a, i) => l.slice(i + 1).forEach((b) => assert.ok(Math.hypot(parseFloat(a.x) - parseFloat(b.x), parseFloat(a.y) - parseFloat(b.y)) >= 1.75, `${r}: ${a.title ?? a.id} and ${b.title ?? b.id}`))); }
+});

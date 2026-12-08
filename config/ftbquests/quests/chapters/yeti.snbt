@@ -1,4 +1,5 @@
 {
+	autofocus_id: "4A7E03006D1C9E38"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "yeti"
@@ -11,6 +12,48 @@
 		}
 	}
 	id: "73AF92231957EA83"
+	images: [
+		{
+			alpha: 255
+			height: 7.583d
+			image: "gate:textures/quests/story_yeti.png"
+			order: -3
+			rotation: 0.0d
+			width: 24.792d
+			x: 12.875d
+			y: -2.5d
+		}
+		{
+			alpha: 255
+			height: 16.042d
+			image: "gate:textures/quests/path_yeti.png"
+			order: -3
+			rotation: 0.0d
+			width: 21.583d
+			x: 11.5d
+			y: 8.125d
+		}
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_yeti.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_yeti.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 10.875d
+			y: -8.25d
+		}
+	]
 	order_index: 8
 	quest_links: [ ]
 	quests: [
@@ -18,7 +61,8 @@
 			description: ["You are born as Yeti."]
 			entity_vis_size: 1.0f
 			id: "07E45A505EE949F5"
-			size: 1.5d
+			shape: "octagon"
+			size: 2.75d
 			tasks: [{
 				icon: {
 					Count: 1
@@ -44,12 +88,13 @@
 			]
 			entity_vis_size: 1.0f
 			id: "0AB2ABBEF12A66EC"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "283DAE6D8EE2F6C5"
 				table_id: 6168589676221691336L
 				type: "random"
 			}]
-			size: 1.5d
 			tasks: [{
 				consume_items: true
 				count: 20L
@@ -75,39 +120,41 @@
 				type: "item"
 			}]
 			title: "Scroll Shop"
-			x: 0.0d
-			y: 12.5d
+			x: 16.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["07E45A505EE949F5"]
 			description: ["&3Found in the vast winter biomes, these guys are quite a trip to get.&r"]
 			entity_vis_size: 1.0f
 			id: "4ED3195062A58E3D"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "241354076007EA66"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "26A0D419451CAA48"
 				item: "irons_spellbooks:frozen_bone"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 4.0d
+			x: 4.0d
+			y: 9.125d
 		}
 		{
 			dependencies: ["07E45A505EE949F5"]
 			description: ["&3If you havent already noticed, you are given an ice echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
 			entity_vis_size: 1.0f
 			id: "1F2EEEE772535FBD"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "33F05110BA8278BB"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "0F35D3C45ED70F6A"
 				item: {
@@ -119,8 +166,8 @@
 				type: "item"
 				weak_nbt_match: true
 			}]
-			x: 2.5d
-			y: -2.5d
+			x: 4.0d
+			y: 4.25d
 		}
 		{
 			dependencies: [
@@ -130,31 +177,33 @@
 			description: ["&3An ice cold rock...&r"]
 			entity_vis_size: 1.0f
 			id: "076C6E204337DA5A"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "690B6A5B458AAB02"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "3753C30F84EA3C39"
 				item: "irons_spellbooks:ice_rune"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 6.5d
+			x: 10.0d
+			y: 9.125d
 		}
 		{
 			dependencies: ["076C6E204337DA5A"]
 			description: ["&3Stay frosty!&r"]
 			entity_vis_size: 1.0f
 			id: "4672D79CB0AD82BC"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "46EE61D945125384"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "4A1A31BBB36307D2"
 				item: {
@@ -171,20 +220,21 @@
 				}
 				type: "item"
 			}]
-			x: 7.0d
-			y: 4.0d
+			x: 13.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["4672D79CB0AD82BC"]
 			description: ["&3From defeating the cursed king, you can get this chilly tome!&r"]
 			entity_vis_size: 1.0f
 			id: "449B0AA13ECB6847"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "6FEE7DD3C21EAF9A"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "4BF42731519E1869"
 				item: {
@@ -211,20 +261,21 @@
 				}
 				type: "item"
 			}]
-			x: 7.0d
-			y: 0.0d
+			x: 16.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["076C6E204337DA5A"]
 			description: ["&3The frozen cultist!&r"]
 			entity_vis_size: 1.0f
 			id: "275783C4B86C1A51"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "2F14ADDBE6F4F04F"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "4A59D876E87BCA70"
@@ -280,20 +331,21 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 8.5d
+			x: 13.0d
+			y: 12.125d
 		}
 		{
 			dependencies: ["076C6E204337DA5A"]
 			description: ["&3Cold snowball!&r"]
 			entity_vis_size: 1.0f
 			id: "0009FE66EAFE0F0E"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "0F2A8DA687152867"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "31448CA7C9B9AEA6"
 				item: {
@@ -305,20 +357,21 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 8.5d
+			x: 13.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["275783C4B86C1A51"]
 			description: ["&3Very powerful armor for the ice set! Though, you must feel bad for the guy!&r"]
 			entity_vis_size: 1.0f
 			id: "1D0584BBC5242AC9"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "14312A32E2AC8339"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "0839E62FF127FA47"
@@ -355,34 +408,36 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 12.5d
+			x: 16.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["4ED3195062A58E3D"]
 			description: ["&3You need those spider legs for these... Yuck!&r"]
 			entity_vis_size: 1.0f
 			id: "04AF0AA8C31E3CFF"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "0CE850089830D1C0"
 				item: "irons_spellbooks:ice_venom_vial"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 4.0d
+			x: 7.0d
+			y: 9.125d
 		}
 		{
 			dependencies: ["1D0584BBC5242AC9"]
 			description: ["&3The ultimate Ice Gun!&r"]
 			entity_vis_size: 1.0f
 			id: "0C7BB7DA46BA47DB"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7C2D0CE4BC3AA9A8"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "01956FDEA44AB934"
 				item: {
@@ -404,27 +459,122 @@
 				}
 				type: "item"
 			}]
-			x: 3.5d
-			y: 15.0d
+			x: 19.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["275783C4B86C1A51"]
 			description: ["&3Good ol Ice Stick!&r"]
 			entity_vis_size: 1.0f
 			id: "3CDD20AC78793FD8"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7F3D09996EE1D632"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "2EE786A43E756A0F"
 				item: "irons_spellbooks:ice_staff"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 10.5d
+			x: 16.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["07E45A505EE949F5"]
+			description: ["&6&oYetis will share soup with anyone. Nearly anyone. Nobody likes to talk about the one time.&r" "" "Frozen into the gate you find the keeper's book. Read it."]
+			icon: "minecraft:written_book"
+			id: "4A7E01006D1C9E38"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 1, id: "4A7E01026D1C9E38", item: { Count: 1, id: "minecraft:written_book", tag: { author: "The Gate", title: "Gatekeeper's Book", pages: ["{\"text\": \"Who came to the gate this winter:\\n\\nA goat. Let in. Ate the curtains.\"}", "{\"text\": \"A stranger with more books than food. Elders said no.\\n\\nMorning: footprints.\\n\\nThey only went one way.\"}"] } }, type: "item" }]
+			tasks: [{ id: "4A7E01016D1C9E38", title: "Take the book", type: "checkmark" }]
+			title: "Gatekeeper's Book"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E01006D1C9E38"]
+			description: ["&6&oThey froze on the mountain and never noticed.&r" "" "Kill five Strays. They live in the snow."]
+			icon: "minecraft:snowball"
+			id: "4A7E02006D1C9E38"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 16, id: "4A7E02026D1C9E38", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E02016D1C9E38", entity: "minecraft:stray", entity_use_tag: false, type: "kill", value: 5L }]
+			title: "Cold Company"
+			x: 7.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E02006D1C9E38"]
+			description: ["&6&oOthers call it bad weather. You call it a home advantage.&r" "" "Kill 15 monsters in a snowy place. Earlier kills count."]
+			icon: "minecraft:snow_block"
+			id: "4A7E03006D1C9E38"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 24, id: "4A7E03026D1C9E38", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E03016D1C9E38", icon: "minecraft:snow_block", title: "Kill 15 monsters in the snow", type: "custom" }]
+			title: "Snowed In"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E03006D1C9E38" "3C6500736BA4FCB9"]
+			description: ["&6&oOnly one person alive still remembers that day.&r" "" "Use the Hero Gem and talk to Ye'R in the Leaders' Hall. Say you found the book."]
+			icon: "kubejs:hero_gem"
+			id: "4A7E04006D1C9E38"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ id: "4A7E04026D1C9E38", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E04016D1C9E38", icon: "kubejs:hero_gem", title: "Talk to Ye'R", type: "custom" }]
+			title: "Ask Ye'R"
+			x: 13.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E04006D1C9E38" "79D58811F20E6909"]
+			description: ["&6&oThe Warden's library is cold like an empty house. On a shelf is a goat-chewed curtain ring from your gate. He was human. He kept it all this time.&r" "" "You can only choose once what to do about it."]
+			icon: "minecraft:paper"
+			id: "4A7E05006D1C9E38"
+			shape: "hexagon"
+			size: 1.75d
+			max_completable_dependents: 1
+			rewards: [{ id: "4A7E05026D1C9E38", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E05016D1C9E38", title: "Remember the Warden", type: "checkmark" }]
+			title: "Footprints"
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E38"]
+			description: ["&6&oYou prop the gate open with snow packed hard as stone.&r" "" "&cChoosing this locks \"Carry the Key\".&r" "" "&aYou get 10% stronger ice magic for as long as you stay a Yeti.&r"]
+			icon: "minecraft:ice"
+			id: "4A7E06006D1C9E38"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E06026D1C9E38", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E06016D1C9E38", title: "Choose", type: "checkmark" }]
+			title: "Keep the Gate Open"
+			x: 21.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E38"]
+			description: ["&6&oYe'R gives you the key. You wear it near your heart.&r" "" "&cChoosing this locks \"Keep the Gate Open\".&r" "" "&aYou get 2 extra hearts for as long as you stay a Yeti.&r"]
+			icon: "minecraft:tripwire_hook"
+			id: "4A7E07006D1C9E38"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E07026D1C9E38", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E07016D1C9E38", title: "Choose", type: "checkmark" }]
+			title: "Carry the Key"
+			x: 21.0d
+			y: -0.75d
 		}
 	]
 	title: "Yeti"

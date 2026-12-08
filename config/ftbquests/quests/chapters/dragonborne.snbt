@@ -1,4 +1,5 @@
 {
+	autofocus_id: "4A7E03006D1C9E35"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "dragonborne"
@@ -11,6 +12,48 @@
 		}
 	}
 	id: "7594B28AA63CFF79"
+	images: [
+		{
+			alpha: 255
+			height: 7.583d
+			image: "gate:textures/quests/story_dragonborne.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.083d
+			x: 13.0d
+			y: -2.5d
+		}
+		{
+			alpha: 255
+			height: 21.292d
+			image: "gate:textures/quests/path_dragonborne.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.083d
+			x: 13.0d
+			y: 10.375d
+		}
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_dragonborne.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_dragonborne.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 11.0d
+			y: -8.25d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -18,7 +61,8 @@
 			description: ["You are born as Dragonborne."]
 			entity_vis_size: 1.0f
 			id: "296B59F4C152F4F7"
-			size: 1.5d
+			shape: "octagon"
+			size: 2.75d
 			tasks: [{
 				icon: {
 					Count: 1
@@ -39,6 +83,7 @@
 			description: ["&6If you havent already noticed, you are given a fire echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
 			entity_vis_size: 1.0f
 			id: "29E73F772FC6F42E"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "0C00C879A83FAB60"
@@ -51,65 +96,68 @@
 				type: "item"
 				weak_nbt_match: true
 			}]
-			x: 3.0d
-			y: -2.0d
+			x: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["29E73F772FC6F42E"]
 			description: ["&6Dragons are carnivores so be sure to stack up on lots of livestock!&r"]
 			entity_vis_size: 1.0f
 			id: "3F402F322B47E478"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7F908AA691379784"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "1F590064BB7EA839"
 				item: "minecraft:cooked_beef"
 				type: "item"
 			}]
-			x: 5.5d
-			y: 1.0d
+			x: 7.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3F402F322B47E478"]
 			description: ["&6These are your essential ingredients to make up YOUR runes. Quite tedious but hey it will be worth it.&r"]
 			entity_vis_size: 1.0f
 			id: "56691BB97FA8BA13"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7677C61E4356AC6B"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "19CA55830617A70B"
 				item: "minecraft:blaze_rod"
 				type: "item"
 			}]
-			x: 8.5d
-			y: -3.5d
+			x: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["56691BB97FA8BA13"]
 			description: ["&6The makeup of all your specialty!&r"]
 			entity_vis_size: 1.0f
 			id: "0E5C8787F916F1EE"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "3B13BB275ADF3767"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "57BDB2D2C3E58216"
 				item: "irons_spellbooks:fire_rune"
 				type: "item"
 			}]
-			x: 6.5d
-			y: -9.5d
+			x: 13.0d
+			y: 8.0d
 		}
 		{
 			can_repeat: true
@@ -121,12 +169,13 @@
 			]
 			entity_vis_size: 1.0f
 			id: "398EC1DD5FEE38BF"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "3C835EAF3D469297"
 				table_id: 7310149475470925851L
 				type: "random"
 			}]
-			size: 1.5d
 			tasks: [{
 				consume_items: true
 				count: 20L
@@ -152,20 +201,21 @@
 				type: "item"
 			}]
 			title: "Scroll Shop"
-			x: 5.0d
-			y: -15.5d
+			x: 19.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["0E5C8787F916F1EE"]
 			description: ["&6The FIRE ORB!&r"]
 			entity_vis_size: 1.0f
 			id: "2E0FD7F4C7D6DC24"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "3980B59BA500A8C2"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "741567719B3259CB"
 				item: {
@@ -177,20 +227,21 @@
 				}
 				type: "item"
 			}]
-			x: 8.0d
-			y: -12.5d
+			x: 16.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["0E5C8787F916F1EE"]
 			description: ["&6You can get these through blazes!&r"]
 			entity_vis_size: 1.0f
 			id: "1653D2CF4D222B96"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "0C0EF5CC40CEA61B"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "27CE2B22D46AA62E"
 				item: {
@@ -207,20 +258,21 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: -6.5d
+			x: 16.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["1653D2CF4D222B96"]
 			description: ["&6The Direct Upgrade!&r"]
 			entity_vis_size: 1.0f
 			id: "3A0F2BF5F463F6AD"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "0E4B52494A94CE14"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "622AF354927C36EA"
 				item: {
@@ -255,20 +307,21 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: -11.0d
+			x: 19.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["0E5C8787F916F1EE"]
 			description: ["&6Pyromancer is kind of a cool name!&r"]
 			entity_vis_size: 1.0f
 			id: "298BC0E777C7A3B1"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "66921BF612589C25"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "64FAC1386DF5285B"
@@ -324,20 +377,21 @@
 					type: "item"
 				}
 			]
-			x: 11.0d
-			y: -10.0d
+			x: 16.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["298BC0E777C7A3B1"]
 			description: ["&6A cooler set!&r"]
 			entity_vis_size: 1.0f
 			id: "05C4059BE66BA37A"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "0C706B2CAC783144"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "5FAF436A77E61E2F"
@@ -374,20 +428,21 @@
 					type: "item"
 				}
 			]
-			x: 13.0d
-			y: -7.0d
+			x: 19.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["3A0F2BF5F463F6AD"]
 			description: ["&6A flame katana!&r"]
 			entity_vis_size: 1.0f
 			id: "36DA20B81AA61C71"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "03AE0151DB054C14"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "4CC63FD087298C81"
 				item: {
@@ -409,57 +464,60 @@
 				}
 				type: "item"
 			}]
-			x: 0.5d
-			y: -7.0d
+			x: 22.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["2E0FD7F4C7D6DC24"]
 			entity_vis_size: 1.0f
 			id: "34C30CE484CAA0FC"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "77EF70B56AE2971E"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "2AECD84E75A2BF4F"
 				item: "traveloptics:titanlord_scepter_tectonic"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -12.5d
+			x: 19.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["2E0FD7F4C7D6DC24"]
 			description: ["&6A peculiar one...&r"]
 			entity_vis_size: 1.0f
 			id: "523F8CE9CFABDAE4"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "5B6FC768B267C4A5"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "50066B60DE71DC60"
 				item: "irons_spellbooks:pyrium_staff"
 				type: "item"
 			}]
-			x: 10.0d
-			y: -16.0d
+			x: 19.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["2E0FD7F4C7D6DC24"]
 			description: ["&6Fire Gauntlet!&r"]
 			entity_vis_size: 1.0f
 			id: "53AB997C54258373"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "46966442BBE1CB7D"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "797E40D0A7605637"
 				item: {
@@ -481,20 +539,21 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: -13.5d
+			x: 19.0d
+			y: 15.5d
 		}
 		{
 			dependencies: ["2E0FD7F4C7D6DC24"]
 			description: ["&6Sure does a lot of damage!&r"]
 			entity_vis_size: 1.0f
 			id: "31B1590268976199"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "42E6F89114DF4672"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "05BC524E790A68D4"
 				item: {
@@ -516,8 +575,102 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: -11.0d
+			x: 19.0d
+			y: 17.75d
+		}
+		{
+			dependencies: ["296B59F4C152F4F7"]
+			description: ["&6&oDragons keep gold, grudges and very neat records.&r" "" "Under a cold nest you find the roost's ledger. Read it."]
+			icon: "minecraft:written_book"
+			id: "4A7E01006D1C9E35"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 1, id: "4A7E01026D1C9E35", item: { Count: 1, id: "minecraft:written_book", tag: { author: "The Ledgekeeper", title: "Roost Ledger", pages: ["{\"text\": \"Roost Ledger\\n\\nThose who climbed, and how long they screamed on the way down.\"}", "{\"text\": \"A human mage. Climbed nine days, hands burned raw.\\n\\nSaid the humans were making iron tubes that kill dragons. We laughed.\\n\\nDid not scream.\"}"] } }, type: "item" }]
+			tasks: [{ id: "4A7E01016D1C9E35", title: "Take the book", type: "checkmark" }]
+			title: "Roost Ledger"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E01006D1C9E35"]
+			description: ["&6&oEvery dragon remembers the first thing that ever dared shoot upward.&r" "" "Kill 15 Skeletons."]
+			icon: "minecraft:arrow"
+			id: "4A7E02006D1C9E35"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 16, id: "4A7E02026D1C9E35", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E02016D1C9E35", entity: "minecraft:skeleton", entity_use_tag: false, type: "kill", value: 15L }]
+			title: "Arrows From Below"
+			x: 7.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E02006D1C9E35"]
+			description: ["&6&oThe ground is for people who have no choice.&r" "" "Kill 15 monsters while your feet are off the ground. Earlier kills count."]
+			icon: "minecraft:elytra"
+			id: "4A7E03006D1C9E35"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 24, id: "4A7E03026D1C9E35", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E03016D1C9E35", icon: "minecraft:elytra", title: "Kill 15 monsters off the ground", type: "custom" }]
+			title: "Death From Above"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E03006D1C9E35" "3C6500736BA4FCB9"]
+			description: ["&6&oOnly one person alive still remembers that day.&r" "" "Use the Hero Gem and talk to Sirith in the Leaders' Hall. Say you found the book."]
+			icon: "kubejs:hero_gem"
+			id: "4A7E04006D1C9E35"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ id: "4A7E04026D1C9E35", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E04016D1C9E35", icon: "kubejs:hero_gem", title: "Talk to Sirith", type: "custom" }]
+			title: "Ask Sirith"
+			x: 13.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E04006D1C9E35" "79D58811F20E6909"]
+			description: ["&6&oHis hands were scarred under the gloves, old burns from hot rock. The Warden was the human who climbed nine days to save your kind.&r" "" "You can only choose once what to do about it."]
+			icon: "minecraft:paper"
+			id: "4A7E05006D1C9E35"
+			shape: "hexagon"
+			size: 1.75d
+			max_completable_dependents: 1
+			rewards: [{ id: "4A7E05026D1C9E35", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E05016D1C9E35", title: "Remember the Warden", type: "checkmark" }]
+			title: "Nine Days"
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E35"]
+			description: ["&6&oYou carve his name into the ledge with fire.&r" "" "&cChoosing this locks \"Guard the Climb\".&r" "" "&aYou get 10% stronger fire magic for as long as you stay Dragonborne.&r"]
+			icon: "minecraft:fire_charge"
+			id: "4A7E06006D1C9E35"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E06026D1C9E35", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E06016D1C9E35", title: "Choose", type: "checkmark" }]
+			title: "Carve His Name"
+			x: 21.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E35"]
+			description: ["&6&oYou guard the path yourself. The next climber will be heard.&r" "" "&cChoosing this locks \"Carve His Name\".&r" "" "&aYou get 4 extra armor for as long as you stay Dragonborne.&r"]
+			icon: "minecraft:shield"
+			id: "4A7E07006D1C9E35"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E07026D1C9E35", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E07016D1C9E35", title: "Choose", type: "checkmark" }]
+			title: "Guard the Climb"
+			x: 21.0d
+			y: -0.75d
 		}
 	]
 	title: "Dragonborne"

@@ -1,10 +1,53 @@
 {
+	autofocus_id: "4A7E03006D1C9E33"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "orcs"
 	group: "0FFECF43B1AA7173"
 	icon: "alexsmobs:bone_serpent_tooth"
 	id: "37CB885529D1239D"
+	images: [
+		{
+			alpha: 255
+			height: 7.583d
+			image: "gate:textures/quests/story_orc.png"
+			order: -3
+			rotation: 0.0d
+			width: 24.792d
+			x: 12.875d
+			y: -2.5d
+		}
+		{
+			alpha: 255
+			height: 10.792d
+			image: "gate:textures/quests/path_orc.png"
+			order: -3
+			rotation: 0.0d
+			width: 18.083d
+			x: 10.0d
+			y: 5.875d
+		}
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_orc.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_orc.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 10.875d
+			y: -8.25d
+		}
+	]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
@@ -12,12 +55,13 @@
 			description: ["You are born as an orc"]
 			entity_vis_size: 1.0f
 			id: "52B3058B1A49CE8B"
+			shape: "octagon"
+			size: 2.75d
 			rewards: [{
 				id: "3A13643A76906368"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				icon: "alexsmobs:bone_serpent_tooth"
 				id: "5F4D1FECEB56E979"
@@ -37,12 +81,13 @@
 			]
 			entity_vis_size: 1.0f
 			id: "077E287BB39E3E18"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "607B3C0A26F1DE28"
 				table_id: 1239938732284874214L
 				type: "random"
 			}]
-			size: 1.5d
 			tasks: [{
 				consume_items: true
 				count: 20L
@@ -68,20 +113,21 @@
 				type: "item"
 			}]
 			title: "Scroll Shop"
-			x: -1.5d
-			y: 3.0d
+			x: 16.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["52B3058B1A49CE8B"]
 			description: ["&aIf you havent already noticed, you are given an evocation echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
 			entity_vis_size: 1.0f
 			id: "3120BCD9006F2895"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "326DA9B7CBFE9927"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "1B9A63B5F9BDC900"
 				item: {
@@ -93,52 +139,55 @@
 				type: "item"
 				weak_nbt_match: true
 			}]
-			x: -2.5d
-			y: -2.0d
+			x: 4.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["3120BCD9006F2895"]
 			description: ["&aBeing an Orc means being a greedy rich bastard! For these are the ways to keep you afloat!&r"]
 			entity_vis_size: 1.0f
 			id: "666C8DB25BD8262B"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "6C9A6D0A0B9E121B"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "188A07825522F434"
 				item: "minecraft:emerald"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 0.0d
+			x: 7.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["666C8DB25BD8262B"]
 			description: ["&aThese form the basis of your crafts!&r"]
 			entity_vis_size: 1.0f
 			id: "60E9F30602246999"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "56EA491E5746311F"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "1EA4FEE04582DE5D"
 				item: "irons_spellbooks:evocation_rune"
 				type: "item"
 			}]
-			x: -6.5d
-			y: 3.5d
+			x: 10.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["60E9F30602246999"]
 			description: ["&aThe Essential Orb for the dark magician!&r"]
 			entity_vis_size: 1.0f
 			id: "1FBE05191DC138F3"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "66DF8500E29201B1"
@@ -151,20 +200,21 @@
 				}
 				type: "item"
 			}]
-			x: -2.5d
-			y: 5.5d
+			x: 13.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["60E9F30602246999"]
 			description: ["&aThe one only armor set for evocation! Unfortunately.&r "]
 			entity_vis_size: 1.0f
 			id: "7FC7749EAB4CDCC8"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "0F02E2977A7C1284"
 				type: "xp"
 				xp: 500
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "21CEE94F72C16784"
@@ -220,14 +270,15 @@
 					type: "item"
 				}
 			]
-			x: -4.5d
-			y: 8.0d
+			x: 13.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["60E9F30602246999"]
 			description: ["&aThe only Evocation Power up Book!&r"]
 			entity_vis_size: 1.0f
 			id: "1DCCD983F2CD345F"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "3483FF5D6594FE9B"
@@ -264,8 +315,102 @@
 				}
 				type: "item"
 			}]
-			x: -8.5d
-			y: 7.0d
+			x: 13.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["52B3058B1A49CE8B"]
+			description: ["&6&oOrcs do not write much. When one does, it is worth reading, if only for the spelling.&r" "" "You dig up an old war captain's count. Read it."]
+			icon: "minecraft:written_book"
+			id: "4A7E01006D1C9E33"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 1, id: "4A7E01026D1C9E33", item: { Count: 1, id: "minecraft:written_book", tag: { author: "Captain", title: "Captain's Count", pages: ["{\"text\": \"CAPTAIN'S COUNT\\n\\nElves hit: many.\\nAngels hit: many.\\nHumans hit: some. Humans good at ducking.\"}", "{\"text\": \"Captain's leg broke. Tiny human mage fixed it.\\n\\nOrcs take no gifts. Threw tiny mage in river.\\n\\nLeg feels good.\"}"] } }, type: "item" }]
+			tasks: [{ id: "4A7E01016D1C9E33", title: "Take the book", type: "checkmark" }]
+			title: "Captain's Count"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E01006D1C9E33"]
+			description: ["&6&oThey sit in swamps and throw bottles. No orc has ever forgiven a thrown bottle.&r" "" "Kill three Witches."]
+			icon: "minecraft:glass_bottle"
+			id: "4A7E02006D1C9E33"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 16, id: "4A7E02026D1C9E33", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E02016D1C9E33", entity: "minecraft:witch", entity_use_tag: false, type: "kill", value: 3L }]
+			title: "Pointy Hats"
+			x: 7.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E02006D1C9E33"]
+			description: ["&6&oGuns are loud. Spells are fancy. An orc looks at who they are hitting.&r" "" "Kill 20 monsters up close. Earlier kills count."]
+			icon: "minecraft:iron_axe"
+			id: "4A7E03006D1C9E33"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 24, id: "4A7E03026D1C9E33", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E03016D1C9E33", icon: "minecraft:iron_axe", title: "Kill 20 monsters up close", type: "custom" }]
+			title: "Up Close"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E03006D1C9E33" "3C6500736BA4FCB9"]
+			description: ["&6&oOnly one person alive still remembers that day.&r" "" "Use the Hero Gem and talk to Or'Fal in the Leaders' Hall. Say you found the book."]
+			icon: "kubejs:hero_gem"
+			id: "4A7E04006D1C9E33"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ id: "4A7E04026D1C9E33", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E04016D1C9E33", icon: "kubejs:hero_gem", title: "Talk to Or'Fal", type: "custom" }]
+			title: "Ask Or'Fal"
+			x: 13.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E04006D1C9E33" "79D58811F20E6909"]
+			description: ["&6&oThe Warden fought like a general, but he was small under that cloak. Small and human. He fixed the captain's leg, and your people threw him in a river.&r" "" "You can only choose once what to do about it."]
+			icon: "minecraft:paper"
+			id: "4A7E05006D1C9E33"
+			shape: "hexagon"
+			size: 1.75d
+			max_completable_dependents: 1
+			rewards: [{ id: "4A7E05026D1C9E33", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E05016D1C9E33", title: "Remember the Warden", type: "checkmark" }]
+			title: "Tiny Mage"
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E33"]
+			description: ["&6&oYou build a chair at the war table, human size. It stays empty. It stays.&r" "" "&cChoosing this locks \"Break the Rule\".&r" "" "&aYou get 2 extra hearts for as long as you stay an Orc.&r"]
+			icon: "minecraft:oak_stairs"
+			id: "4A7E06006D1C9E33"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E06026D1C9E33", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E06016D1C9E33", title: "Choose", type: "checkmark" }]
+			title: "Pay the Debt"
+			x: 21.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E33"]
+			description: ["&6&oFrom now on orcs take gifts. You hit the rule stone until it agrees.&r" "" "&cChoosing this locks \"Pay the Debt\".&r" "" "&aYou get 10% more melee damage for as long as you stay an Orc.&r"]
+			icon: "minecraft:cracked_stone_bricks"
+			id: "4A7E07006D1C9E33"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E07026D1C9E33", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E07016D1C9E33", title: "Choose", type: "checkmark" }]
+			title: "Break the Rule"
+			x: 21.0d
+			y: -0.75d
 		}
 	]
 	title: "Orcs"
