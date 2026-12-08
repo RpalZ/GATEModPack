@@ -9,7 +9,7 @@ NativeEvents.onEvent($NegationDamageEvent, (event) => {
   if (!player.isPlayer()) return;
   if (event.getAmount() < player.health) return;
 
-  if (String(getOriginRace(player.nbt)) != "gate:enderian") return;
+  if (getOriginRace(player.nbt) != "gate:enderian") return;
   if (Math.random() >= 0.35) return; // 35% chance
 
   event.setCanceled(true);

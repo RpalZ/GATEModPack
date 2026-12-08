@@ -9,7 +9,7 @@ NativeEvents.onEvent($MightyArmorDamageEvent, (event) => {
   if (!player.isPlayer()) return;
   if (event.getAmount() < player.health) return;
 
-  if (String(getOriginRace(player.nbt)) != "gate:dragonborne") return;
+  if (getOriginRace(player.nbt) != "gate:dragonborne") return;
   if (Math.random() >= 0.25) return; // 25% chance
 
   event.setCanceled(true);

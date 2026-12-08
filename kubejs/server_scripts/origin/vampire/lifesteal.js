@@ -7,7 +7,7 @@ NativeEvents.onEvent($LifestealDamageEvent, (event) => {
   let player = event.getSource().getPlayer();
   if (!player) return;
 
-  if (String(getOriginRace(player.nbt)) != "gate:vampire") return;
+  if (getOriginRace(player.nbt) != "gate:vampire") return;
 
   let bloodPower = player.getAttributeValue("irons_spellbooks:blood_spell_power") - 1;
   if (bloodPower <= 0) return;
