@@ -2,6 +2,10 @@ EntityEvents.spawned("block_factorys_bosses:sandworm", event => {
     const radius = 100
     const entity = event.getEntity()
 
+    // this event also fires every time the world loads the boss again, so only the first time counts
+    if (entity.persistentData.getBoolean("gateHealthSet")) return
+    entity.persistentData.putBoolean("gateHealthSet", true)
+
     let hp = 800
     entity.maxHealth = hp
     entity.health = hp

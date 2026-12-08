@@ -248,3 +248,24 @@ test("every questbook picture exists", () => {
 // ---- Raya, 8 Dec 2026: "you remove my signature artwork, which is like the portals"
 for (const [file, images] of [["chapter_i_2", ["undergarden:block/undergarden_portal", "minecraft:block/stone_bricks"]], ["chapter_ii", ["minecraft:block/nether_portal"]], ["chapter_iii", ["minecraft:textures/entity/end_portal.png", "darkdoppelganger:textures/gui/spell_icons/doppel_portal.png"]]])
   test(`Raya's portals are still in ${file}`, () => { for (const image of images) assert.ok(read(`config/ftbquests/quests/chapters/${file}.snbt`).includes(`image: "${image}"`), image); });
+
+// ---- "spawned" also fires when a boss is loaded again; that must not heal it
+for (const [file, id] of [["ashlord", "infernal_dragon"], ["underworldknight", "underworld_knight"], ["sandworm", "sandworm"]])
+  test(`${file} keeps its wounds when the world is loaded again`, () => {
+    const g = load(`kubejs/server_scripts/entity/${file}.js`, { ServerEvents: { tick() {} } }), d = data();
+    d.merge = (o) => Object.assign(d.o, o);
+    let x = 5; const entity = { maxHealth: 100, health: 100, persistentData: d, blockPosition: () => ({ x, z: 0 }) }, e = { entity, getEntity: () => entity };
+    g.fire("Entity.spawned", e, "block_factorys_bosses:" + id);
+    assert.equal(entity.health, entity.maxHealth); assert.ok(entity.maxHealth > 100);
+    entity.health = 7; x = 50; g.fire("Entity.spawned", e, "block_factorys_bosses:" + id);
+    assert.equal(entity.health, 7); if (file === "sandworm") assert.equal(d.o.oX, 5);
+  });
+test("every spell gun type has a buff, launchers are skipped", () => {
+  for (const [type, want] of [["shotgun", 3], ["pistol", 1], ["rpg", 0]]) {
+    const got = [], g = { on: null };
+    vm.runInNewContext(read("kubejs/server_scripts/spellGuns/attributeBuffs.js"), { Java: { loadClass: (c) => c.endsWith("UUID") ? { randomUUID: () => 1 } : function (u, n, v) { this.v = v; } }, NativeEvents: { onEvent: (_, f) => { g.on = f; } }, ServerEvents: { customCommand() {} },
+      $GunTags: { isTargetItem: () => true, containsManaTag: () => true }, TaCZJSUtils: { getGunIndex: () => ({ getType: () => type }) } });
+    g.on({ getSlotType: () => "mainhand", getItemStack: () => ({ getOrCreateTag: () => ({ getString: () => "x" }) }), getModifiers() {}, addModifier: (a, m) => got.push(m.v) });
+    assert.deepEqual(got, want ? [want, want] : []);
+  }
+});
