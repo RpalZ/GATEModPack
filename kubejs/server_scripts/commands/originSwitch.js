@@ -1,3 +1,16 @@
+// Removes `amount` of an item across every stack the player holds.
+function takeItems(player, itemId, amount) {
+  let inventory = player.inventory;
+  let left = amount;
+  for (let i = 0; i < inventory.getContainerSize() && left > 0; i++) {
+    let stack = inventory.getItem(i);
+    if (stack.isEmpty() || String(stack.id) != String(itemId)) continue;
+    let taken = Math.min(left, stack.count);
+    stack.shrink(taken);
+    left -= taken;
+  }
+}
+
 ServerEvents.commandRegistry((event) => {
   const CommandManager = event.commands;
   const Arguments = event.arguments;
@@ -41,17 +54,8 @@ ServerEvents.commandRegistry((event) => {
 
 
 
-                let invStarIndex = player.inventory.findSlotMatchingItem('nether_star')
-                let invStar = player.inventory.getItem(invStarIndex)
-
-                invStar.count -= starAmount
-
-
-                let raceItemIndex = player.inventory.findSlotMatchingItem(raceItem.item.id)
-                let invRaceItem = player.inventory.getItem(raceItemIndex)
-
-                invRaceItem.count -= 1
-
+                takeItems(player, "minecraft:nether_star", starAmount)
+                takeItems(player, raceItem.item.id, 1)
 
                 //  /origin set RpalQ origins:origin gate:angel 
 
