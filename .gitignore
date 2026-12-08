@@ -4,6 +4,7 @@
 
 !.gitignore
 !config/**
+!defaultconfigs/**
 !kubejs/**
 !mods/*
 !resourcepacks/**
