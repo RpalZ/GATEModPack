@@ -56,63 +56,24 @@ EntityEvents.hurt(event => {
 
 })
 
-EntityEvents.hurt(event => {
+// Nerf boss damage dealt by a player in a vehicle, based on the boss's armor.
+// LivingHurtEvent lets us shrink the hit itself, so the boss is never healed.
+let $VehicleLivingHurtEvent = Java.loadClass(
+    "net.minecraftforge.event.entity.living.LivingHurtEvent",
+);
 
-    const level = event.getLevel()
+NativeEvents.onEvent($VehicleLivingHurtEvent, (event) => {
+    let player = event.getSource().getPlayer()
+    if (!player || !player.isPassenger()) return
 
-    const source = event.getSource()
-    const sourceEntity = source.getActual()
-    
+    let boss = event.getEntity()
+    let bossTags = boss.getEntityType().getTags().map(t => t.location().toString()).toList()
+    if (!bossTags.contains("forge:bosses")) return
 
+    if (!player.getNbt().contains("RootVehicle")) return
 
-    const player = source.getPlayer()
-
-    if(!player) return
- 
-    const bossEntity = event.getEntity()
-    
-    const bossTags = bossEntity.getEntityType().getTags().map(t => t.location().toString()).toList()
-
-    if(!bossTags.contains("forge:bosses")) return
-
-
-    //nerf if player is in vehicle
-
-    const playerNbt = player.getNbt()
-    const isInVehicle = playerNbt.contains("RootVehicle")
-
-    if(!isInVehicle) return
-
-    // level.tell("yes ")
-
-    const damage = event.getDamage()
-
-    const modifier = Math.min(bossEntity.attributes.getBaseValue("generic.armor"), 50) / 100
-
-    const finalDamage = damage * modifier
-
-    // bossEntity.attack(source, finalDamage)
-    // event.damage = finalDamage
-    const newHealth = bossEntity.getHealth() + finalDamage
-
-
-    const isFinalShot = (bossEntity.getHealth() + damage - finalDamage) <= 0
-
-    
-    // level.tell(bossEntity.getHealth())
-    if(isFinalShot){
-        // level.tell("check")
-        // const damageSource = level.damageSources().playerAttack(player)
-        bossEntity.attack(source, 100)
-        bossEntity.kill()
-        // level.tell("killed boss")
-    } else {
-        bossEntity.setHealth(newHealth)
-        
-    }
-    // event.setAmount(finalDamage)
-
-
+    let reduction = Math.min(boss.attributes.getBaseValue("generic.armor"), 50) / 100
+    event.setAmount(event.getAmount() * (1 - reduction))
 })
 
 // Spellsification of Vehicles
