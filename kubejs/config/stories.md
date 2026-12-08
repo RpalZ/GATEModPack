@@ -189,3 +189,7 @@ Changing things:
 - Pictures are drawn at 6/7 size, so their width and height in the chapter files are multiplied by 7/6.
 - `autofocus_id` in a chapter file is the quest the page opens on. Do not use the Black Market's main quest: the mouse lands on it and all 65 lines light up.
 - Page colors: `kubejs/assets/ftbquests/ftb_quests_theme.txt`.
+
+## Boss last words
+
+When one of the 21 bosses dies, players within 128 blocks hear it speak and see its words above the hotbar. Everyone else gets a chat line. The script is `server_scripts/ftbQuests/entityGate/bossDeathLines.js`, the sounds are in `assets/gate/sounds/boss`. Both are made by `projects/gate/boss-voices` in Automata: change `lines.py`, run `voices.py` (costs ElevenLabs credits), `check.py`, then `build.py`.

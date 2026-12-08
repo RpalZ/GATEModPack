@@ -1,0 +1,191 @@
+{
+  "boss.umvuthi": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/umvuthi",
+        "stream": true
+      }
+    ]
+  },
+  "boss.elder_guardian": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/elder_guardian",
+        "stream": true
+      }
+    ]
+  },
+  "boss.sandworm": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/sandworm",
+        "stream": true
+      }
+    ]
+  },
+  "boss.frostmaw": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/frostmaw",
+        "stream": true
+      }
+    ]
+  },
+  "boss.infernal_dragon": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/infernal_dragon",
+        "stream": true
+      }
+    ]
+  },
+  "boss.forgotten_guardian": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/forgotten_guardian",
+        "stream": true
+      }
+    ]
+  },
+  "boss.wither": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/wither",
+        "stream": true
+      }
+    ]
+  },
+  "boss.ancient_remnant": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/ancient_remnant",
+        "stream": true
+      }
+    ]
+  },
+  "boss.scylla": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/scylla",
+        "stream": true
+      }
+    ]
+  },
+  "boss.the_harbinger": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/the_harbinger",
+        "stream": true
+      }
+    ]
+  },
+  "boss.maledictus": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/maledictus",
+        "stream": true
+      }
+    ]
+  },
+  "boss.dead_king": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/dead_king",
+        "stream": true
+      }
+    ]
+  },
+  "boss.the_leviathan": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/the_leviathan",
+        "stream": true
+      }
+    ]
+  },
+  "boss.fire_boss": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/fire_boss",
+        "stream": true
+      }
+    ]
+  },
+  "boss.underworld_knight": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/underworld_knight",
+        "stream": true
+      }
+    ]
+  },
+  "boss.netherite_monstrosity": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/netherite_monstrosity",
+        "stream": true
+      }
+    ]
+  },
+  "boss.ignis": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/ignis",
+        "stream": true
+      }
+    ]
+  },
+  "boss.ender_dragon": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/ender_dragon",
+        "stream": true
+      }
+    ]
+  },
+  "boss.ender_guardian": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/ender_guardian",
+        "stream": true
+      }
+    ]
+  },
+  "boss.dark_doppelganger": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/dark_doppelganger",
+        "stream": true
+      }
+    ]
+  },
+  "boss.nightwarden": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:boss/nightwarden",
+        "stream": true
+      }
+    ]
+  }
+}
