@@ -1,0 +1,194 @@
+// Checks the quests, leaders' dialogue and story scripts without starting Minecraft.
+// Run from the minecraft folder: node --test kubejs/tests/pack.test.mjs
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
+import zlib from "node:zlib";
+
+const ROOT = path.resolve(import.meta.dirname, "../..");
+const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
+function walk(dir) {
+  return fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(`${dir}/${e.name}`) : [`${dir}/${e.name}`]);
+}
+
+// ---------- readers
+function parseSnbt(s) {
+  let i = 0;
+  const ws = () => { while (i < s.length && /[\s,]/.test(s[i])) i++; };
+  function str() {
+    const q = s[i++]; let o = "";
+    while (s[i] !== q) { if (i >= s.length) throw Error("unclosed string"); if (s[i] === "\\") i++; o += s[i++]; }
+    i++; return o;
+  }
+  function val() {
+    ws();
+    if (s[i] === "{") {
+      i++; const o = {};
+      for (ws(); s[i] !== "}"; ws()) {
+        if (i >= s.length) throw Error("unclosed {");
+        let k; if (s[i] === '"') k = str(); else { const m = /[^\s:]+/y; m.lastIndex = i; k = m.exec(s)[0]; i = m.lastIndex; }
+        ws(); if (s[i++] !== ":") throw Error("expected : after " + k);
+        o[k] = val();
+      }
+      i++; return o;
+    }
+    if (s[i] === "[") {
+      i++; if (/[BIL];/.test(s.slice(i, i + 2))) i += 2;
+      const a = []; for (ws(); s[i] !== "]"; ws()) { if (i >= s.length) throw Error("unclosed ["); a.push(val()); }
+      i++; return a;
+    }
+    if (s[i] === '"' || s[i] === "'") return str();
+    const m = /[^\s,\]}]+/y; m.lastIndex = i; const r = m.exec(s); if (!r) throw Error("bad value at " + i); i = m.lastIndex; return r[0];
+  }
+  const v = val(); ws(); assert.equal(i, s.length, "text after the end"); return v;
+}
+function parseNbt(b) {
+  let i = 0;
+  const u = { 1: () => b.readInt8((i += 1) - 1), 2: () => b.readInt16BE((i += 2) - 2), 3: () => b.readInt32BE((i += 4) - 4), 4: () => b.readBigInt64BE((i += 8) - 8), 5: () => b.readFloatBE((i += 4) - 4), 6: () => b.readDoubleBE((i += 8) - 8) };
+  const st = () => { const n = b.readUInt16BE(i); i += 2; return b.toString("utf8", i, (i += n)); };
+  function p(t) {
+    if (u[t]) return u[t]();
+    if (t === 7 || t === 11 || t === 12) { const n = u[3](); i += n * { 7: 1, 11: 4, 12: 8 }[t]; return null; }
+    if (t === 8) return st();
+    if (t === 9) { const e = u[1](), n = u[3](), a = []; for (let k = 0; k < n; k++) a.push(p(e)); return a; }
+    const o = {}; for (;;) { const e = u[1](); if (!e) return o; const k = st(); o[k] = p(e); }
+  }
+  const t = u[1](); st(); return p(t);
+}
+
+const CH = "config/ftbquests/quests/chapters";
+const chapters = fs.readdirSync(path.join(ROOT, CH)).map((f) => ({ file: f, ...parseSnbt(read(`${CH}/${f}`)) }));
+const quests = chapters.flatMap((c) => c.quests.map((q) => ({ ...q, chapter: c.filename })));
+const byId = new Map(quests.map((q) => [q.id, q]));
+const ids = new Set(chapters.flatMap((c) => [c.id, ...c.quests.flatMap((q) => [q.id, ...(q.tasks ?? []).map((t) => t.id)])]));
+const RACES = ["celestial", "dragonborne", "elves", "enderian", "merfolk", "orcs", "stormkin", "vampier", "yeti", "the_beginning"];
+
+// ---------- quests
+test("every quest, task and reward has its own ID", () => {
+  const seen = new Map();
+  for (const c of chapters) for (const q of c.quests) for (const o of [q, ...(q.tasks ?? []), ...(q.rewards ?? [])]) {
+    assert.match(o.id, /^[0-7][0-9A-F]{15}$/, `${c.file}: bad ID ${o.id}`);
+    assert.ok(!seen.has(o.id), `${o.id} is in ${c.file} and ${seen.get(o.id)}`); seen.set(o.id, c.file);
+  }
+});
+test("every required quest exists", () => {
+  for (const q of quests) for (const d of q.dependencies ?? []) assert.ok(ids.has(d), `${q.chapter} "${q.title ?? q.id}" needs missing ${d}`);
+});
+test("no quest ends up requiring itself", () => {
+  const state = new Map();
+  const visit = (id) => {
+    if (state.get(id) === 2 || !byId.has(id)) return;
+    assert.notEqual(state.get(id), 1, `loop through ${id}`);
+    state.set(id, 1); (byId.get(id).dependencies ?? []).forEach(visit); state.set(id, 2);
+  };
+  quests.forEach((q) => visit(q.id));
+});
+test("no race needs another race's quest", () => {
+  for (const q of quests.filter((q) => RACES.includes(q.chapter))) for (const d of q.dependencies ?? []) {
+    const c = byId.get(d)?.chapter;
+    assert.ok(!RACES.includes(c) || c === q.chapter, `${q.chapter} "${q.title ?? q.id}" needs a ${c} quest`);
+  }
+});
+test("nine races have a Scroll Shop", () => {
+  assert.equal(quests.filter((q) => q.title === "Scroll Shop" && RACES.includes(q.chapter)).length, 9);
+});
+test("the final Human choice allows one answer", () => {
+  const last = quests.find((q) => q.title === "The Last Name");
+  assert.equal(last.max_completable_dependents, "1");
+  assert.deepEqual(quests.filter((q) => q.dependencies?.includes(last.id)).map((q) => q.title).sort(), ["Burn the List", "Write His Name"]);
+});
+
+// ---------- scripts
+const scripts = ["server_scripts", "client_scripts", "startup_scripts"].flatMap((d) => walk(`kubejs/${d}`)).filter((f) => f.endsWith(".js"));
+test("every script parses", () => { for (const f of scripts) assert.doesNotThrow(() => new vm.Script(read(f), { filename: f })); });
+test("quest IDs in scripts exist", () => {
+  for (const f of scripts.filter((f) => f.includes("server_scripts/ftbQuests/"))) for (const m of read(f).matchAll(/["']([0-9A-F]{16})["']/g))
+    assert.ok(ids.has(m[1]), `${f} uses missing quest ID ${m[1]}`);
+});
+
+// ---------- Leaders' Hall
+test("all ten leaders talk and every dialogue button leads somewhere", () => {
+  const hall = parseNbt(zlib.gunzipSync(fs.readFileSync(path.join(ROOT, "kubejs/data/gate/structures/story/main/leaders_hallway.nbt"))));
+  const leaders = hall.entities.map((e) => e.nbt).filter((n) => n.DialogData && n.CustomName);
+  assert.equal(leaders.length, 10);
+  for (const n of leaders) {
+    const set = n.DialogData.DialogDataSet;
+    const labels = set.map((d) => d.Label || d.Name.toLowerCase().replace(/[^a-z0-9]+/g, "_"));
+    for (const need of ["war", "warden"]) assert.ok(labels.includes(need), `${n.CustomName} has no ${need}`);
+    for (const d of set) for (const b of d.Buttons ?? []) for (const a of b.Actions ?? [])
+      if (a.Type === "OPEN_NAMED_DIALOG") assert.ok(labels.includes(a.Cmd), `${n.CustomName}: "${b.Name}" opens missing ${a.Cmd}`);
+  }
+});
+
+// ---------- story scripts, run against a pretend Minecraft
+function data(o = {}) {
+  return { o, getBoolean: (k) => !!o[k], getInt: (k) => o[k] ?? 0, putBoolean: (k, v) => { o[k] = v; }, putInt: (k, v) => { o[k] = v; } };
+}
+function load(file, extra = {}) {
+  const on = {};
+  const hub = (n) => new Proxy({}, { get: (_, e) => (a, b) => { const k = `${n}.${e}`; (on[k] ??= []).push({ id: b ? a : null, fn: b ?? a }); } });
+  class Monster {}
+  const chain = new Proxy(function () {}, { get: () => chain, apply: () => chain });
+  const random = { value: 0 };
+  const M = { floor: Math.floor, random: () => random.value };
+  vm.runInNewContext(read(file), { Java: { loadClass: (c) => (c.endsWith("Monster") ? Monster : c) }, NativeEvents: hub("Native"), EntityEvents: hub("Entity"), ItemEvents: hub("Item"), PlayerEvents: hub("Player"),
+    FTBQuestsEvents: hub("FTB"), TimelessGunEvents: hub("Gun"), Text: { of: () => chain }, Item: { of: (id, n) => ({ id, n }) }, bossStageGates: { boss: "x" }, Math: M, String, ...extra });
+  return { on, Monster, random, fire: (k, e, id = null) => on[k].filter((h) => h.id === id).forEach((h) => h.fn(e)) };
+}
+function spawnCase(o) {
+  const g = load("kubejs/server_scripts/miasma/Corrupted.js");
+  g.random.value = o.roll ?? 0;
+  const mob = o.animal ? {} : new g.Monster();
+  Object.assign(mob, { type: o.type ?? "zombie", maxHealth: 20, health: 20, persistentData: data(), server: { persistentData: data({ gateMiasmaEnded: o.ended }) },
+    blockPosition: () => ({ y: o.y ?? 70 }), setCustomName() {}, getName: () => "", potionEffects: { add() {} },
+    level: { getDimension: () => o.dim ?? "minecraft:overworld", canSeeSky: () => o.sky ?? true,
+      getBiome: () => ({ tags: () => ({ anyMatch: (f) => (o.forest ? [{ location: () => "minecraft:is_forest" }] : []).some(f) }) }) } });
+  g.on["Native.onEvent"][0].fn({ getSpawnType: () => o.kind ?? "NATURAL", getEntity: () => mob });
+  return mob;
+}
+for (const [name, o, want] of [
+  ["a forest monster can be corrupted", { forest: true }, true], ["a cave monster can be corrupted", { y: 10, sky: false }, true],
+  ["a plains monster is not", {}, false], ["a deep pit under open sky is not a cave", { y: 10 }, false], ["an unlucky roll is not", { forest: true, roll: 0.08 }, false],
+  ["a spawner monster is not", { forest: true, kind: "SPAWNER" }, false], ["an animal is not", { forest: true, animal: true }, false], ["a boss is not", { forest: true, type: "boss" }, false],
+  ["a Nether monster is not", { forest: true, dim: "minecraft:the_nether" }, false], ["nothing is after the Warden falls", { forest: true, ended: true }, false],
+]) test("Miasma: " + name, () => {
+  const m = spawnCase(o); assert.equal(m.persistentData.getBoolean("gateCorrupted"), want); assert.equal(m.maxHealth, want ? 30 : 20);
+});
+for (const [dim, want] of [["minecraft:the_end", true], ["dungeon_realm:dungeon", false]]) test(`Miasma: Warden dying in ${dim} ${want ? "ends" : "does not end"} it`, () => {
+  const g = load("kubejs/server_scripts/miasma/Corrupted.js"), d = data();
+  g.fire("Entity.death", { level: { getDimension: () => dim }, server: { persistentData: d, tell() {} } }, "traveloptics:the_nightwarden");
+  assert.equal(d.getBoolean("gateMiasmaEnded"), want);
+});
+test("Miasma: extra drops only from corrupted monsters killed by a player", () => {
+  const g = load("kubejs/server_scripts/miasma/Corrupted.js");
+  const drops = (c, p) => { const l = []; g.fire("Entity.drops", { entity: { persistentData: data({ gateCorrupted: c }) }, source: { getPlayer: () => p }, addDrop: (x) => l.push(x) }); return l.length; };
+  assert.deepEqual([drops(true, {}), drops(true, null), drops(false, {})], [2, 0, 0]);
+});
+
+function human(done = []) {
+  const g = load("kubejs/server_scripts/ftbQuests/humanStory.js", { FTBQuests: { getServerDataFromPlayer: () => ({ isCompleted: (q) => done.includes(q) }) } });
+  g.player = { mods: [], persistentData: data(), isPlayer: () => true, modifyAttribute(...a) { this.mods.push(a[0]); } };
+  return g;
+}
+test("Human: only monsters shot by a player count, up to 25", () => {
+  const g = human(), k = (who, mob, client = false) => g.fire("Gun.entityKillByGun", { getLogicalSide: () => ({ isClient: () => client }), getAttacker: () => who, getKilledEntity: () => mob });
+  k(g.player, {}); k(null, new g.Monster()); k(g.player, new g.Monster(), true);
+  assert.equal(g.player.persistentData.getInt("gateGunKills"), 0);
+  for (let i = 0; i < 30; i++) k(g.player, new g.Monster());
+  assert.equal(g.player.persistentData.getInt("gateGunKills"), 25);
+});
+for (const [name, done, who, dim, want] of [
+  ["counts after the gun quest", ["4A7E03006D1C9E30"], "Prometheus, Human", "gate:leaders_world", true], ["does not count before it", [], "Prometheus, Human", "gate:leaders_world", false],
+  ["does not count with another leader", ["4A7E03006D1C9E30"], "Vlad, Vampire", "gate:leaders_world", false], ["does not count outside the hall", ["4A7E03006D1C9E30"], "Prometheus, Human", "minecraft:overworld", false],
+]) test("Human: talking to Prometheus " + name, () => {
+  const g = human(done);
+  g.fire("Item.entityInteracted", { level: { isClientSide: () => false, getDimension: () => dim }, getTarget: () => ({ getName: () => ({ getString: () => who }) }), getPlayer: () => g.player });
+  assert.equal(g.player.persistentData.getBoolean("gateMetPrometheus"), want);
+});
+for (const [name, done, want] of [["no choice", [], []], ["burning the list", ["4A7E06006D1C9E30"], ["taa:bullet_gundamage"]], ["writing his name", ["4A7E07006D1C9E30"], ["irons_spellbooks:max_mana"]]])
+  test("Human: bonus after " + name + " comes back on login and respawn", () => {
+    for (const ev of ["Player.loggedIn", "Player.respawned"]) { const g = human(done); g.fire(ev, { player: g.player }); assert.deepEqual(g.player.mods, want); }
+  });

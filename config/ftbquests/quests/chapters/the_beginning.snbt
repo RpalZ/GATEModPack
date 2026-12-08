@@ -332,6 +332,93 @@
 			x: -6.5d
 			y: 2.5d
 		}
+		{
+			dependencies: ["5D14867DE98A0852"]
+			description: ["&6&oHumans were not born without magic. We threw it away. We burned our spellbooks, built machines and called it progress.&r" "" "Under the floor of a burned house you find a list of scholars who refused. Read it."]
+			icon: "minecraft:written_book"
+			id: "4A7E01006D1C9E30"
+			rewards: [{ count: 1, id: "4A7E01026D1C9E30", item: { Count: 1, id: "minecraft:written_book", tag: { author: "The Council of Logic", title: "The Burning List", pages: ["{\"text\": \"The Burning List\\n\\nScholars of the human lands who would not give up their spellbooks.\\n\\nTo be found. To be brought back. By order.\"}", "{\"text\": \"Ansel Brandt. Found.\\nMira Holloway. Found.\\nOld Teague. Found.\\nThe Corrin sisters. Found.\"}", "{\"text\": \"Joss Wethering. Found.\\nDoctor Pell. Found, with the book still in hand.\\n\\nOne line is scratched out so hard the paper tore.\\n\\nNot found.\"}"] } }, type: "item" }]
+			size: 1.5d
+			tasks: [{ id: "4A7E01016D1C9E30", title: "Take the list", type: "checkmark" }]
+			title: "What We Burned"
+			x: 3d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4A7E01006D1C9E30"]
+			description: ["&6&oIn the Great War the mages called your people soulless. Their dead still walk at night, and they still cast.&r" "" "Kill three Necromancers. They come out at night."]
+			icon: "minecraft:skeleton_skull"
+			id: "4A7E02006D1C9E30"
+			rewards: [{ count: 64, id: "4A7E02026D1C9E30", item: { Count: 1, id: "tacz:ammo", tag: { AmmoId: "tacz:9mm" } }, type: "item" } { count: 16, id: "4A7E02036D1C9E30", item: "minecraft:emerald", type: "item" }]
+			size: 1.5d
+			tasks: [{ id: "4A7E02016D1C9E30", entity: "irons_spellbooks:necromancer", entity_use_tag: false, type: "kill", value: 3L }]
+			title: "The Other Side"
+			x: 5d
+			y: 2d
+		}
+		{
+			dependencies: ["4A7E02006D1C9E30"]
+			description: ["&6&oNo chant and no mana. Just a steady hand and a good machine. This is how the ones without magic stayed alive.&r" "" "Kill 25 monsters with your guns. Earlier kills count."]
+			icon: "minecraft:target"
+			id: "4A7E03006D1C9E30"
+			rewards: [{ count: 128, id: "4A7E03026D1C9E30", item: { Count: 1, id: "tacz:ammo", tag: { AmmoId: "tacz:556x45" } }, type: "item" } { count: 24, id: "4A7E03036D1C9E30", item: "minecraft:emerald", type: "item" }]
+			size: 1.5d
+			tasks: [{ id: "4A7E03016D1C9E30", icon: "minecraft:target", title: "Kill 25 monsters with guns", type: "custom" }]
+			title: "Our Own Kind of Magic"
+			x: 7d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4A7E03006D1C9E30" "3C6500736BA4FCB9"]
+			description: ["&6&oSomeone gave the order to hunt those scholars. Only one person alive would know.&r" "" "Use the Hero Gem and talk to Prometheus in the Leaders' Hall. Ask about the list."]
+			icon: "kubejs:hero_gem"
+			id: "4A7E04006D1C9E30"
+			rewards: [{ id: "4A7E04026D1C9E30", type: "xp", xp: 1000 }]
+			size: 1.5d
+			tasks: [{ id: "4A7E04016D1C9E30", icon: "kubejs:hero_gem", title: "Talk to Prometheus", type: "custom" }]
+			title: "Ask Prometheus"
+			x: 9d
+			y: 2d
+		}
+		{
+			dependencies: ["4A7E04006D1C9E30" "79D58811F20E6909"]
+			description: ["&6&oYou take out the list again. Among the Warden's things was a human library card, so old the ink has browned. It fits the torn line exactly.&r" "" "He was one of ours. The list is still in your hands. You can only choose once."]
+			icon: "minecraft:paper"
+			id: "4A7E05006D1C9E30"
+			max_completable_dependents: 1
+			rewards: [{ id: "4A7E05026D1C9E30", type: "xp", xp: 1000 }]
+			size: 1.5d
+			tasks: [{ id: "4A7E05016D1C9E30", title: "Remember the Warden", type: "checkmark" }]
+			title: "The Last Name"
+			x: 11d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E30"]
+			description: ["&6&oThe past is ash. Whatever comes next, your people will build it.&r" "" "&cChoosing this locks \"Write His Name\".&r" "" "&aYour guns deal 10% more damage, for good.&r"]
+			icon: "minecraft:campfire"
+			id: "4A7E06006D1C9E30"
+			optional: true
+			rewards: [{ count: 64, id: "4A7E06026D1C9E30", item: "minecraft:emerald", type: "item" }]
+			size: 1.5d
+			tasks: [{ id: "4A7E06016D1C9E30", title: "Burn it", type: "checkmark" }]
+			title: "Burn the List"
+			x: 13d
+			y: 2d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E30"]
+			description: ["&6&oYou write his name over the torn line. It takes a while. Nobody has written it in a hundred years.&r" "" "&cChoosing this locks \"Burn the List\".&r" "" "&aYou gain 100 maximum mana, for good.&r"]
+			icon: "minecraft:writable_book"
+			id: "4A7E07006D1C9E30"
+			optional: true
+			rewards: [{ count: 64, id: "4A7E07026D1C9E30", item: "minecraft:emerald", type: "item" }]
+			size: 1.5d
+			tasks: [{ id: "4A7E07016D1C9E30", title: "Write it", type: "checkmark" }]
+			title: "Write His Name"
+			x: 13d
+			y: 5d
+		}
 	]
 	title: "Humans"
 }
