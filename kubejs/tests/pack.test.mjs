@@ -282,3 +282,7 @@ test("every boss has last words with a voice that exists", () => {
     assert.ok(l.end > l.parts.at(-1)[0]);
   }
 });
+test("the main story is not too informal (Raya, 9 Dec 2026)", () => {
+  for (const f of ["chapter_i_2", "chapter_ii", "chapter_iii"]) for (const [, d] of read(`config/ftbquests/quests/chapters/${f}.snbt`).matchAll(/^\t\t\tdescription: \[(.*?)\]$/gms))
+    assert.doesNotMatch(d, /basically|gonna|kind of|to be honest|, right\?|\w(n't|'re|'ve|'ll)\b|\b(it|there|that)'s\b/i);
+});

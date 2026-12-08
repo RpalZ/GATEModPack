@@ -1142,11 +1142,11 @@
 	quests: [
 		{
 			description: [
-				"&6So the ten races fought the Great War for generations. Then this thing came out of the Void. Everyone calls it the Warden, and it brought the Miasma with it, which is basically eating the world.&r"
+				"&6For generations, the ten races fought the Great War. Then something came out of the Void. They called it the Warden, and the Miasma it brought began to consume the world.&r"
 				""
-				"&6Nobody could stop it alone, so they signed the Pact of the Gate. You're the envoy now. Learn how things work here, push the Miasma back and look for clues.&r"
+				"&6No race could stop it alone, so they signed the Pact of the Gate. You are its envoy. Learn this world, push back the Miasma and find where it began.&r"
 				""
-				"&4&o\"The Warden doesn't think, it just keeps coming. The Pact is all we have, right?\"&r&r"
+				"&4&o\"The Warden does not think. It only advances. The Pact is all we have.\"&r&r"
 			]
 			entity_vis_size: 1.0f
 			icon: "iceandfire:dread_portal"
@@ -1163,9 +1163,9 @@
 		}
 		{
 			description: [
-				"&6Before the Council sends you anywhere, they want to see if you can fight. Some pillagers betrayed the Pact, so start with them. They also have the first key.&r"
+				"&6Before the Council sends you out, you must prove you can fight. A band of pillagers has betrayed the Pact. Hunt them down and take the first key.&r"
 				""
-				"&4&o\"If you can't beat 15 pillagers, we have a problem.\"&r&r"
+				"&4&o\"If fifteen traitors can stop you, the Warden will not even notice you.\"&r&r"
 			]
 			dependencies: ["46B96E1D0D8B7BCA"]
 			entity_vis_size: 1.0f
@@ -1215,11 +1215,11 @@
 		}
 		{
 			description: [
-				"&6The pillagers had a corrupted eye on them. But they also had pages from a journal, and that's the weird part. Someone was trying to force magic into a machine.&r"
+				"&6The pillagers carried a corrupted eye, and with it, pages from a journal. Someone was trying to force magic into a machine.&r"
 				""
-				"&6The handwriting is really neat, like a scholar's, but the ink is made of Void. The Council says it's heresy. Maybe it shows where the Miasma started.&r"
+				"&6The handwriting is careful, the work of a scholar, but the ink is drawn from the Void. The Council calls it heresy. It may lead to the source of the Miasma.&r"
 				""
-				"&4&o\"If they don't want me to read it, I feel like I should read it.\"&r&r"
+				"&4&o\"They want these pages burned. That is reason enough to read them.\"&r&r"
 			]
 			dependencies: ["79F4974E23BC93AA"]
 			entity_vis_size: 1.0f
@@ -1256,9 +1256,9 @@
 		}
 		{
 			description: [
-				"&6The Miasma reached the savannah. Umvuthi used to be a sacred bird, and now it has its own army down there.&r"
+				"&6The Miasma has reached the savannah. Umvuthi was once a sacred bird. Now it commands an army.&r"
 				""
-				"&4&o\"It was blessed, then it got corrupted. So now we have to fight a bird.\"&r&r"
+				"&4&o\"They prayed to it once. Now they send us to kill it.\"&r&r"
 			]
 			dependencies: ["6983BBC406DF52C0"]
 			entity_vis_size: 1.0f
@@ -1317,9 +1317,9 @@
 		}
 		{
 			description: [
-				"&6An old scribe wrote that whoever beats the three dragons can maybe face the Warden. The Council says dragons are how the world protects itself. So why are they attacking us too?&r"
+				"&6An old scribe wrote that whoever defeats the three dragons may be ready to face the Warden. The Council says dragons are how the world protects itself. Then why have they turned on us?&r"
 				""
-				"&4&o\"It's optional, to be honest. But you can make armor from the scales.\"&r&r"
+				"&4&o\"The Council does not demand this. But dragon scale makes fine armor.\"&r&r"
 			]
 			dependencies: ["083CFC179D001044"]
 			entity_vis_size: 1.0f
@@ -1404,9 +1404,9 @@
 		}
 		{
 			description: [
-				"&6Now it's in the sea too. An Elder Guardian woke up and the fishermen don't want to go out anymore, which is fair.&r"
+				"&6The corruption has reached the sea. An Elder Guardian has woken, and the fishermen no longer leave the harbor.&r"
 				""
-				"&4&o\"It has one eye and I need it.\"&r&r"
+				"&4&o\"It has only one eye, and we need it.\"&r&r"
 			]
 			dependencies: ["083CFC179D001044"]
 			entity_vis_size: 1.0f
@@ -1461,9 +1461,9 @@
 		}
 		{
 			description: [
-				"&6There's a giant worm in the desert. It's called the Sirok, the Miasma mutated it, and you won't see it coming.&r"
+				"&6Something moves under the desert. They call it the Sirok, a worm the Miasma has twisted into a giant. You will not see it coming.&r"
 				""
-				"&4&o\"I used to think the desert was empty. I liked that more.\"&r&r"
+				"&4&o\"I used to believe the desert was empty.\"&r&r"
 			]
 			dependencies: ["60B654D17B7CB092"]
 			entity_vis_size: 1.0f
@@ -1524,9 +1524,9 @@
 		}
 		{
 			description: [
-				"&6From the desert straight to the snow. Frostmaw looks like a Yeti, but don't say that to the Yetis. It's asleep in the ice and it has the next eye.&r"
+				"&6The trail leads from the sand into the snow. Frostmaw sleeps in the ice and guards the next eye. The Yeti deny any relation.&r"
 				""
-				"&4&o\"Another one to kill...\"&r&r"
+				"&4&o\"Let it sleep. It will be easier.\"&r&r"
 			]
 			dependencies: ["6F83DB86DDEEC3E3"]
 			entity_vis_size: 1.0f
@@ -1587,7 +1587,7 @@
 		}
 		{
 			description: [
-				"&6The Ashlord was vice general of the Dragonborne. Then the Miasma got to him, and now he sits in his castle with an undead army. There's a big bounty on him.&r"
+				"&6The Ashlord was once vice general of the Dragonborne. The Miasma took him, and now he rules a ruined castle with an army of the dead. His own people have put a bounty on him.&r"
 				""
 				"&4&o\"If it can take him, it can take any of us.\"&r&r"
 			]
@@ -1625,9 +1625,9 @@
 		}
 		{
 			description: [
-				"&6Another ruin, another note. It says there's a place called the Undergarden. You make the portal with fourteen stone bricks and light it with a catalyst.&r"
+				"&6Another ruin, another note. It speaks of a place called the Undergarden. Build a frame from fourteen stone bricks and light it with a catalyst.&r"
 				""
-				"&4&o\"Someone keeps leaving us clues. I'm not gonna question it.\"&r&r"
+				"&4&o\"Someone keeps leaving us a path. I wish I knew why.\"&r&r"
 			]
 			dependencies: ["05D47E456E31A632"]
 			entity_vis_size: 1.0f
@@ -1649,9 +1649,7 @@
 			y: 17.25d
 		}
 		{
-			description: [
-				"&6Some tips so you don't suffer.&r"
-			]
+			description: ["&6A little knowledge will keep you alive.&r"]
 			entity_vis_size: 1.0f
 			id: "3D29D62B789C153D"
 			shape: "hexagon"
@@ -1665,9 +1663,7 @@
 			y: -1.5d
 		}
 		{
-			description: [
-				"&6It finds structures. So basically, it finds the bosses for you.&r"
-			]
+			description: ["&6This compass finds structures, including those where bosses wait.&r"]
 			dependencies: ["3D29D62B789C153D"]
 			entity_vis_size: 1.0f
 			id: "72C07498213720CB"
@@ -1691,9 +1687,7 @@
 			y: -1.5d
 		}
 		{
-			description: [
-				"&6Same idea, but for biomes.&r"
-			]
+			description: ["&6This compass finds biomes.&r"]
 			dependencies: ["3D29D62B789C153D"]
 			entity_vis_size: 1.0f
 			id: "79270999F64D5EB1"
@@ -1718,9 +1712,9 @@
 		}
 		{
 			description: [
-				"&6So this is the Undergarden. Everything here looks wrong. Find the catacombs, because the only way forward is deeper.&r"
+				"&6This is the Undergarden, where nothing grows as it should. Find the catacombs. The only way forward is deeper.&r"
 				""
-				"&4&o\"If the notes are right, the answers are down here.\"&r&r"
+				"&4&o\"If the notes are true, the answers are buried here.\"&r&r"
 			]
 			dependencies: ["500788D5D57F78D7"]
 			entity_vis_size: 1.0f
@@ -1758,9 +1752,9 @@
 		}
 		{
 			description: [
-				"&6The catacombs aren't empty. The Forgotten Guardians were supposed to protect this place, but the Miasma got inside the stone.&r"
+				"&6The catacombs are not empty. The Forgotten Guardians were built to protect this place, until the Miasma found its way into the stone.&r"
 				""
-				"&4&o\"They're still guarding a dead place. That's kind of sad.\"&r&r"
+				"&4&o\"They still guard it. There is nothing left to guard.\"&r&r"
 			]
 			dependencies: ["4FF6DE3CD28DABE8"]
 			entity_vis_size: 1.0f
@@ -1815,9 +1809,9 @@
 		}
 		{
 			description: [
-				"&6There's one more note behind the golems. It talks about a soul ritual and three skulls. You know what that means.&r"
+				"&6Behind the guardians lies one last note. It describes a ritual of souls and three black skulls.&r"
 				""
-				"&4&o\"I have to be prepared...\"&r&r"
+				"&4&o\"I know what this will wake. I have to be ready.\"&r&r"
 			]
 			dependencies: ["35788DB7EB17912E"]
 			entity_vis_size: 1.0f
@@ -1872,9 +1866,9 @@
 		}
 		{
 			description: [
-				"&6The Wither is dead and people can breathe again. But the Miasma is still there, in the deeper dimensions, and one win isn't gonna fix that.&r"
+				"&6The Wither has fallen, and for a moment the world can breathe. But the Miasma still spreads through the deeper dimensions, and one victory will not end it.&r"
 				""
-				"&4&o\"This wasn't the end. It's kind of just the start.\"&r&r"
+				"&4&o\"This was not the end. It was the first battle.\"&r&r"
 			]
 			dependencies: ["11EBA947CA6F6434"]
 			entity_vis_size: 1.0f
@@ -1905,9 +1899,7 @@
 			y: 20.5d
 		}
 		{
-			description: [
-				"&6This pack has Ultimine. Hold ~ while mining.&r"
-			]
+			description: ["&6This pack has Ultimine. Hold ~ while mining.&r"]
 			dependencies: ["3D29D62B789C153D"]
 			entity_vis_size: 1.0f
 			id: "68533B1A4060371C"

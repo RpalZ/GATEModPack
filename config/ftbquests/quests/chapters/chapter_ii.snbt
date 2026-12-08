@@ -1118,9 +1118,9 @@
 	quests: [
 		{
 			description: [
-				"&6The magic races want to see you. They looked for the Warden's mana and found nothing, like nothing at all. So they decided it has to be a god from the Void.&r"
+				"&6The magical races have summoned you. Their scryers searched for the Warden's mana and found none at all. They have decided it must be a god of the Void.&r"
 				""
-				"&4&o\"We can't explain it with magic. So use whatever you have and break its lieutenants.\"&r&r"
+				"&4&o\"Our magic cannot explain it. Use whatever you have, and break its lieutenants.\"&r&r"
 			]
 			dependencies: ["3C6500736BA4FCB9"]
 			entity_vis_size: 1.0f
@@ -1153,9 +1153,9 @@
 		}
 		{
 			description: [
-				"&6Something old woke up under the stone. It was probably buried for a reason, but it was also buried with treasure.&r"
+				"&6Something ancient has woken beneath the stone. It was buried for a reason, and it was buried with treasure.&r"
 				""
-				"&4&o\"So technically we're robbing a grave.\"&r&r"
+				"&4&o\"Graves this deep are not dug for the dead.\"&r&r"
 			]
 			dependencies: ["5DBF17299A0DE31E"]
 			entity_vis_size: 1.0f
@@ -1204,9 +1204,9 @@
 		}
 		{
 			description: [
-				"&6There's an old acropolis above the sea, and Scylla is inside. The corruption got there too. Beat it and the ruins are yours.&r"
+				"&6An old acropolis stands above the sea, and the corruption has reached its halls. Defeat Scylla, and the ruins are yours.&r"
 				""
-				"&4&o\"It's from the deep, so why does it live up here?\"&r&r"
+				"&4&o\"She was born of the deep. What drove her up here?\"&r&r"
 			]
 			dependencies: ["7E2ECADBF5753E0B"]
 			entity_vis_size: 1.0f
@@ -1266,9 +1266,9 @@
 		}
 		{
 			description: [
-				"&6This one isn't just a beast. The Harbinger is more like a messenger, as if the Miasma wants you to know what's coming.&r"
+				"&6This is no mere beast. The Harbinger is a messenger, as if the Miasma wants you to know what is coming.&r"
 				""
-				"&4&o\"It's telling us first. That's either polite or really bad.\"&r&r"
+				"&4&o\"It warns us before it strikes. It is not afraid of us.\"&r&r"
 			]
 			dependencies: ["5FB3D665CD41869F"]
 			entity_vis_size: 1.0f
@@ -1317,11 +1317,11 @@
 		}
 		{
 			description: [
-				"&6The ruins are cursed, and Maledictus is why. The Elves laughed at its spells. They said it's crude, like something made by the people who gave up magic a long time ago.&r"
+				"&6Maledictus has cursed these ruins. The Elves mock its spells. They call them crude, like the work of those who abandoned magic long ago.&r"
 				""
-				"&6They only see corruption. I feel like there's a pattern.&r"
+				"&6They see only corruption. You begin to see a pattern.&r"
 				""
-				"&4&o\"It has a strategy. Monsters don't have a strategy, right?\"&r&r"
+				"&4&o\"It fights with strategy. Monsters do not plan.\"&r&r"
 			]
 			dependencies: ["0FE651D356CB46EF"]
 			entity_vis_size: 1.0f
@@ -1381,9 +1381,9 @@
 		}
 		{
 			description: [
-				"&6They buried the Dead King with his crown and everything. Now he's back and he's angry about it.&r"
+				"&6The Dead King was buried with his crown and his name. Something has pushed him back onto the throne.&r"
 				""
-				"&4&o\"Nobody stays dead here.\"&r&r"
+				"&4&o\"Even the dead are not allowed to rest.\"&r&r"
 			]
 			dependencies: ["05D0DB6789B4538D"]
 			entity_vis_size: 1.0f
@@ -1455,9 +1455,9 @@
 		}
 		{
 			description: [
-				"&6The trail goes into the fire now. Something is gathering down there, and it won't stay hidden for long.&r"
+				"&6The trail turns toward fire. Something is gathering in the Nether, and it will not stay hidden for long.&r"
 				""
-				"&4&o\"I knew it was gonna be the Nether.\"&r&r"
+				"&4&o\"If the world is being remade, it begins here in the flames.\"&r&r"
 			]
 			dependencies: ["7DAE690D826E7B66"]
 			entity_vis_size: 1.0f
@@ -1488,9 +1488,9 @@
 		}
 		{
 			description: [
-				"&6The way forward is through Tyros, the First Flamebearer. He was made for war, so he won't just let you pass.&r"
+				"&6The way forward lies through Tyros, the First Flamebearer. He was made for war, and he will not let you pass.&r"
 				""
-				"&4&o\"Fire in the Nether. Very original.\"&r&r"
+				"&4&o\"He has burned for an age. Let us put him out.\"&r&r"
 			]
 			dependencies: ["6E6E267A2E4701AC"]
 			entity_vis_size: 1.0f
@@ -1550,9 +1550,9 @@
 		}
 		{
 			description: [
-				"&6Helvar is older and harsher than anything so far. Beat the Underworld Knight and you'll find out more than you wanted.&r"
+				"&6Helvar is older and harsher than anything you have faced. Defeat the Underworld Knight, and you may learn more than you wanted to know.&r"
 				""
-				"&4&o\"Something about this story doesn't add up.\"&r&r"
+				"&4&o\"The story we were told is starting to crack.\"&r&r"
 			]
 			dependencies: ["5843DA256AA06E05"]
 			entity_vis_size: 1.0f
@@ -1618,9 +1618,9 @@
 		}
 		{
 			description: [
-				"&6It's basically a giant furnace in armor. It also has the next key, so there's no going around it.&r"
+				"&6A furnace given armor, and a will to crush whatever stands before it. The Monstrosity holds the next key, and there is no way around it.&r"
 				""
-				"&4&o\"Who makes a monster out of netherite? Do you know how expensive that is?\"&r&r"
+				"&4&o\"Someone forged this. I would like to know who it was meant to kill.\"&r&r"
 			]
 			dependencies: ["58617F3E045ACF32"]
 			entity_vis_size: 1.0f
@@ -1680,9 +1680,9 @@
 		}
 		{
 			description: [
-				"&6Ignis has the last eye. After this, the trail goes somewhere really quiet, where even the sky doesn't answer.&r"
+				"&6Ignis holds the last eye. Beyond it, the trail leads somewhere quiet, where even the sky does not answer.&r"
 				""
-				"&4&o\"When it gets quiet, that's when I get worried.\"&r&r"
+				"&4&o\"When the trail goes silent, the real hunt begins.\"&r&r"
 			]
 			dependencies: ["21CF7E618D1C486E"]
 			entity_vis_size: 1.0f
@@ -1742,11 +1742,11 @@
 		}
 		{
 			description: [
-				"&6The Miasma isn't gone. The scryers noticed it doesn't only destroy things, it tries to rewrite them. Like it wants everyone under one kind of magic.&r"
+				"&6The Miasma is not gone. The scryers have seen that it does more than destroy. It tries to rewrite the land, as if to bring every realm under a single magic.&r"
 				""
-				"&6All the relics point to one last gate. The Warden is on the other side, watching.&r"
+				"&6Every relic points to one last gate. Beyond it, the Warden is watching.&r"
 				""
-				"&4&o\"It attacks every race the same. Like it has a grudge against all of us.\"&r&r"
+				"&4&o\"It strikes every race alike. As if we had all wronged it.\"&r&r"
 			]
 			dependencies: ["1680504501FCFF80"]
 			entity_vis_size: 1.0f
@@ -1769,9 +1769,9 @@
 		}
 		{
 			description: [
-				"&6After Maledictus, something woke up in the deep ocean. The Leviathan has no strategy at all, it's all tentacles. It sleeps under the sunken city and waits for someone to fight.&r"
+				"&6When Maledictus fell, something woke in the deep ocean. The Leviathan has no strategy, only strength. It waits under the sunken city for anyone willing to face it.&r"
 				""
-				"&4&o\"It's not a threat for now. But I'd rather not wait.\"&r&r"
+				"&4&o\"It is no threat to us yet. I would rather not wait.\"&r&r"
 			]
 			dependencies: ["05D0DB6789B4538D"]
 			entity_vis_size: 1.0f

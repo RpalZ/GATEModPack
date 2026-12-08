@@ -1148,9 +1148,9 @@
 	quests: [
 		{
 			description: [
-				"&6We found the Gate. It's really quiet on the other side, and I don't think it's the good kind of quiet.&r"
+				"&6The Gate stands before you. Beyond it is silence, and it does not feel like peace.&r"
 				""
-				"&4&o\"If it ends here, then it's been waiting for us.\"&r&r"
+				"&4&o\"If the trail ends here, then it has been waiting for us.\"&r&r"
 			]
 			dependencies: ["7978A173146F39D6"]
 			entity_vis_size: 1.0f
@@ -1168,9 +1168,9 @@
 		}
 		{
 			description: [
-				"&6Go into the End. There's no wind, no sound, and the sky is just wrong.&r"
+				"&6Enter the End. There is no wind here, no sound, and the sky is wrong.&r"
 				""
-				"&4&o\"No turning back now.\"&r&r"
+				"&4&o\"There is no turning back now.\"&r&r"
 			]
 			dependencies: ["61CA71F2A65B0171"]
 			entity_vis_size: 1.0f
@@ -1201,9 +1201,9 @@
 		}
 		{
 			description: [
-				"&6The dragon is first. Everyone thinks it's the final boss. It's not, but the loot is still good.&r"
+				"&6The dragon comes first. Many believe it is the end of the journey. It is only the gatekeeper, though its hoard is real.&r"
 				""
-				"&4&o\"Normally the game ends here, right?\"&r&r"
+				"&4&o\"Every legend ends here. Ours does not.\"&r&r"
 			]
 			dependencies: ["5E66F197D6DA73F9"]
 			entity_vis_size: 1.0f
@@ -1248,9 +1248,9 @@
 		}
 		{
 			description: [
-				"&6The dragon is dead and the Ender Guardian noticed. It's basically a castle that walks.&r"
+				"&6The dragon is dead, and the Ender Guardian has felt it fall. It walks like a fortress with a heartbeat.&r"
 				""
-				"&4&o\"Of course there's another one.\"&r&r"
+				"&4&o\"The End still has teeth.\"&r&r"
 			]
 			dependencies: ["023B9345FAF2ABCC"]
 			entity_vis_size: 1.0f
@@ -1299,9 +1299,9 @@
 		}
 		{
 			description: [
-				"&6There's someone here who looks like an enemy you know. Same shape, but it moves too smoothly. It's a puppet made of Miasma, and it's only here to slow you down.&r"
+				"&6Someone stands among the broken stars, wearing the shape of an enemy you know. It moves too smoothly. It is a puppet woven from the Miasma, sent to slow you down.&r"
 				""
-				"&4&o\"It's protecting someone. So we're close.\"&r&r"
+				"&4&o\"It is protecting someone. We are close.\"&r&r"
 			]
 			dependencies: ["69712D8B4DFADE6C"]
 			entity_vis_size: 1.0f
@@ -1359,11 +1359,11 @@
 		}
 		{
 			description: [
-				"&6There's a temple at the edge of everything. But look closely. The towers are rusted iron and there are bookshelves everywhere. Someone made a library look scary.&r"
+				"&6A temple stands at the edge of everything. Look closer. Its towers are rusted iron, and its walls are lined with books. Someone has dressed a library as a nightmare.&r"
 				""
-				"&6The Night Warden is standing in the middle. He looks frail, like he could be anyone, and his scythe hums like a machine.&r"
+				"&6The Night Warden waits at its heart. He looks frail, almost ordinary, and his scythe hums like a machine.&r"
 				""
-				"&4&o\"He has no magic of his own. Everything he has, he took from the Void. So who was he before?\"&r&r"
+				"&4&o\"He has no magic of his own. All of it was taken from the Void. So who was he before?\"&r&r"
 			]
 			dependencies: ["7439F90F2ECE4041"]
 			entity_vis_size: 1.0f
@@ -1428,11 +1428,11 @@
 		}
 		{
 			description: [
-				"&6The Warden is dead and the Miasma turned into stardust. Before he died he kept whispering about a fading world. But look at it. Magic is fine, and the machines still run.&r"
+				"&6The Warden is dead, and the Miasma has scattered into stardust. With his last breath he spoke of a fading world. But magic still thrives, and the machines still turn.&r"
 				""
-				"&6I think he was just alone for too long. The Pact still holds.&r"
+				"&6The only thing fading was him, alone for far too long. The Pact still holds.&r"
 				""
-				"&4&o\"He thought the world was dying. It was just waiting for people to work together.\"&r&r"
+				"&4&o\"He believed the world was dying. It was only waiting for us to stand together.\"&r&r"
 			]
 			dependencies: ["79D58811F20E6909"]
 			entity_vis_size: 1.0f

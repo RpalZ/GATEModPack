@@ -180,7 +180,7 @@ Two traps found while building this:
 - **Main chapters:** every boss and story step has a round medallion with its name. The order of the quests, what they ask for and what they give did not change. **The GATE / GUNS / MAGIC letters are Raya's title art: leave them alone.** An automatic test counts their blocks.
 - **Portals are Raya's signature art: never remove them, and give every quest that leads to another dimension one.** Now: Undergarden, Leaders' Hall, Nether, the End (its ring holds the twelve eyes the player collects), the Gate, the Night Warden's rift and the dungeons. They use the game's own textures, so most of them move. An automatic test checks Raya's originals are there.
 - **Technology:** five panels (guns, vehicles, armor, power, automation) around the first quest. **Magic:** Iron's Spellbooks on the left, Ars Nouveau on the right. **Black Market:** one panel per shop, one row per rarity.
-- **Text:** the main, ???, technology, magic and market pages are written in Raya's voice (`brain/voice.md` in Automata): plain, short, dry.
+- **Text:** the main chapters and the ??? page are serious and plain: short sentences, no slang, no contractions in the narration, no jokes about the game (Raya, 9 Dec 2026: the casual version was "too informal"). The technology, magic and market pages are guides, not story, and stay casual, in Raya's voice (`brain/voice.md` in Automata).
 
 Changing things:
 

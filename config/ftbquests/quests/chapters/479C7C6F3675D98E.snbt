@@ -271,9 +271,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"&6You have tech and magic now. So the obvious question is, can you use both at the same time? Yes.&r"
-			]
+			description: ["&6Technology and magic are both yours now. The next step is to wield them as one.&r"]
 			dependencies: ["3C6500736BA4FCB9"]
 			entity_vis_size: 1.0f
 			hide_until_deps_complete: true
@@ -295,9 +293,7 @@
 			y: 0.0d
 		}
 		{
-			description: [
-				"&6You can put spell scrolls into guns. It gets stronger with your spell power, but every spell bullet costs mana.&r"
-			]
+			description: ["&6Spell scrolls can be bound to firearms. They grow stronger with your spell power, and every enchanted round costs mana.&r"]
 			dependencies: ["12FAC1758426D6B8"]
 			entity_vis_size: 1.0f
 			icon: {
@@ -327,9 +323,7 @@
 			y: -3.0d
 		}
 		{
-			description: [
-				"&6Imbue the gun in the arcane anvil. That's it.&r"
-			]
+			description: ["&6Imbue the firearm at the arcane anvil.&r"]
 			dependencies: ["5C1A2E750DEBFDBE"]
 			entity_vis_size: 1.0f
 			id: "66D63EE19525F24C"
@@ -344,9 +338,7 @@
 			y: -4.25d
 		}
 		{
-			description: [
-				"&6Ars spells work too, it just takes more steps. Use a gem block, a lapis block and the spell parchment. Then put your gun on the enchanting apparatus.&r"
-			]
+			description: ["&6Ars spells can be bound as well. Prepare a gem block, a lapis block and the spell parchment, then place your firearm on the enchanting apparatus.&r"]
 			dependencies: ["5C1A2E750DEBFDBE"]
 			entity_vis_size: 1.0f
 			id: "6E39A145BA0682EA"
@@ -366,9 +358,7 @@
 			y: -1.75d
 		}
 		{
-			description: [
-				"&6Infinite dungeons. You go in, get exp and loot, go home, do it again.&r"
-			]
+			description: ["&6The dungeons have no end. Enter, gather experience and loot, and return when you are ready for more.&r"]
 			dependencies: ["12FAC1758426D6B8"]
 			entity_vis_size: 1.0f
 			id: "4EA8E69BE5FC5EF3"
