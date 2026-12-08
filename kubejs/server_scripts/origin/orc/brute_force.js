@@ -13,10 +13,12 @@ ItemEvents.entityInteracted('minecraft:bundle', event => {
     if (race !== "gate:orc") return;
 
     // Cooldown check
-    let cooldown = 3000
+    let cooldown = 6000 // 5 minutes
+    // World time is saved, unlike server.tickCount, which restarts at 0.
+    let now = server.overworld().getLevelData().getGameTime()
     if (player.persistentData.contains('orcRobCooldown')) {
         let lastRob = player.persistentData.getLong('orcRobCooldown');
-        if ((server.tickCount - lastRob) < cooldown) { // 5 minute cooldown
+        if (now >= lastRob && (now - lastRob) < cooldown) {
             player.setStatusMessage("§cYou have recently robbed a villager. Wait before doing it again.");
             return;
         }
@@ -31,7 +33,7 @@ ItemEvents.entityInteracted('minecraft:bundle', event => {
     let item = loot[Math.floor(Math.random() * loot.length)];
     
     player.give(Item.of(item, amount));
-    player.persistentData.putLong('orcRobCooldown', server.tickCount);
+    player.persistentData.putLong('orcRobCooldown', now);
     
     target.attack(1.0); // Angry villager
     player.setStatusMessage(`§6You brutally robbed the villager and got ${amount}x ${item}!`);
