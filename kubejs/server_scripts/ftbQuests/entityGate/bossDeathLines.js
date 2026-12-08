@@ -29,14 +29,13 @@ let bossSubtitleTurn = 0;
 
 function showBossSubtitle(player, name, color, words) {
   player.paint({
-    gateBossShade: { type: "gradient", x: 0, y: -62, w: "$screenW", h: 44, alignX: "center", alignY: "bottom", colorT: "#00000000", colorB: "#B0000000", draw: "ingame" },
     gateBossName: { type: "text", text: name, x: 0, y: -92, alignX: "center", alignY: "bottom", scale: 1, color: color, shadow: true, draw: "ingame" },
     gateBossWords: { type: "text", text: "§o" + words, x: 0, y: -74, alignX: "center", alignY: "bottom", scale: 1.5, color: "#FFFFFF", shadow: true, draw: "ingame" },
   });
 }
 
 function hideBossSubtitle(player) {
-  player.paint({ gateBossShade: { remove: true }, gateBossName: { remove: true }, gateBossWords: { remove: true } });
+  player.paint({ gateBossName: { remove: true }, gateBossWords: { remove: true } });
 }
 
 function playBossDeathLine(server, boss, line) {
