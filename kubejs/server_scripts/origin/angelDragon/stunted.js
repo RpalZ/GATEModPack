@@ -1,86 +1,56 @@
-// Heres the deal
-// When flying, angels can be shot down using any projectiles including guns.
-// They will have pseudo HP representing their "Health" during flight
-// This hp can only be mutated IF angel is FLYING AND is shot by a PROJECTILE
-// once hp = 0 it will disable their flight for 30 seconds until they can fly again.
-// This can be done using persistent data for the HP
-// when the hp reaches 0, a flag is set to true and give angel a tag.
-// this tag can be referenced by origins powers ability to prevent flying.
-// when detecting hits, always check flag. if true, ignore, otherwise do smth.
+// Celestials (angel) and Dragonborne can be shot down.
+// While FLYING, every PROJECTILE hit that lands (arrows, bullets, shells) drains a hidden
+// flight HP. At 0 they drop out of the air and cannot fly for 30 seconds, then it refills.
+(function initializeShootDown() {
+  let $ShootDownHurtEvent = Java.loadClass("net.minecraftforge.event.entity.living.LivingHurtEvent");
+  let $ShootDownProjectile = Java.loadClass("net.minecraft.world.entity.projectile.Projectile");
+  let $ShootDownTags = Java.loadClass("net.minecraft.tags.DamageTypeTags");
 
-EntityEvents.hurt("player", (event) => {
-  let player = event.getPlayer()
+  let flightHealth = 100;
+  let groundedTicks = 20 * 30; // 30 seconds
+  let healthKey = "angelHealth";
+  let untilKey = "gateFlightBlockedUntil";
 
-  
-  let playerNbt = player.getNbt();
-
-  let race = getOriginRace(playerNbt);
-
-  
-
-  if (!race.toString().includes("angel") || !race.toString().includes("dragon")) return;
-
-  let source = event.getSource();
-  let sourceTags = source.immediate
-    .getEntityType()
-    .getTags()
-    .map((m) => m.location().toString())
-    .toList();
-
-  let isProjectile = sourceTags.some((m) => m.includes("projectile"));
-
-  if (!isProjectile) return;
-
-  let persistentData = player.persistentData;
-
-  let angelHealth = persistentData.getInt("angelHealth");
-  let stuntedFlag = persistentData.getBoolean("stuntFlag");
-
- 
-  if (stuntedFlag) return;
-
-  if (!angelHealth) {
-    persistentData.merge({
-      angelHealth: 100,
-    });
-  } else {
-    if (angelHealth <= 0) {
-      persistentData.merge({
-        stuntFlag: true,
-      });
-
-
-      let server = event.server
-
-      server.scheduleInTicks(20 * 30, () => {
-        persistentData.merge({
-          stuntFlag: false,
-          angelHealth: 100
-        });
-      })
-    } else {
-
-        let damage = event.getDamage()
-
-        persistentData.merge({
-            angelHealth: angelHealth - damage
-        })
-    }
+  // Saved world time, so a restart can neither extend nor skip the 30 seconds.
+  function worldTime(player) {
+    return player.server.overworld().getLevelData().getGameTime();
   }
-});
 
+  NativeEvents.onEvent($ShootDownHurtEvent, (event) => {
+    let player = event.getEntity();
+    if (!player.isPlayer() || !player.isFallFlying()) return;
 
-PlayerEvents.tick(event => {
+    let source = event.getSource();
+    let isProjectile = source.is($ShootDownTags.IS_PROJECTILE) || source.immediate instanceof $ShootDownProjectile;
+    if (!isProjectile) return;
 
-    let player = event.getPlayer()
-  
-    let persistentData = player.persistentData
-    let stunted = persistentData.getBoolean("stuntFlag")
-    if(stunted) {
-        if (player.isFallFlying()){
-            player.stopFallFlying()
-        }
+    let race = getOriginRace(player.nbt);
+    if (race != "gate:angel" && race != "gate:dragonborne") return;
+
+    let data = player.persistentData;
+    let current = data.contains(healthKey) ? data.getFloat(healthKey) : flightHealth;
+    let left = current - event.getAmount();
+    if (left > 0) {
+      data.putFloat(healthKey, left);
+      return;
     }
 
-})
+    data.remove(healthKey);
+    data.putLong(untilKey, worldTime(player) + groundedTicks);
+    player.stopFallFlying();
+    player.setStatusMessage(Text.of("You were shot down! You cannot fly for 30 seconds.").red().italic());
+  });
 
+  PlayerEvents.tick((event) => {
+    let player = event.player;
+    let data = player.persistentData;
+    if (!data.contains(untilKey)) return;
+
+    if (worldTime(player) >= data.getLong(untilKey)) {
+      data.remove(untilKey);
+      player.setStatusMessage(Text.of("You can fly again.").green().italic());
+      return;
+    }
+    if (player.isFallFlying()) player.stopFallFlying();
+  });
+})();
