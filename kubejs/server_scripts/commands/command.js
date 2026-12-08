@@ -1,5 +1,6 @@
 
 ServerEvents.customCommand("getNbt", (event) => {
+  if (!isCustomCommandAdmin(event)) return;
   let nbt = event.player.getNbt();
 
   FilesJS.writeFile("kubejs/config/debug/playerNbt.json", NBT.toJson(nbt));
@@ -7,6 +8,7 @@ ServerEvents.customCommand("getNbt", (event) => {
 });
 
 ServerEvents.customCommand("injectNbt", (event) => {
+  if (!isCustomCommandAdmin(event)) return;
   let custom = {
     hello: "im nbt",
     tree: {
@@ -32,6 +34,7 @@ ServerEvents.customCommand("injectNbt", (event) => {
 });
 
 ServerEvents.customCommand("removeSpells", event => {
+  if (!isCustomCommandAdmin(event)) return;
   let player = event.getPlayer()
   let nbt = player.getNbt()
 
@@ -41,6 +44,7 @@ ServerEvents.customCommand("removeSpells", event => {
 
 
 ServerEvents.customCommand("resetPersistentData", event => {
+  if (!isCustomCommandAdmin(event)) return;
     let player  = event.getPlayer()
     if(player) {
         player.persistentData.merge({isTech: false, isMagic: false})

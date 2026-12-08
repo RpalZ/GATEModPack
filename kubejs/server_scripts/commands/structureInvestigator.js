@@ -1,4 +1,5 @@
 ServerEvents.customCommand("locateStructure", (event) => {
+  if (!isCustomCommandAdmin(event)) return;
   const structureIds = Utils.server
     .registryAccess()
     .lookupOrThrow(Registries.STRUCTURE)

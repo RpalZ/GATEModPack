@@ -100,3 +100,11 @@ function getOriginRace(playerNbt) {
 
   return race
 }
+
+// KubeJS lets every player run /kubejs custom_command. Allow operators and the console only.
+function isCustomCommandAdmin(event) {
+  let player = event.getPlayer();
+  if (!player || player.hasPermissions(2)) return true;
+  player.tell(Text.of("Only operators can use this command.").red());
+  return false;
+}

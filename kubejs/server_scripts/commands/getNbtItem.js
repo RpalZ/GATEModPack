@@ -1,4 +1,5 @@
 ServerEvents.customCommand("getNbtItem", event => {
+  if (!isCustomCommandAdmin(event)) return;
     const player = event.getPlayer()
     const item = player.getMainHandItem()
 

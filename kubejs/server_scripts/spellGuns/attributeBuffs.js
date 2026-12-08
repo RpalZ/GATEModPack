@@ -70,6 +70,7 @@ NativeEvents.onEvent($ItemAttributeModifierEvent, (event) => {
 });
 
 ServerEvents.customCommand("getGunData", (event) => {
+  if (!isCustomCommandAdmin(event)) return;
   const player = event.getPlayer();
   const itemStack = player.getMainHandItem();
 

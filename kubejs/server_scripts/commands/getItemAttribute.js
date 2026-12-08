@@ -1,4 +1,5 @@
 ServerEvents.customCommand("getItemAttr", event => {
+  if (!isCustomCommandAdmin(event)) return;
 
     const player = event.player
     const mainHandItem = player.getMainHandItem()
