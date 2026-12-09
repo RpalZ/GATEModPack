@@ -140,7 +140,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/lav_150_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_150.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -170,7 +170,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/m3a3_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m3a3.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -200,7 +200,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/lav_25_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_25.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -230,7 +230,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/lav_ad_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_ad.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -260,7 +260,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/bradley_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_bradley.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -290,7 +290,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/m4a2_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m4a2.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -320,7 +320,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/m_1a_2_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_m_1a_2.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -350,7 +350,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/m10booker_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m10booker.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -380,7 +380,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/m1a2sepv2_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m1a2sepv2.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -410,7 +410,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/pershing_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_pershing.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -450,7 +450,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/bmd4m_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmd4m.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -480,7 +480,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/bmp_2_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_bmp_2.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -510,7 +510,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/bmp3_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmp3.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -540,7 +540,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/2s38_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_2s38.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -570,7 +570,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/t_90a_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_t_90a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -600,7 +600,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/is2_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_is2.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -630,7 +630,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/t80_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t80.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -660,7 +660,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/t80_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t80.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -690,7 +690,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/t90m_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t90m.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -720,7 +720,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/t3485_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t3485.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -750,7 +750,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/tunguska_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_tunguska.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -780,7 +780,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/project640_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_project640.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -810,7 +810,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/bmpt72_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmpt72.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -850,7 +850,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/zbl08_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zbl08.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -880,7 +880,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/zlt11_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zlt11.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -910,7 +910,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/625e_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_625e.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -940,7 +940,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/zbd04a_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zbd04a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -970,7 +970,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/ztz59a_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz59a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1000,7 +1000,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/ztz_99a_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_ztz_99a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1030,7 +1030,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/ztq15_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztq15.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1060,7 +1060,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/plz_05_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_plz_05.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1090,7 +1090,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/type100_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_type100.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1120,7 +1120,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/ztz99a_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz99a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1150,7 +1150,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/vt4a1_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_vt4a1.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1180,7 +1180,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/vt4b_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_vt4b.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1210,7 +1210,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/ztz99bh_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz99bh.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1250,7 +1250,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/cv90_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cv90.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1280,7 +1280,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/panzer4_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_panzer4.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1310,7 +1310,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/strv103_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_strv103.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1340,7 +1340,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/amx56_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_amx56.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1370,7 +1370,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/churchill_vii_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_churchill_vii.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1400,7 +1400,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/comet_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_comet.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1430,7 +1430,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/tiger_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_tiger.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1460,7 +1460,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/maus_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_maus.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1500,7 +1500,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/cm34_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cm34.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1530,7 +1530,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/prism_tank_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_prism_tank.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1560,7 +1560,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "dragonrise_reforge:textures/vehicle_icon/cyborg_tank_icon.png"
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cyborg_tank.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
@@ -1590,7 +1590,7 @@
 		{
 			alpha: 255
 			height: 0.85d
-			image: "superbwarfare:textures/vehicle_icon/yx_100_icon.png"
+			image: "gate:textures/quests/vt_icons/superbwarfare_yx_100.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
