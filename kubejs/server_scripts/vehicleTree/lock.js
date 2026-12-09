@@ -25,6 +25,11 @@
     return menu != null && String(menu.getClass().getName()) == MENU;
   }
 
+  function near(a, b) {
+    let dx = a.x - b.x, dy = a.y - b.y, dz = a.z - b.z;
+    return dx * dx + dy * dy + dz * dz < 2;
+  }
+
   function unlocked(player, vehicle) {
     return vehicle.free || player.stages.has(vehicle.stage);
   }
@@ -56,7 +61,7 @@
 
     let builder = null;
     event.level.players.forEach((p) => {
-      if (!builder && isBuilding(p) && p.distanceToSqr(entity.x, entity.y, entity.z) < 2) builder = p;
+      if (!builder && isBuilding(p) && near(p, entity)) builder = p;
     });
     if (!builder) return;
 
@@ -65,15 +70,19 @@
       return;
     }
 
+    // event.cancel() ends this handler at once, so everything else happens first
+    if (String(builder.isCreative()) != "true") refund(builder, vehicle);
+    let server = event.level.server, name = vehicle.name, chapter = vehicle.chapter;
+    server.scheduleInTicks(1, () => {
+      builder.closeContainer();
+      builder.tell(
+        Text.of("Research the ").gold()
+          .append(Text.of(name).white().bold())
+          .append(Text.of(" first: Quests → Technology → " + chapter + ". Your materials are back.").gold())
+      );
+      server.runCommandSilent("playsound minecraft:block.anvil.land player " + builder.username + " " + builder.x + " " + builder.y + " " + builder.z + " 0.6 1.4");
+    });
     event.cancel();
-    if (!builder.isCreative()) refund(builder, vehicle);
-    builder.closeContainer();
-    builder.tell(
-      Text.of("Research the ").gold()
-        .append(Text.of(vehicle.name).white().bold())
-        .append(Text.of(" first: Quests → Technology → " + vehicle.chapter + ". Your materials are back.").gold())
-    );
-    event.level.server.runCommandSilent("playsound minecraft:block.anvil.land player " + builder.username + " " + builder.x + " " + builder.y + " " + builder.z + " 0.6 1.4");
   });
 
   // ---------- Vehicle Collection
