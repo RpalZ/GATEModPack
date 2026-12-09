@@ -286,3 +286,13 @@ test("the main story is not too informal (Raya, 9 Dec 2026)", () => {
   for (const f of ["chapter_i_2", "chapter_ii", "chapter_iii"]) for (const [, d] of read(`config/ftbquests/quests/chapters/${f}.snbt`).matchAll(/^\t\t\tdescription: \[(.*?)\]$/gms))
     assert.doesNotMatch(d, /basically|gonna|kind of|to be honest|, right\?|\w(n't|'re|'ve|'ll)\b|\b(it|there|that)'s\b/i);
 });
+
+// ---- race powers
+test("race powers load on a server", () => {
+  for (const f of walk("kubejs/data/origin/powers").filter((f) => f.endsWith(".json"))) {
+    const p = JSON.parse(read(f)), raw = JSON.stringify(p);
+    if (/:multiple$/.test(p.type)) for (const k of Object.keys(p)) assert.match(k, /^[a-z0-9_.-]+$/, `${f}: capital letters in "${k}" stop the power on a server`);
+    assert.doesNotMatch(raw, /"origins:(launch|is_raining)"|irons_spellbooks:aqua_spell_power/, f);
+    for (const [c] of raw.matchAll(/\{[^{}]*"origins:in_tag"[^{}]*\}/g)) assert.ok(JSON.parse(c).tag, `${f}: in_tag needs "tag"`);
+  }
+});

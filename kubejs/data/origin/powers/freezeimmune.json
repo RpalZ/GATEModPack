@@ -4,6 +4,6 @@
   "description": "You are entirely immune to freezing damage.",
   "damage_condition": {
     "type": "origins:in_tag",
-    "damage_type": "minecraft:is_freezing"
+    "tag": "minecraft:is_freezing"
   }
 }
