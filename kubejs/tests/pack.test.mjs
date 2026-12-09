@@ -275,7 +275,7 @@ test("every boss has last words with a voice that exists", () => {
   const src = read("kubejs/server_scripts/ftbQuests/entityGate/bossDeathLines.js"), sounds = JSON.parse(read("kubejs/assets/gate/sounds.json"));
   const lines = JSON.parse(src.slice(src.indexOf("= [") + 2, src.indexOf("];") + 1));
   const bosses = [...read("kubejs/server_scripts/ftbQuests/entityGate/entities.js").matchAll(/"([a-z_]+:[a-z_]+)": "/g)].map((m) => m[1]);
-  assert.deepEqual(lines.map((l) => l.entity).sort(), bosses.sort());
+  assert.deepEqual(lines.map((l) => l.entity).sort(), bosses.filter((b) => b !== "undergarden:forgotten_guardian").sort()); // not a boss (Raya, 9 Dec 2026)
   for (const l of lines) {
     for (const s of sounds[l.sound.replace("gate:", "")].sounds) assert.ok(fs.existsSync(path.join(ROOT, "kubejs/assets/gate/sounds", s.name.replace("gate:", "") + ".ogg")), s.name);
     for (const [, words] of l.parts) { assert.ok(words.length <= 50, "too long for the screen: " + words); if (!l.entity.includes("nightwarden")) assert.doesNotMatch(words, /human/i); }

@@ -44,15 +44,6 @@
       }
     ]
   },
-  "boss.forgotten_guardian": {
-    "category": "voice",
-    "sounds": [
-      {
-        "name": "gate:boss/forgotten_guardian",
-        "stream": true
-      }
-    ]
-  },
   "boss.wither": {
     "category": "voice",
     "sounds": [

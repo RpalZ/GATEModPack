@@ -192,4 +192,4 @@ Changing things:
 
 ## Boss last words
 
-When one of the 21 bosses dies, players within 128 blocks hear it speak and see its words above the hotbar. Everyone else gets a chat line. The script is `server_scripts/ftbQuests/entityGate/bossDeathLines.js`, the sounds are in `assets/gate/sounds/boss`. Both are made by `projects/gate/boss-voices` in Automata: change `lines.py`, run `voices.py` (costs ElevenLabs credits), `check.py`, then `build.py`.
+When one of the 20 bosses dies (the Forgotten Guardian is not a boss), players within 128 blocks hear it speak and see its words above the hotbar. Everyone else gets a chat line. The script is `server_scripts/ftbQuests/entityGate/bossDeathLines.js`, the sounds are in `assets/gate/sounds/boss`. Both are made by `projects/gate/boss-voices` in Automata: change `lines.py`, run `voices.py` (costs ElevenLabs credits), `check.py`, then `build.py`.

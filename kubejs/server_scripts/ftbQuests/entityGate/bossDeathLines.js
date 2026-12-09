@@ -6,7 +6,6 @@ const bossDeathLines = [
   {"entity": "block_factorys_bosses:sandworm", "sound": "gate:boss.sandworm", "color": "#FFAA00", "end": 177, "parts": [[2, "Hungry... so hungry... so hungry..."], [110, "Even the sand is rotting..."]]},
   {"entity": "mowziesmobs:frostmaw", "sound": "gate:boss.frostmaw", "color": "#55FFFF", "end": 120, "parts": [[2, "So cold..."], [38, "I never felt cold before..."]]},
   {"entity": "block_factorys_bosses:infernal_dragon", "sound": "gate:boss.infernal_dragon", "color": "#FF5555", "end": 113, "parts": [[2, "I don't know what has gotten into me..."]]},
-  {"entity": "undergarden:forgotten_guardian", "sound": "gate:boss.forgotten_guardian", "color": "#55FF55", "end": 143, "parts": [[2, "I guarded this place so long..."], [59, "I forgot what I was guarding..."]]},
   {"entity": "minecraft:wither", "sound": "gate:boss.wither", "color": "#FF5555", "end": 116, "parts": [[2, "Fools..."], [33, "You will regret going further..."]]},
   {"entity": "cataclysm:ancient_remnant", "sound": "gate:boss.ancient_remnant", "color": "#FFFF55", "end": 105, "parts": [[2, "Rahhhh...!"]]},
   {"entity": "cataclysm:scylla", "sound": "gate:boss.scylla", "color": "#7799FF", "end": 94, "parts": [[2, "I wish you good luck"], [27, "onto the next one, warrior..."]]},
