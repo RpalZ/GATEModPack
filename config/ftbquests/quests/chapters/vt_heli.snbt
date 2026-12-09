@@ -1,0 +1,766 @@
+{
+	autofocus_id: "56B584B248BD66B2"
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "vt_heli"
+	group: "512657B907DC593B"
+	icon: "superbwarfare:vehicle_assembling_table"
+	id: "5A17E6EBF00EC8D4"
+	images: [
+		{
+			alpha: 255
+			height: 4.0d
+			image: "gate:textures/quests/vt_heli_banner.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.0d
+			x: 12.5d
+			y: -1.2d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_heli_rank1.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 3.2d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 2.35d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_heli_rank2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 5.5d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 4.65d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_heli_rank3.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 7.8d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 6.95d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_heli_rank4.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 10.1d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 9.25d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_heli_rank5.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 12.399999999999999d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 11.549999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_heli_col0.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 2.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_uh60.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 3.6500000000000004d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 5.5d
+		}
+		{
+			alpha: 255
+			height: 0.85d
+			image: "superbwarfare:textures/vehicle_icon/ah_6_icon.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 5.32d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_superbwarfare_ah_6.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 5.95d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 7.8d
+		}
+		{
+			alpha: 255
+			height: 0.85d
+			image: "dragonrise_reforge:textures/vehicle_icon/ah64_icon.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 7.62d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ah64.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 8.25d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_heli_col1.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 9.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 5.5d
+		}
+		{
+			alpha: 255
+			height: 0.85d
+			image: "superbwarfare:textures/vehicle_icon/mi_28_icon.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 5.32d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_superbwarfare_mi_28.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 5.95d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 12.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.85d
+			image: "dragonrise_reforge:textures/vehicle_icon/ka50_icon.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 12.219999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ka50.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 12.849999999999998d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_heli_col2.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 16.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_z9.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 3.6500000000000004d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 7.8d
+		}
+		{
+			alpha: 255
+			height: 0.85d
+			image: "dragonrise_reforge:textures/vehicle_icon/z10a_icon.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 7.62d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_z10a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 8.25d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 10.1d
+		}
+		{
+			alpha: 255
+			height: 0.85d
+			image: "dragonrise_reforge:textures/vehicle_icon/z10me_icon.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 9.92d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_z10me.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 10.549999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_heli_col3.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 23.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 10.1d
+		}
+		{
+			alpha: 255
+			height: 0.85d
+			image: "dragonrise_reforge:textures/vehicle_icon/ec665_icon.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 9.92d
+		}
+		{
+			alpha: 255
+			height: 0.38d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ec665.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 10.549999999999999d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Research this to unlock the &fUH-60 Black Hawk&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 2 Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "56B584B248BD66B2"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5733D8265D7DBDC3"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_uh60"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "569771AC5144BF84"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5819CC9CA2095015"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fUH-60 Black Hawk"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["56B584B248BD66B2"]
+			description: ["Research this to unlock the &fAH-6 Little Bird&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 3 Steel Block, 1 Light Armament Module, 1 Medium Battery Pack, 1 Large Propeller, 1 Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "50C65622F1546EF3"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5D2B6B5E5632A977"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_ah_6"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "534D2700FFB03ED9"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5C06629A2B17EDDA"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fAH-6 Little Bird"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["50C65622F1546EF3"]
+			description: ["Research this to unlock the &fAH-64 Apache&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 2 Medium Armament Module, 2 Large Battery Pack, 1 Large Propeller, 2 Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5549CDBA7F8D8DB5"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "553AB68DA9964CBA"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_ah64"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5736D401B0E52396"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "584260CF42F37C2E"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fAH-64 Apache"
+			x: 0.0d
+			y: 7.8d
+		}
+		{
+			description: ["Research this to unlock the &fMi-28 Attack helicopter&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 5 Steel Block, 1 Heavy Armament Module, 2 Medium Battery Pack, 3 Wheel, 1 Large Propeller, 1 Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "526EF886C4F5CCFE"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "57716F63E404E3A3"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_mi_28"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· USSR & Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5B75833B7E0765D5"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5C96F23B254501EA"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fMi-28 Attack helicopter"
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["526EF886C4F5CCFE"]
+			description: ["Research this to unlock the &fKa-50 Hokum&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 2 Large Battery Pack, 1 Large Propeller, 2 Propeller, 1 Large Motor, 3 Wheel", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5AD341A8A174B9FD"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "58F15CD97A222F41"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_ka50"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· USSR & Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "58550580941A13E2"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "50463662F413D86F"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5AF9782BDA8AE1D6"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fKa-50 Hokum"
+			x: 7.0d
+			y: 12.399999999999999d
+		}
+		{
+			description: ["Research this to unlock the &fZ-9&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 2 Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "59AD0A33C9DB784A"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5C0D088F41AEFADE"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_z9"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5C5EA865390CBFF2"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5453C3F250B0C165"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZ-9"
+			x: 14.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["59AD0A33C9DB784A"]
+			description: ["Research this to unlock the &fZ-10A&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 2 Medium Armament Module, 2 Large Battery Pack, 1 Large Propeller, 2 Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5488FD7DB8DE7ABC"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "551E37CFFA1FA635"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_z10a"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "54BF89FDF5EDA159"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "54BE4ACAC1357FED"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZ-10A"
+			x: 14.0d
+			y: 7.8d
+		}
+		{
+			dependencies: ["5488FD7DB8DE7ABC"]
+			description: ["Research this to unlock the &fZ-10ME&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 2 Medium Armament Module, 2 Large Battery Pack, 1 Large Propeller, 2 Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "525FAF8E9ADB065C"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5A897E11443A6F67"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_z10me"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "527A38B92ACA1EB3"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5F43008E0CE264E6"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "5E1E660497372B88"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fZ-10ME"
+			x: 14.0d
+			y: 10.1d
+		}
+		{
+			description: ["Research this to unlock the &fEC665 Tiger&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 2 Medium Armament Module, 2 Large Battery Pack, 1 Large Propeller, 2 Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5B9F772CCA4053B9"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "57CDE36B6C7E92C0"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_ec665"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "50752DBD27DFD564"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5C4F4237D24F5C80"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "57CB62254CF4E2F8"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fEC665 Tiger"
+			x: 21.0d
+			y: 10.1d
+		}
+	]
+	title: "&6&lHelicopters&r"
+}
