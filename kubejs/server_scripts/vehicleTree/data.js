@@ -33,6 +33,7 @@ global.gateVehicles = {
   ],
   "name": "2S38",
   "rank": 2,
+  "research": "52AA01F7DF03B57A",
   "stage": "veh_dragonrise_reforge_2s38"
  },
  "dragonrise_reforge:625e": {
@@ -66,6 +67,7 @@ global.gateVehicles = {
   ],
   "name": "625E",
   "rank": 1,
+  "research": "5E7569A6A68298FE",
   "stage": "veh_dragonrise_reforge_625e"
  },
  "dragonrise_reforge:ah64": {
@@ -99,6 +101,7 @@ global.gateVehicles = {
   ],
   "name": "AH-64 Apache",
   "rank": 3,
+  "research": "5549CDBA7F8D8DB5",
   "stage": "veh_dragonrise_reforge_ah64"
  },
  "dragonrise_reforge:amx56": {
@@ -132,6 +135,7 @@ global.gateVehicles = {
   ],
   "name": "AMX-56 Leclerc",
   "rank": 4,
+  "research": "5F64770A3EA8E3C7",
   "stage": "veh_dragonrise_reforge_amx56"
  },
  "dragonrise_reforge:av8b": {
@@ -161,6 +165,7 @@ global.gateVehicles = {
   ],
   "name": "AV-8B Harrier II",
   "rank": 1,
+  "research": "503B087EB53BCC13",
   "stage": "veh_dragonrise_reforge_av8b"
  },
  "dragonrise_reforge:bmd4": {
@@ -194,6 +199,7 @@ global.gateVehicles = {
   ],
   "name": "BMD-4M",
   "rank": 1,
+  "research": "5D8EE9CEABF47F3F",
   "stage": "veh_dragonrise_reforge_bmd4"
  },
  "dragonrise_reforge:bmp3": {
@@ -227,6 +233,7 @@ global.gateVehicles = {
   ],
   "name": "BMP-3",
   "rank": 2,
+  "research": "54D3E9C7537DB7A7",
   "stage": "veh_dragonrise_reforge_bmp3"
  },
  "dragonrise_reforge:bmpt72": {
@@ -260,6 +267,7 @@ global.gateVehicles = {
   ],
   "name": "BMPT-72",
   "rank": 5,
+  "research": "5C1E77F68EB48853",
   "stage": "veh_dragonrise_reforge_bmpt72"
  },
  "dragonrise_reforge:churchill_vii": {
@@ -293,6 +301,7 @@ global.gateVehicles = {
   ],
   "name": "Churchill VII",
   "rank": 4,
+  "research": "57A4AB251EBA6B38",
   "stage": "veh_dragonrise_reforge_churchill_vii"
  },
  "dragonrise_reforge:cm34": {
@@ -326,6 +335,7 @@ global.gateVehicles = {
   ],
   "name": "CM-34",
   "rank": 1,
+  "research": "5EDAF62C074FAEDC",
   "stage": "veh_dragonrise_reforge_cm34"
  },
  "dragonrise_reforge:comet": {
@@ -359,6 +369,7 @@ global.gateVehicles = {
   ],
   "name": "Comet",
   "rank": 4,
+  "research": "54F58584799520C7",
   "stage": "veh_dragonrise_reforge_comet"
  },
  "dragonrise_reforge:csk181": {
@@ -384,6 +395,7 @@ global.gateVehicles = {
   ],
   "name": "CSK-181",
   "rank": 3,
+  "research": "58260E9DAC212A7A",
   "stage": "veh_dragonrise_reforge_csk181"
  },
  "dragonrise_reforge:cv90": {
@@ -413,6 +425,7 @@ global.gateVehicles = {
   ],
   "name": "CV90",
   "rank": 1,
+  "research": "55B96DC8DCD4FD94",
   "stage": "veh_dragonrise_reforge_cv90"
  },
  "dragonrise_reforge:cyborg_tank": {
@@ -450,6 +463,7 @@ global.gateVehicles = {
   ],
   "name": "Annihilation Tank",
   "rank": 5,
+  "research": "54BFBDD42A4AFA58",
   "stage": "veh_dragonrise_reforge_cyborg_tank"
  },
  "dragonrise_reforge:dshk": {
@@ -463,6 +477,7 @@ global.gateVehicles = {
   ],
   "name": "DShK",
   "rank": 1,
+  "research": "546F36431D5F910B",
   "stage": "veh_dragonrise_reforge_dshk"
  },
  "dragonrise_reforge:ec665": {
@@ -496,6 +511,7 @@ global.gateVehicles = {
   ],
   "name": "EC665 Tiger",
   "rank": 4,
+  "research": "5B9F772CCA4053B9",
   "stage": "veh_dragonrise_reforge_ec665"
  },
  "dragonrise_reforge:f14": {
@@ -525,6 +541,7 @@ global.gateVehicles = {
   ],
   "name": "F-14 Tomcat",
   "rank": 4,
+  "research": "5961BB190CCA69B9",
   "stage": "veh_dragonrise_reforge_f14"
  },
  "dragonrise_reforge:fav_a": {
@@ -550,6 +567,7 @@ global.gateVehicles = {
   ],
   "name": "FAV-A",
   "rank": 2,
+  "research": "52D433F9BDD5F81C",
   "stage": "veh_dragonrise_reforge_fav_a"
  },
  "dragonrise_reforge:hyr0": {
@@ -567,6 +585,7 @@ global.gateVehicles = {
   ],
   "name": "HYR0",
   "rank": 5,
+  "research": "5EF137A4C50B9241",
   "stage": "veh_dragonrise_reforge_hyr0"
  },
  "dragonrise_reforge:is2": {
@@ -600,6 +619,7 @@ global.gateVehicles = {
   ],
   "name": "IS-2",
   "rank": 3,
+  "research": "584BC3DE4B66B7F1",
   "stage": "veh_dragonrise_reforge_is2"
  },
  "dragonrise_reforge:j10": {
@@ -629,6 +649,7 @@ global.gateVehicles = {
   ],
   "name": "J-10",
   "rank": 2,
+  "research": "5EEAC04D77A7AE64",
   "stage": "veh_dragonrise_reforge_j10"
  },
  "dragonrise_reforge:j10c": {
@@ -658,6 +679,7 @@ global.gateVehicles = {
   ],
   "name": "J-10C",
   "rank": 3,
+  "research": "55C1EC2EEC35BDCB",
   "stage": "veh_dragonrise_reforge_j10c"
  },
  "dragonrise_reforge:j11": {
@@ -683,6 +705,7 @@ global.gateVehicles = {
   ],
   "name": "J-11B",
   "rank": 3,
+  "research": "5D3BA667BC93C939",
   "stage": "veh_dragonrise_reforge_j11"
  },
  "dragonrise_reforge:j15t": {
@@ -708,6 +731,7 @@ global.gateVehicles = {
   ],
   "name": "J-15T",
   "rank": 3,
+  "research": "593335AF006D054A",
   "stage": "veh_dragonrise_reforge_j15t"
  },
  "dragonrise_reforge:j16": {
@@ -737,6 +761,7 @@ global.gateVehicles = {
   ],
   "name": "J-16",
   "rank": 5,
+  "research": "53867EEE1E22EF16",
   "stage": "veh_dragonrise_reforge_j16"
  },
  "dragonrise_reforge:j20": {
@@ -766,6 +791,7 @@ global.gateVehicles = {
   ],
   "name": "J-20",
   "rank": 5,
+  "research": "5451BACAF64C9396",
   "stage": "veh_dragonrise_reforge_j20"
  },
  "dragonrise_reforge:j20vtol": {
@@ -795,6 +821,7 @@ global.gateVehicles = {
   ],
   "name": "J-20C (VTOL)",
   "rank": 5,
+  "research": "54172316645E0756",
   "stage": "veh_dragonrise_reforge_j20vtol"
  },
  "dragonrise_reforge:j35": {
@@ -824,6 +851,7 @@ global.gateVehicles = {
   ],
   "name": "J-35",
   "rank": 5,
+  "research": "54E2E89492A8C0B2",
   "stage": "veh_dragonrise_reforge_j35"
  },
  "dragonrise_reforge:j8": {
@@ -853,6 +881,7 @@ global.gateVehicles = {
   ],
   "name": "J-8B",
   "rank": 2,
+  "research": "51760C6D388F2F9A",
   "stage": "veh_dragonrise_reforge_j8"
  },
  "dragonrise_reforge:jas39e": {
@@ -882,6 +911,7 @@ global.gateVehicles = {
   ],
   "name": "JAS 39E Gripen",
   "rank": 2,
+  "research": "5F06D554473E616E",
   "stage": "veh_dragonrise_reforge_jas39e"
  },
  "dragonrise_reforge:jf17": {
@@ -911,6 +941,7 @@ global.gateVehicles = {
   ],
   "name": "JF-17 Thunder",
   "rank": 2,
+  "research": "5BA73C4BC95373E3",
   "stage": "veh_dragonrise_reforge_jf17"
  },
  "dragonrise_reforge:ka50": {
@@ -948,6 +979,7 @@ global.gateVehicles = {
   ],
   "name": "Ka-50 Hokum",
   "rank": 5,
+  "research": "5AD341A8A174B9FD",
   "stage": "veh_dragonrise_reforge_ka50"
  },
  "dragonrise_reforge:m10booker": {
@@ -981,6 +1013,7 @@ global.gateVehicles = {
   ],
   "name": "M10 Booker",
   "rank": 3,
+  "research": "56E179AD14A7BC39",
   "stage": "veh_dragonrise_reforge_m10booker"
  },
  "dragonrise_reforge:m1a2sepv2": {
@@ -1014,6 +1047,7 @@ global.gateVehicles = {
   ],
   "name": "M1A2 SEPv2",
   "rank": 4,
+  "research": "50DFBA3D72D65F53",
   "stage": "veh_dragonrise_reforge_m1a2sepv2"
  },
  "dragonrise_reforge:m2": {
@@ -1027,6 +1061,7 @@ global.gateVehicles = {
   ],
   "name": "M2HB",
   "rank": 1,
+  "research": "5B04E8013CB77A74",
   "stage": "veh_dragonrise_reforge_m2"
  },
  "dragonrise_reforge:m3a3": {
@@ -1056,6 +1091,7 @@ global.gateVehicles = {
   ],
   "name": "M3A3 Bradley",
   "rank": 1,
+  "research": "56E54469B1EE4928",
   "stage": "veh_dragonrise_reforge_m3a3"
  },
  "dragonrise_reforge:m4a2": {
@@ -1089,6 +1125,7 @@ global.gateVehicles = {
   ],
   "name": "M4A2 Sherman",
   "rank": 2,
+  "research": "5870662923835B4F",
   "stage": "veh_dragonrise_reforge_m4a2"
  },
  "dragonrise_reforge:maus": {
@@ -1122,6 +1159,7 @@ global.gateVehicles = {
   ],
   "name": "Maus",
   "rank": 5,
+  "research": "5EAF81A428A37576",
   "stage": "veh_dragonrise_reforge_maus"
  },
  "dragonrise_reforge:mk19": {
@@ -1135,6 +1173,7 @@ global.gateVehicles = {
   ],
   "name": "MK-19",
   "rank": 1,
+  "research": "59552E0E38A44A49",
   "stage": "veh_dragonrise_reforge_mk19"
  },
  "dragonrise_reforge:motuo": {
@@ -1156,6 +1195,7 @@ global.gateVehicles = {
   ],
   "name": "Motorcycle with Sidecar",
   "rank": 0,
+  "research": null,
   "stage": "veh_dragonrise_reforge_motuo"
  },
  "dragonrise_reforge:panzer4": {
@@ -1189,6 +1229,7 @@ global.gateVehicles = {
   ],
   "name": "Panzer IV",
   "rank": 2,
+  "research": "526D6A0D795D5B18",
   "stage": "veh_dragonrise_reforge_panzer4"
  },
  "dragonrise_reforge:pershing": {
@@ -1222,6 +1263,7 @@ global.gateVehicles = {
   ],
   "name": "M26 Pershing",
   "rank": 5,
+  "research": "56AD5A5CB77A0272",
   "stage": "veh_dragonrise_reforge_pershing"
  },
  "dragonrise_reforge:project640": {
@@ -1255,6 +1297,7 @@ global.gateVehicles = {
   ],
   "name": "Object 640",
   "rank": 5,
+  "research": "5A3EF05C9AF76A69",
   "stage": "veh_dragonrise_reforge_project640"
  },
  "dragonrise_reforge:q5": {
@@ -1284,6 +1327,7 @@ global.gateVehicles = {
   ],
   "name": "Q-5",
   "rank": 1,
+  "research": "58AC2E6A62388057",
   "stage": "veh_dragonrise_reforge_q5"
  },
  "dragonrise_reforge:qjz89": {
@@ -1297,6 +1341,7 @@ global.gateVehicles = {
   ],
   "name": "QJZ-89",
   "rank": 1,
+  "research": "54406852525D8AAE",
   "stage": "veh_dragonrise_reforge_qjz89"
  },
  "dragonrise_reforge:refale": {
@@ -1322,6 +1367,7 @@ global.gateVehicles = {
   ],
   "name": "Rafale",
   "rank": 4,
+  "research": "572F9B26AAFE431D",
   "stage": "veh_dragonrise_reforge_refale"
  },
  "dragonrise_reforge:refaleaa": {
@@ -1347,6 +1393,7 @@ global.gateVehicles = {
   ],
   "name": "Rafale (Naval)",
   "rank": 4,
+  "research": "5BBF94A31BCD71AB",
   "stage": "veh_dragonrise_reforge_refaleaa"
  },
  "dragonrise_reforge:strv103": {
@@ -1380,6 +1427,7 @@ global.gateVehicles = {
   ],
   "name": "Strv 103",
   "rank": 3,
+  "research": "5A939800D1453D7D",
   "stage": "veh_dragonrise_reforge_strv103"
  },
  "dragonrise_reforge:sx1": {
@@ -1405,6 +1453,7 @@ global.gateVehicles = {
   ],
   "name": "SX-1",
   "rank": 2,
+  "research": "52E2BD2E71A46BD3",
   "stage": "veh_dragonrise_reforge_sx1"
  },
  "dragonrise_reforge:syy651": {
@@ -1430,6 +1479,7 @@ global.gateVehicles = {
   ],
   "name": "SYY-651",
   "rank": 3,
+  "research": "58DEE3A7952A3765",
   "stage": "veh_dragonrise_reforge_syy651"
  },
  "dragonrise_reforge:t3485": {
@@ -1463,6 +1513,7 @@ global.gateVehicles = {
   ],
   "name": "T-34-85",
   "rank": 5,
+  "research": "5B3EC39042A87C5E",
   "stage": "veh_dragonrise_reforge_t3485"
  },
  "dragonrise_reforge:t80": {
@@ -1496,6 +1547,7 @@ global.gateVehicles = {
   ],
   "name": "T-80BVM",
   "rank": 3,
+  "research": "5717B98B04E8DA17",
   "stage": "veh_dragonrise_reforge_t80"
  },
  "dragonrise_reforge:t80b": {
@@ -1529,6 +1581,7 @@ global.gateVehicles = {
   ],
   "name": "T-80B",
   "rank": 3,
+  "research": "546A8E073DB02192",
   "stage": "veh_dragonrise_reforge_t80b"
  },
  "dragonrise_reforge:t90mh": {
@@ -1562,6 +1615,7 @@ global.gateVehicles = {
   ],
   "name": "T-90M",
   "rank": 4,
+  "research": "54BCDDAAD091E6A3",
   "stage": "veh_dragonrise_reforge_t90mh"
  },
  "dragonrise_reforge:tiger": {
@@ -1595,6 +1649,7 @@ global.gateVehicles = {
   ],
   "name": "Tiger I",
   "rank": 4,
+  "research": "51BB96E4B3457C03",
   "stage": "veh_dragonrise_reforge_tiger"
  },
  "dragonrise_reforge:toyota_seiki": {
@@ -1616,6 +1671,7 @@ global.gateVehicles = {
   ],
   "name": "Toyota Century",
   "rank": 0,
+  "research": null,
   "stage": "veh_dragonrise_reforge_toyota_seiki"
  },
  "dragonrise_reforge:tunguska": {
@@ -1649,6 +1705,7 @@ global.gateVehicles = {
   ],
   "name": "2K22 Tunguska",
   "rank": 5,
+  "research": "5FA5DD288171DBFB",
   "stage": "veh_dragonrise_reforge_tunguska"
  },
  "dragonrise_reforge:type100": {
@@ -1678,6 +1735,7 @@ global.gateVehicles = {
   ],
   "name": "Type 100",
   "rank": 4,
+  "research": "5F713F616E2BD10D",
   "stage": "veh_dragonrise_reforge_type100"
  },
  "dragonrise_reforge:uh60": {
@@ -1699,6 +1757,7 @@ global.gateVehicles = {
   ],
   "name": "UH-60 Black Hawk",
   "rank": 1,
+  "research": "56B584B248BD66B2",
   "stage": "veh_dragonrise_reforge_uh60"
  },
  "dragonrise_reforge:vt4a1": {
@@ -1732,6 +1791,7 @@ global.gateVehicles = {
   ],
   "name": "VT4A1",
   "rank": 4,
+  "research": "540C33C4D1DAFBB1",
   "stage": "veh_dragonrise_reforge_vt4a1"
  },
  "dragonrise_reforge:vt4b": {
@@ -1765,6 +1825,7 @@ global.gateVehicles = {
   ],
   "name": "VT4B",
   "rank": 4,
+  "research": "578005795F675EAA",
   "stage": "veh_dragonrise_reforge_vt4b"
  },
  "dragonrise_reforge:wlhgzu23": {
@@ -1790,6 +1851,7 @@ global.gateVehicles = {
   ],
   "name": "Wuling Hongguang ZU-23",
   "rank": 3,
+  "research": "56CE76C78983B451",
   "stage": "veh_dragonrise_reforge_wlhgzu23"
  },
  "dragonrise_reforge:wlsc": {
@@ -1811,6 +1873,7 @@ global.gateVehicles = {
   ],
   "name": "Wuling Hongguang",
   "rank": 0,
+  "research": null,
   "stage": "veh_dragonrise_reforge_wlsc"
  },
  "dragonrise_reforge:z10a": {
@@ -1844,6 +1907,7 @@ global.gateVehicles = {
   ],
   "name": "Z-10A",
   "rank": 3,
+  "research": "5488FD7DB8DE7ABC",
   "stage": "veh_dragonrise_reforge_z10a"
  },
  "dragonrise_reforge:z10me": {
@@ -1877,6 +1941,7 @@ global.gateVehicles = {
   ],
   "name": "Z-10ME",
   "rank": 4,
+  "research": "525FAF8E9ADB065C",
   "stage": "veh_dragonrise_reforge_z10me"
  },
  "dragonrise_reforge:z9": {
@@ -1898,6 +1963,7 @@ global.gateVehicles = {
   ],
   "name": "Z-9",
   "rank": 1,
+  "research": "59AD0A33C9DB784A",
   "stage": "veh_dragonrise_reforge_z9"
  },
  "dragonrise_reforge:zbd04a": {
@@ -1931,6 +1997,7 @@ global.gateVehicles = {
   ],
   "name": "ZBD-04A",
   "rank": 2,
+  "research": "526ACB516594047A",
   "stage": "veh_dragonrise_reforge_zbd04a"
  },
  "dragonrise_reforge:zbl08": {
@@ -1964,6 +2031,7 @@ global.gateVehicles = {
   ],
   "name": "ZBL-08",
   "rank": 1,
+  "research": "5643F94E471D42A1",
   "stage": "veh_dragonrise_reforge_zbl08"
  },
  "dragonrise_reforge:zlt11": {
@@ -1993,6 +2061,7 @@ global.gateVehicles = {
   ],
   "name": "ZLT-11",
   "rank": 1,
+  "research": "50D31635FE646DB4",
   "stage": "veh_dragonrise_reforge_zlt11"
  },
  "dragonrise_reforge:ztq15": {
@@ -2026,6 +2095,7 @@ global.gateVehicles = {
   ],
   "name": "ZTQ-15",
   "rank": 3,
+  "research": "597ECFBBFF423316",
   "stage": "veh_dragonrise_reforge_ztq15"
  },
  "dragonrise_reforge:ztz59a": {
@@ -2059,6 +2129,7 @@ global.gateVehicles = {
   ],
   "name": "ZTZ-59A",
   "rank": 2,
+  "research": "51E0D24BEEDF7BD5",
   "stage": "veh_dragonrise_reforge_ztz59a"
  },
  "dragonrise_reforge:ztz99a": {
@@ -2092,6 +2163,7 @@ global.gateVehicles = {
   ],
   "name": "ZTZ-99A",
   "rank": 4,
+  "research": "5247BE9EFF9802CA",
   "stage": "veh_dragonrise_reforge_ztz99a"
  },
  "dragonrise_reforge:ztz99bh": {
@@ -2125,6 +2197,7 @@ global.gateVehicles = {
   ],
   "name": "ZTZ-99B",
   "rank": 5,
+  "research": "54FD00D86CD81D35",
   "stage": "veh_dragonrise_reforge_ztz99bh"
  },
  "dragonrise_reforge:zu23": {
@@ -2142,6 +2215,7 @@ global.gateVehicles = {
   ],
   "name": "ZU-23",
   "rank": 2,
+  "research": "5B0EECDADA61ABAD",
   "stage": "veh_dragonrise_reforge_zu23"
  },
  "superbwarfare:a_10a": {
@@ -2175,6 +2249,7 @@ global.gateVehicles = {
   ],
   "name": "A-10 Thunderbolt II",
   "rank": 4,
+  "research": "5BEAF65C98AC3B79",
   "stage": "veh_superbwarfare_a_10a"
  },
  "superbwarfare:ah_6": {
@@ -2208,6 +2283,7 @@ global.gateVehicles = {
   ],
   "name": "AH-6 Little Bird",
   "rank": 2,
+  "research": "50C65622F1546EF3",
   "stage": "veh_superbwarfare_ah_6"
  },
  "superbwarfare:annihilator": {
@@ -2237,6 +2313,7 @@ global.gateVehicles = {
   ],
   "name": "Annihilator Energy Cannon",
   "rank": 5,
+  "research": "55EDA46ABB3E9124",
   "stage": "veh_superbwarfare_annihilator"
  },
  "superbwarfare:bl_132": {
@@ -2258,6 +2335,7 @@ global.gateVehicles = {
   ],
   "name": "130mm/58 BL-132",
   "rank": 4,
+  "research": "582BC117CA0BBDCA",
   "stage": "veh_superbwarfare_bl_132"
  },
  "superbwarfare:bmp_2": {
@@ -2287,6 +2365,7 @@ global.gateVehicles = {
   ],
   "name": "BMP-2",
   "rank": 2,
+  "research": "596B5F2A77700A93",
   "stage": "veh_superbwarfare_bmp_2"
  },
  "superbwarfare:bradley": {
@@ -2316,6 +2395,7 @@ global.gateVehicles = {
   ],
   "name": "M2 Bradley",
   "rank": 2,
+  "research": "57C47D0F2CE74568",
   "stage": "veh_superbwarfare_bradley"
  },
  "superbwarfare:hpj_11": {
@@ -2349,6 +2429,7 @@ global.gateVehicles = {
   ],
   "name": "H/PJ-11 CIWS",
   "rank": 4,
+  "research": "5ABD60AE17A854B2",
   "stage": "veh_superbwarfare_hpj_11"
  },
  "superbwarfare:ju_87": {
@@ -2386,6 +2467,7 @@ global.gateVehicles = {
   ],
   "name": "Ju-87 Stuka Bomber",
   "rank": 1,
+  "research": "54630706DF96DF84",
   "stage": "veh_superbwarfare_ju_87"
  },
  "superbwarfare:kv_16": {
@@ -2423,6 +2505,7 @@ global.gateVehicles = {
   ],
   "name": "KV-16 Ghost Fighter",
   "rank": 1,
+  "research": "50ED5E52390168E8",
   "stage": "veh_superbwarfare_kv_16"
  },
  "superbwarfare:laser_tower": {
@@ -2448,6 +2531,7 @@ global.gateVehicles = {
   ],
   "name": "Laser Defense Tower",
   "rank": 1,
+  "research": "50F427890FE3B5B9",
   "stage": "veh_superbwarfare_laser_tower"
  },
  "superbwarfare:lav_150": {
@@ -2477,6 +2561,7 @@ global.gateVehicles = {
   ],
   "name": "LAV-150 Commando",
   "rank": 1,
+  "research": "5191052DC45B6B3F",
   "stage": "veh_superbwarfare_lav_150"
  },
  "superbwarfare:lav_25": {
@@ -2506,6 +2591,7 @@ global.gateVehicles = {
   ],
   "name": "LAV-25",
   "rank": 1,
+  "research": "5BCC6D072FAD4136",
   "stage": "veh_superbwarfare_lav_25"
  },
  "superbwarfare:lav_ad": {
@@ -2535,6 +2621,7 @@ global.gateVehicles = {
   ],
   "name": "LAV-AD AAV",
   "rank": 1,
+  "research": "58A621B7FCCE1849",
   "stage": "veh_superbwarfare_lav_ad"
  },
  "superbwarfare:m_1a_2": {
@@ -2568,6 +2655,7 @@ global.gateVehicles = {
   ],
   "name": "M1A2 MBT",
   "rank": 2,
+  "research": "52A47DC89590FDB6",
   "stage": "veh_superbwarfare_m_1a_2"
  },
  "superbwarfare:mi_28": {
@@ -2605,6 +2693,7 @@ global.gateVehicles = {
   ],
   "name": "Mi-28 Attack helicopter",
   "rank": 2,
+  "research": "526EF886C4F5CCFE",
   "stage": "veh_superbwarfare_mi_28"
  },
  "superbwarfare:mk_42": {
@@ -2626,6 +2715,7 @@ global.gateVehicles = {
   ],
   "name": "5''/54 Mk42",
   "rank": 2,
+  "research": "546EBB43B4E13589",
   "stage": "veh_superbwarfare_mk_42"
  },
  "superbwarfare:mle_1934": {
@@ -2647,6 +2737,7 @@ global.gateVehicles = {
   ],
   "name": "138.6mm50 Mle1934 R1938",
   "rank": 3,
+  "research": "50C86F2FC7C32FC4",
   "stage": "veh_superbwarfare_mle_1934"
  },
  "superbwarfare:plz_05": {
@@ -2680,6 +2771,7 @@ global.gateVehicles = {
   ],
   "name": "PLZ-05 Self-Propelled Artillery",
   "rank": 3,
+  "research": "5FF2FA747235F0D4",
   "stage": "veh_superbwarfare_plz_05"
  },
  "superbwarfare:prism_tank": {
@@ -2709,6 +2801,7 @@ global.gateVehicles = {
   ],
   "name": "Prism Tank",
   "rank": 3,
+  "research": "5F3EB043725D2AA1",
   "stage": "veh_superbwarfare_prism_tank"
  },
  "superbwarfare:sodayo_pick_up": {
@@ -2738,6 +2831,7 @@ global.gateVehicles = {
   ],
   "name": "Sodayo TenEven9 Pickup",
   "rank": 0,
+  "research": null,
   "stage": "veh_superbwarfare_sodayo_pick_up"
  },
  "superbwarfare:sodayo_pick_up_hmg": {
@@ -2767,6 +2861,7 @@ global.gateVehicles = {
   ],
   "name": "Sodayo TenEven9 Pickup(HMG)",
   "rank": 3,
+  "research": "563728AF421D8E8A",
   "stage": "veh_superbwarfare_sodayo_pick_up_hmg"
  },
  "superbwarfare:sodayo_pick_up_rocket": {
@@ -2796,6 +2891,7 @@ global.gateVehicles = {
   ],
   "name": "Sodayo TenEven9 Pickup(Rocket)",
   "rank": 5,
+  "research": "59E85E17E902F73C",
   "stage": "veh_superbwarfare_sodayo_pick_up_rocket"
  },
  "superbwarfare:sodayo_pick_up_tow": {
@@ -2825,6 +2921,7 @@ global.gateVehicles = {
   ],
   "name": "Sodayo TenEven9 Pickup(Tow)",
   "rank": 3,
+  "research": "54BE1943E061D7F9",
   "stage": "veh_superbwarfare_sodayo_pick_up_tow"
  },
  "superbwarfare:speedboat": {
@@ -2858,6 +2955,7 @@ global.gateVehicles = {
   ],
   "name": "Speedboat",
   "rank": 4,
+  "research": "5B672A804EFDB533",
   "stage": "veh_superbwarfare_speedboat"
  },
  "superbwarfare:t_90a": {
@@ -2891,6 +2989,7 @@ global.gateVehicles = {
   ],
   "name": "T-90A MBT",
   "rank": 2,
+  "research": "5A20887DE9E64B57",
   "stage": "veh_superbwarfare_t_90a"
  },
  "superbwarfare:tiny_speedboat": {
@@ -2920,6 +3019,7 @@ global.gateVehicles = {
   ],
   "name": "Tiny Speedboat",
   "rank": 0,
+  "research": null,
   "stage": "veh_superbwarfare_tiny_speedboat"
  },
  "superbwarfare:tom_6": {
@@ -2941,6 +3041,7 @@ global.gateVehicles = {
   ],
   "name": "Tom F6F",
   "rank": 1,
+  "research": "56B1ADA773B194B4",
   "stage": "veh_superbwarfare_tom_6"
  },
  "superbwarfare:truck": {
@@ -2970,6 +3071,7 @@ global.gateVehicles = {
   ],
   "name": "Truck",
   "rank": 0,
+  "research": null,
   "stage": "veh_superbwarfare_truck"
  },
  "superbwarfare:type_63": {
@@ -2991,6 +3093,7 @@ global.gateVehicles = {
   ],
   "name": "Type-63 107mm MLRS",
   "rank": 4,
+  "research": "5BCEC40BDC5284FC",
   "stage": "veh_superbwarfare_type_63"
  },
  "superbwarfare:waveforce_tower": {
@@ -3024,6 +3127,7 @@ global.gateVehicles = {
   ],
   "name": "Wave-Force Tower",
   "rank": 5,
+  "research": "5EA5AE1D999BF439",
   "stage": "veh_superbwarfare_waveforce_tower"
  },
  "superbwarfare:wheel_chair": {
@@ -3049,6 +3153,7 @@ global.gateVehicles = {
   ],
   "name": "WheelChair",
   "rank": 0,
+  "research": null,
   "stage": "veh_superbwarfare_wheel_chair"
  },
  "superbwarfare:yx_100": {
@@ -3086,6 +3191,7 @@ global.gateVehicles = {
   ],
   "name": "YX-100 MBT",
   "rank": 5,
+  "research": "5E6304B658EA64C6",
   "stage": "veh_superbwarfare_yx_100"
  },
  "superbwarfare:ztz_99a": {
@@ -3119,6 +3225,7 @@ global.gateVehicles = {
   ],
   "name": "ZTZ-99A MBT",
   "rank": 3,
+  "research": "5FF3A8ABCA652031",
   "stage": "veh_superbwarfare_ztz_99a"
  }
 };
