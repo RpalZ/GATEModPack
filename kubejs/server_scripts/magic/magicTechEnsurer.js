@@ -76,37 +76,46 @@ BlockEvents.rightClicked((event) => {
 
 
 
-CuriosJSEvents.equip(event => {
-  const player = event.getPlayer()
-  const isMagicItem = event.stack.hasTag(global.magicTag)
-  const isTechItem = event.stack.hasTag(global.techTag)
+// Curios also fires "equip" while a player is still logging in. Messages then crashed the login, and an item
+// given back at that moment was wiped when the inventory finished loading. So during login the check waits
+// one second and then looks at the curio slots again.
+function gateCurioCheck(player, stack) {
+  if (stack.isEmpty()) return
+  if (player.stages.getAll().contains("skipcuriocheck")) return
 
-
-  if(!player) return
-
-  const skipCheck = player.stages.getAll().contains("skipcuriocheck")
-
-  if(skipCheck) return
-  
+  const isMagicItem = stack.hasTag(global.magicTag)
+  const isTechItem = stack.hasTag(global.techTag)
   const hasMagic = player.persistentData.getBoolean("isMagic")
   const hasTech = player.persistentData.getBoolean("isTech")
 
   if(!hasMagic && isMagicItem){
-    player.setStatusMessage(
-      Text.of("You need to unlock magic to equip this item...").yellow().italic(),
-    );
-
-    player.give(event.stack.copyAndClear());
-    
+    player.setStatusMessage(Text.of("You need to unlock magic to equip this item...").yellow().italic());
+    player.give(stack.copyAndClear());
   }
-  if(!hasTech && isTechItem){
-     player.setStatusMessage(
-      Text.of("You need to unlock magic to equip this item...").yellow().italic(),
-    );
-
-    player.give(event.stack.copyAndClear());
-  
+  else if(!hasTech && isTechItem){
+    player.setStatusMessage(Text.of("You need to unlock tech to equip this item...").yellow().italic());
+    player.give(stack.copyAndClear());
   }
+}
+
+function gateCurioRecheck(player) {
+  const $Curios = Java.loadClass("top.theillusivec4.curios.api.CuriosApi")
+  $Curios.getCuriosInventory(player).ifPresent(inv => {
+    inv.getCurios().values().forEach(handler => {
+      const stacks = handler.getStacks()
+      for (let i = 0; i < stacks.getSlots(); i++) gateCurioCheck(player, stacks.getStackInSlot(i))
+    })
+  })
+}
+
+CuriosJSEvents.equip(event => {
+  const player = event.getPlayer()
+  if(!player) return
+  if (!player.connection) {
+    player.server.scheduleInTicks(20, () => gateCurioRecheck(player))
+    return
+  }
+  gateCurioCheck(player, event.stack)
 })
 
 
