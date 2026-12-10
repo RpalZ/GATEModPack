@@ -14,7 +14,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 20.0d
-			x: 21.0d
+			x: 10.875d
 			y: -1.2d
 		}
 		{
@@ -24,7 +24,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 7.5d
-			x: 9.0d
+			x: 10.875d
 			y: 2.4d
 		}
 		{
@@ -1474,7 +1474,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 7.5d
-			x: 9.0d
+			x: 10.875d
 			y: 24.0d
 		}
 		{
@@ -2104,7 +2104,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 7.5d
-			x: 9.0d
+			x: 10.875d
 			y: 36.099999999999994d
 		}
 		{
@@ -2364,7 +2364,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 7.5d
-			x: 9.0d
+			x: 10.875d
 			y: 42.49999999999999d
 		}
 		{
