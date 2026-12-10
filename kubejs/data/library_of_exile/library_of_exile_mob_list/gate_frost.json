@@ -1,0 +1,31 @@
+{
+  "id": "gate_frost",
+  "mobs": [
+    {
+      "mob_id": "minecraft:stray",
+      "weight": 300
+    },
+    {
+      "mob_id": "irons_spellbooks:ice_spider",
+      "weight": 150
+    },
+    {
+      "mob_id": "irons_spellbooks:cryomancer",
+      "weight": 80
+    },
+    {
+      "mob_id": "iceandfire:troll",
+      "weight": 30
+    },
+    {
+      "mob_id": "minecraft:skeleton",
+      "weight": 150
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}

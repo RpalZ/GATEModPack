@@ -1,0 +1,35 @@
+{
+  "id": "gate_rot",
+  "mobs": [
+    {
+      "mob_id": "undergarden:rotling",
+      "weight": 300
+    },
+    {
+      "mob_id": "undergarden:rotwalker",
+      "weight": 200
+    },
+    {
+      "mob_id": "undergarden:rotbeast",
+      "weight": 30
+    },
+    {
+      "mob_id": "undergarden:nargoyle",
+      "weight": 80
+    },
+    {
+      "mob_id": "undergarden:sploogie",
+      "weight": 80
+    },
+    {
+      "mob_id": "undergarden:forgotten",
+      "weight": 80
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}

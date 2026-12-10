@@ -1,0 +1,43 @@
+{
+  "id": "gate_deep",
+  "mobs": [
+    {
+      "mob_id": "minecraft:drowned",
+      "weight": 300
+    },
+    {
+      "mob_id": "cataclysm:deepling",
+      "weight": 250
+    },
+    {
+      "mob_id": "cataclysm:deepling_angler",
+      "weight": 120
+    },
+    {
+      "mob_id": "cataclysm:deepling_priest",
+      "weight": 50
+    },
+    {
+      "mob_id": "cataclysm:deepling_brute",
+      "weight": 40
+    },
+    {
+      "mob_id": "alexscaves:deep_one",
+      "weight": 150
+    },
+    {
+      "mob_id": "alexscaves:deep_one_knight",
+      "weight": 40
+    },
+    {
+      "mob_id": "alexscaves:deep_one_mage",
+      "weight": 40
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}

@@ -1,0 +1,5819 @@
+{
+	autofocus_id: "6440DCDB162F2A75"
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mt_spirit"
+	group: "7A2C563D6EFC2809"
+	icon: "irons_spellbooks:scroll"
+	id: "65E92F6A7B79AEBF"
+	images: [
+		{
+			alpha: 255
+			height: 4.0d
+			image: "gate:textures/quests/mt_spirit_banner.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.0d
+			x: 9.0d
+			y: -1.2d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/mt_spirit_rank1.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 8.3d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/mt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.0d
+			x: 9.0d
+			y: 2.35d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/mt_spirit_rank2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 19.099999999999998d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/mt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.0d
+			x: 9.0d
+			y: 14.85d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/mt_spirit_rank3.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 30.749999999999996d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/mt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.0d
+			x: 9.0d
+			y: 23.949999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/mt_spirit_rank4.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 39.85d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/mt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.0d
+			x: 9.0d
+			y: 38.15d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/mt_spirit_rank5.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 44.7d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/mt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 25.0d
+			x: 9.0d
+			y: 42.15d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/mt_spirit_col0.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 2.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/blessing_of_life.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_blessing_of_life.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/divine_smite.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_divine_smite.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/fortify.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_fortify.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/guiding_bolt.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_guiding_bolt.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 10.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/healing_circle.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 10.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_healing_circle.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 11.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/nullflare.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 11.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_nullflare.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 11.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 13.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/wisp.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 13.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_wisp.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 13.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/heal.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_heal.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/sunbeam.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_sunbeam.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/greater_heal.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_greater_heal.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/cleanse.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_cleanse.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/haste.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_haste.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 43.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/angel_wing.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 1.2d
+			y: 43.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_angel_wing.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 3.0d
+			y: 43.0d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/mt_spirit_col1.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 9.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/cursed_minefield.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_cursed_minefield.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/dragon_breath.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_dragon_breath.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/magic_missile.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_magic_missile.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/shadow_slash.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_shadow_slash.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/blink.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_blink.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/portal.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_portal.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 19.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/recall.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 19.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_recall.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 19.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 20.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/starfall.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 20.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_starfall.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 20.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 22.5d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/teleport.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 22.5d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_teleport.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 22.5d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/arcane_shackle.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_arcane_shackle.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 26.499999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/astral_sense.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 26.499999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_astral_sense.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 26.499999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 28.199999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/counterspell.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 28.199999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_counterspell.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 28.199999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 29.9d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/echoing_strikes.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 29.9d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_echoing_strikes.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 29.9d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 31.599999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/magic_arrow.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 31.599999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_magic_arrow.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 31.599999999999998d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 33.3d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/orbital_void.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 33.3d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_orbital_void.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 33.3d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 35.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/summon_ender_chest.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 35.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_summon_ender_chest.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 35.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 36.699999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/summon_swords.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 36.699999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_summon_swords.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 36.699999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/evasion.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_evasion.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/void_eruption.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_void_eruption.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 43.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/black_hole.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 43.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_black_hole.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 43.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 44.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "darkdoppelganger:textures/gui/spell_icons/summon_doppel_minion.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 44.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_darkdoppelganger_summon_doppel_minion.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 44.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 46.4d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/vortex_punch.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 8.2d
+			y: 46.4d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_vortex_punch.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 10.0d
+			y: 46.4d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/mt_spirit_col2.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 16.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/ashen_breath.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_ashen_breath.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/fang_strike.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_fang_strike.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/fang_ward.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_fang_ward.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/firecracker.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_firecracker.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 10.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/shield.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 10.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_shield.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 10.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 11.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/summon_horse.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 11.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_summon_horse.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 11.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 13.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/throw.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 13.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_throw.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 13.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/arrow_volley.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_arrow_volley.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/chain_creeper.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_chain_creeper.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 19.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/gust.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 19.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_gust.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 19.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 20.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/lob_creeper.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 20.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_lob_creeper.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 20.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 22.5d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/spectral_hammer.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 22.5d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_spectral_hammer.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 22.5d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/invisibility.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_invisibility.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 24.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 26.499999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/summon_vex.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 26.499999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_summon_vex.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 26.499999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "traveloptics:textures/gui/spell_icons/lingering_strain.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_traveloptics_lingering_strain.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 39.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/slow.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_slow.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 40.7d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/mt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 43.0d
+		}
+		{
+			alpha: 255
+			height: 0.9d
+			image: "irons_spellbooks:textures/gui/spell_icons/wololo.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.9d
+			x: 15.2d
+			y: 43.0d
+		}
+		{
+			alpha: 255
+			height: 0.41d
+			image: "gate:textures/quests/mt_name_irons_spellbooks_wololo.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.6d
+			x: 17.0d
+			y: 43.0d
+		}
+	]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Research &fBlessing of Life&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:blessing_of_life"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6440DCDB162F2A75"
+			rewards: [
+				{
+					id: "649A49AC4EDE62C6"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:blessing_of_life"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "636467985ADC62FA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Holy · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "68A9CA92BB47EB2B"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "67E0FD082D6F9847"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fBlessing of Life"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["6440DCDB162F2A75"]
+			description: ["Research &fDivine Smite&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:divine_smite"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "68A762F2069B2B02"
+			rewards: [
+				{
+					id: "6F49B0314A9A1F54"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:divine_smite"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E0FE9FBD6477CAB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Holy · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "681330664177FDF6"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "659B90662A0E1D3C"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fDivine Smite"
+			x: 0.0d
+			y: 4.9d
+		}
+		{
+			dependencies: ["68A762F2069B2B02"]
+			description: ["Research &fFortify&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:fortify"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6B6005B3F6E64FF8"
+			rewards: [
+				{
+					id: "64A0BD24608CC5D4"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:fortify"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "60757F8E570F77B5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Holy · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "64BA860A2E3C8A81"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6BD766F0A2765A2A"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fFortify"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["6B6005B3F6E64FF8"]
+			description: ["Research &fGuiding Bolt&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:guiding_bolt"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6E9DD3D55CC5286A"
+			rewards: [
+				{
+					id: "6AA0D6665DE256E5"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:guiding_bolt"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68E1FD671E47E810"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Holy · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6206C6A2DD4AAE4C"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6BE5F201EEC6F488"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fGuiding Bolt"
+			x: 0.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["6E9DD3D55CC5286A"]
+			description: ["Research &fHealing Circle&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:healing_circle"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6F05D5AEC262FF4E"
+			rewards: [
+				{
+					id: "6174A3332C96B37C"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:healing_circle"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "695282C7EA7F733A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Holy · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6BCC7B70313AC170"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6A262D80B0E82628"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fHealing Circle"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F05D5AEC262FF4E"]
+			description: ["Research &fNullflare&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:nullflare"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "66F3DF5C104F6F58"
+			rewards: [
+				{
+					id: "6C7E96CED43BECE6"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:nullflare"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6BC02B5EF1382043"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Holy · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6AA2551BB92F842E"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6AE25B5FB07EB4BC"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fNullflare"
+			x: 0.0d
+			y: 11.7d
+		}
+		{
+			dependencies: ["66F3DF5C104F6F58"]
+			description: ["Research &fWisp&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:wisp"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6FBD4D21A52D64A6"
+			rewards: [
+				{
+					id: "63F3CDD28E56DB15"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:wisp"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6177E29EA79623B5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Holy · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6D61944C10F0DCB0"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6994CF7736782A5B"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fWisp"
+			x: 0.0d
+			y: 13.399999999999999d
+		}
+		{
+			dependencies: ["6FBD4D21A52D64A6"]
+			description: ["Research &fHeal&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:heal"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6FD0F5647C91A6C0"
+			rewards: [
+				{
+					id: "6FAA8E55A10C97DF"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:heal"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "607B7E2EA18C6BC0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Holy · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "63E6425C1AD6A982"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6D2DE1D581A35EA7"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fHeal"
+			x: 0.0d
+			y: 15.7d
+		}
+		{
+			dependencies: ["6FD0F5647C91A6C0"]
+			description: ["Research &fSunbeam&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:sunbeam"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "601F0C3C7CBBFA2E"
+			rewards: [
+				{
+					id: "6044DF194D274E6C"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:sunbeam"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "614B8DDC1545D764"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Holy · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "6B3B7C39E8C0303F"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "64F1748D2F37BF43"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fSunbeam"
+			x: 0.0d
+			y: 17.4d
+		}
+		{
+			dependencies: ["601F0C3C7CBBFA2E"]
+			description: ["Research &fGreater Heal&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:greater_heal"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "607DECB01601A6EF"
+			rewards: [
+				{
+					id: "657A741A6E76915E"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:greater_heal"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "67CEA5F9C2898B1B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Holy · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "6BFE8421A796EF14"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6867014E21F1DB7D"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6B618F891092DB3A"
+					item: "irons_spellbooks:holy_rune"
+					type: "item"
+				}
+			]
+			title: "&fGreater Heal"
+			x: 0.0d
+			y: 24.799999999999997d
+		}
+		{
+			dependencies: ["607DECB01601A6EF"]
+			description: ["Research &fCleanse&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:cleanse"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6DEBA3DB30BBA625"
+			rewards: [
+				{
+					id: "64603883684177F8"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:cleanse"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66387A2537CE2C3A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Holy · Epic"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "63CAA7F301262382"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "60EAEBC3498FC30E"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "6F82D22E34343BBD"
+					item: "irons_spellbooks:holy_rune"
+					type: "item"
+				}
+			]
+			title: "&fCleanse"
+			x: 0.0d
+			y: 39.0d
+		}
+		{
+			dependencies: ["6DEBA3DB30BBA625"]
+			description: ["Research &fHaste&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:haste"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "647D0CD010D096E8"
+			rewards: [
+				{
+					id: "66C69CE14A1CE1D9"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:haste"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "65D59FE73D66D88F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Holy · Epic"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "635DA3D4F25CBA4B"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6208131514E792B2"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "6F9B0CC5325C2FD2"
+					item: "irons_spellbooks:holy_rune"
+					type: "item"
+				}
+			]
+			title: "&fHaste"
+			x: 0.0d
+			y: 40.7d
+		}
+		{
+			dependencies: ["647D0CD010D096E8"]
+			description: ["Research &fAngel Wings&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:angel_wing"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6F494C28D8186174"
+			rewards: [
+				{
+					id: "67BF29226045B973"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:angel_wing"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "617961461A1726AF"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Holy · Legendary"
+			tasks: [
+				{
+					consume_items: true
+					count: 48L
+					id: "638DAE136B0DDEEC"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "655EFAE7C0C83C82"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 3L
+					id: "61E4562CDFCE772E"
+					item: "irons_spellbooks:holy_rune"
+					type: "item"
+				}
+			]
+			title: "&fAngel Wings"
+			x: 0.0d
+			y: 43.0d
+		}
+		{
+			description: ["Research &fCursed Minefield&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:cursed_minefield"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "68120FCA9DF1CC91"
+			rewards: [
+				{
+					id: "69DF23584CCEF2FB"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:cursed_minefield"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "65627BA4B27FB488"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Ender · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "66C5BB01288B2D86"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "621FF537E8C585AD"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fCursed Minefield"
+			x: 7.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["68120FCA9DF1CC91"]
+			description: ["Research &fDragon's Breath&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:dragon_breath"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6610FE45E2533D8B"
+			rewards: [
+				{
+					id: "61EAAED5106A3427"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:dragon_breath"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "692F0A63D90F26C1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Ender · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "64F26C1B0D7839B9"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6DE056317400C007"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fDragon's Breath"
+			x: 7.0d
+			y: 4.9d
+		}
+		{
+			dependencies: ["6610FE45E2533D8B"]
+			description: ["Research &fMagic Missile&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:magic_missile"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "68BA7A669AECC90A"
+			rewards: [
+				{
+					id: "6722DFC3026DB080"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:magic_missile"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "604E5BBBAE620E69"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Ender · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "62E0A69F69B270ED"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "60CE55BC7E4E9292"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fMagic Missile"
+			x: 7.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["68BA7A669AECC90A"]
+			description: ["Research &fShadow Slash&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:shadow_slash"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "68CDAB538A41A20C"
+			rewards: [
+				{
+					id: "65A00F4B512DD7BA"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:shadow_slash"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6BFD8E4589673FA9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Ender · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6CFE36EE132B765C"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "67C5E4213723201A"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fShadow Slash"
+			x: 7.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["68CDAB538A41A20C"]
+			description: ["Research &fBlink&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:blink"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "689DE539E38982CB"
+			rewards: [
+				{
+					id: "66E4459F177DF3F6"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:blink"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "609FB947B9301DB2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Ender · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "642BD7093F3015FD"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6751DB9EA902850F"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fBlink"
+			x: 7.0d
+			y: 15.7d
+		}
+		{
+			dependencies: ["689DE539E38982CB"]
+			description: ["Research &fPortal&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:portal"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "62EB35F1C0A2E433"
+			rewards: [
+				{
+					id: "6E7345442B38DE49"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:portal"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "631BA7400CAFA114"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Ender · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "649DBC368AE8D19E"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6C3493E7FFF4234E"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fPortal"
+			x: 7.0d
+			y: 17.4d
+		}
+		{
+			dependencies: ["62EB35F1C0A2E433"]
+			description: ["Research &fRecall&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:recall"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6BDDEADCE62B5CDB"
+			rewards: [
+				{
+					id: "619D5C17A3121AC0"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:recall"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E3721AB48A757AE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Ender · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "6BA45BB6437F67C3"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "67C30E667033A49D"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fRecall"
+			x: 7.0d
+			y: 19.099999999999998d
+		}
+		{
+			dependencies: ["6BDDEADCE62B5CDB"]
+			description: ["Research &fStarfall&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:starfall"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6FBBD63C0F86A48B"
+			rewards: [
+				{
+					id: "637FD7E0FE2881E0"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:starfall"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A6A0F3F1D1634FD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Ender · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "6486FBD3ED753F4B"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "61C4A86CBEF6596C"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fStarfall"
+			x: 7.0d
+			y: 20.799999999999997d
+		}
+		{
+			dependencies: ["6FBBD63C0F86A48B"]
+			description: ["Research &fTeleport&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:teleport"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "677A7B5867A8F900"
+			rewards: [
+				{
+					id: "6F3B03348FF48EDE"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:teleport"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "699C05A1BC9FA833"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Ender · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "6338583EE5ED9C28"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6ABB9E47DBD86A6B"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fTeleport"
+			x: 7.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["677A7B5867A8F900"]
+			description: ["Research &fArcane Shackle&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:arcane_shackle"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "67DBAA6C93062281"
+			rewards: [
+				{
+					id: "6B4CAD0CA2A8EADF"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:arcane_shackle"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6BE2D55A0DD4FC90"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Ender · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "6F1E6377D4EA0026"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6C8654B3A28BFCC1"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "645F6B428EBE830C"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fArcane Shackle"
+			x: 7.0d
+			y: 24.799999999999997d
+		}
+		{
+			dependencies: ["67DBAA6C93062281"]
+			description: ["Research &fAstral Sense&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:astral_sense"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "608BC9B3EA8251AD"
+			rewards: [
+				{
+					id: "64140B96BE83CBBA"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:astral_sense"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6CD50FF07F6F19FB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Ender · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "6ED2F6910D0B6718"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "66B68010265D1B30"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6B722A7194B50B1A"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fAstral Sense"
+			x: 7.0d
+			y: 26.499999999999996d
+		}
+		{
+			dependencies: ["608BC9B3EA8251AD"]
+			description: ["Research &fCounterspell&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:counterspell"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6196A09F06E53C2A"
+			rewards: [
+				{
+					id: "61901F05A10025CF"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:counterspell"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68DAD9C7C21003FE"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Ender · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "631C6F7A55C3BD87"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "66A0ED8F54CBE45E"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6075727DF2F794F1"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fCounterspell"
+			x: 7.0d
+			y: 28.199999999999996d
+		}
+		{
+			dependencies: ["6196A09F06E53C2A"]
+			description: ["Research &fEchoing Strikes&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:echoing_strikes"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "677E6518E1EAD886"
+			rewards: [
+				{
+					id: "6B15F4E3296D5BDC"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:echoing_strikes"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "637AA417B54019FD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Ender · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "6ADF172F6DD4587F"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "67999911BC2D10B3"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "63EB438A4798FFBF"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fEchoing Strikes"
+			x: 7.0d
+			y: 29.9d
+		}
+		{
+			dependencies: ["677E6518E1EAD886"]
+			description: ["Research &fMagic Arrow&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:magic_arrow"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "62756BCEA5CAEAFB"
+			rewards: [
+				{
+					id: "61A6CF3CBE3EF872"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:magic_arrow"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F6D3E45BE026CD3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Ender · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "6EA85DB75023236D"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "605247E2E48976CF"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6CE9253866A0ACE9"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fMagic Arrow"
+			x: 7.0d
+			y: 31.599999999999998d
+		}
+		{
+			dependencies: ["62756BCEA5CAEAFB"]
+			description: ["Research &fOrbital Void&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:orbital_void"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "69C21D54A29DC9BF"
+			rewards: [
+				{
+					id: "6F8366AE21516D6E"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:orbital_void"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A58698A554708E6"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Ender · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "66F39840B10F3AE6"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6E05307E9D0F0905"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6898311BD1D651E5"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fOrbital Void"
+			x: 7.0d
+			y: 33.3d
+		}
+		{
+			dependencies: ["69C21D54A29DC9BF"]
+			description: ["Research &fSummon Ender Chest&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:summon_ender_chest"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "664B52D777083840"
+			rewards: [
+				{
+					id: "6A129C3D5BF74FA2"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:summon_ender_chest"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "675A9AEEF05DE747"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Ender · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "67646424BEFECA23"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6880DC170E72F48E"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6B44CCA12479D252"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fSummon Ender Chest"
+			x: 7.0d
+			y: 35.0d
+		}
+		{
+			dependencies: ["664B52D777083840"]
+			description: ["Research &fSummon Swords&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:summon_swords"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "690B90D30C1F84C0"
+			rewards: [
+				{
+					id: "60D742F6CCD9BE10"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:summon_swords"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "67BC2DFA82142211"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Ender · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "6A76A1CE1B18654A"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6E00EB21D686E767"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "65B31C88CF17D202"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fSummon Swords"
+			x: 7.0d
+			y: 36.699999999999996d
+		}
+		{
+			dependencies: ["690B90D30C1F84C0"]
+			description: ["Research &fEvasion&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:evasion"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "69B24C51B7F3139F"
+			rewards: [
+				{
+					id: "606A3FC9AF75444B"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:evasion"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "655957DDE2B43511"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Ender · Epic"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "695B7127A45043F6"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "655916FF155DEBA5"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "6BA6AB46993EEC33"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fEvasion"
+			x: 7.0d
+			y: 39.0d
+		}
+		{
+			dependencies: ["69B24C51B7F3139F"]
+			description: ["Research &fVoid Eruption&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:void_eruption"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6CBB231F9A29BFAE"
+			rewards: [
+				{
+					id: "629B0FA6A0E3CF63"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:void_eruption"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "668558EF3EBCB126"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Ender · Epic"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "61DFB4FAD25D3636"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6476159CADD22DC2"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "690E655535489C6B"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fVoid Eruption"
+			x: 7.0d
+			y: 40.7d
+		}
+		{
+			dependencies: ["6CBB231F9A29BFAE"]
+			description: ["Research &fBlack Hole&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:black_hole"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "679F0CE0F8F9AFF6"
+			rewards: [
+				{
+					id: "6FA1054DE2EE68C0"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:black_hole"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6EBA65283602B783"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Ender · Legendary"
+			tasks: [
+				{
+					consume_items: true
+					count: 48L
+					id: "65CC582FF00E9E17"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6052AA6981F66D93"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 3L
+					id: "6E808FC34295B913"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fBlack Hole"
+			x: 7.0d
+			y: 43.0d
+		}
+		{
+			dependencies: ["679F0CE0F8F9AFF6"]
+			description: ["Research &fSummon Minion&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "darkdoppelganger:summon_doppel_minion"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "60E9327F869B4295"
+			rewards: [
+				{
+					id: "6C421A62F60730D6"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "darkdoppelganger:summon_doppel_minion"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6CD0FA36CF57BFA2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Ender · Legendary"
+			tasks: [
+				{
+					consume_items: true
+					count: 48L
+					id: "67D3B474004383D6"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6A35BE0E8232FC6F"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 3L
+					id: "61D641066270BD8D"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fSummon Minion"
+			x: 7.0d
+			y: 44.7d
+		}
+		{
+			dependencies: ["60E9327F869B4295"]
+			description: ["Research &fVortex Uppercut&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:vortex_punch"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6E711C85F250EF80"
+			rewards: [
+				{
+					id: "625510652273DBD5"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:vortex_punch"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6B73580F0A1089EA"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Ender · Legendary"
+			tasks: [
+				{
+					consume_items: true
+					count: 48L
+					id: "619138016C677F2D"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "68BFC35637D4E122"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 3L
+					id: "6A87276358C45036"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&fVortex Uppercut"
+			x: 7.0d
+			y: 46.4d
+		}
+		{
+			description: ["Research &fAshen Breath&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:ashen_breath"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "652C81741EDD8565"
+			rewards: [
+				{
+					id: "6A70C13148E0DF0D"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:ashen_breath"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "65FF81C04DC4EB5D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Evocation · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6979C63B45BC5052"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "684E82C19D88B75D"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fAshen Breath"
+			x: 14.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["652C81741EDD8565"]
+			description: ["Research &fFang Strike&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:fang_strike"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6449FD3745CD6F37"
+			rewards: [
+				{
+					id: "640543975F75D034"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:fang_strike"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6B074891AFD7E683"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Evocation · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6793091E16C758BB"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6DBAC79FB9478E3A"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fFang Strike"
+			x: 14.0d
+			y: 4.9d
+		}
+		{
+			dependencies: ["6449FD3745CD6F37"]
+			description: ["Research &fFang Ward&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:fang_ward"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6D98C2C7D05ACFDC"
+			rewards: [
+				{
+					id: "684470BA73E1D580"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:fang_ward"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E9089079DEDDE85"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Evocation · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6A752BC0A79BAB5A"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6191DB30FE1EA776"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fFang Ward"
+			x: 14.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["6D98C2C7D05ACFDC"]
+			description: ["Research &fFirecracker&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:firecracker"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6D11F6C354F9E6B7"
+			rewards: [
+				{
+					id: "6D6F5D02AF1BC0F3"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:firecracker"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "67211A16FB5EF0DB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Evocation · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "664E5867042F702A"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6A208BE73C40329B"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fFirecracker"
+			x: 14.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["6D11F6C354F9E6B7"]
+			description: ["Research &fShield&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:shield"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "612998C4CA1F36CB"
+			rewards: [
+				{
+					id: "624F84EBB94EC3B5"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:shield"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64E1F4D6FCD2AED5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Evocation · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6F150910A553DF1F"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6D40152968A834EE"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fShield"
+			x: 14.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["612998C4CA1F36CB"]
+			description: ["Research &fSummon Horse&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:summon_horse"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6411FF3C510D62A9"
+			rewards: [
+				{
+					id: "6F706944D03F2A24"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:summon_horse"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F272CBF9B315B8D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Evocation · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "6BF3807B7423E737"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "62ED9314C5489E3E"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fSummon Horse"
+			x: 14.0d
+			y: 11.7d
+		}
+		{
+			dependencies: ["6411FF3C510D62A9"]
+			description: ["Research &fThrow&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:throw"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "62D6605D203F0CB6"
+			rewards: [
+				{
+					id: "6183CAC7B508E827"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:throw"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64C6906BFD00F641"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Evocation · Common"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "657061BF0AEFF03C"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "64CB96B496B23160"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&fThrow"
+			x: 14.0d
+			y: 13.399999999999999d
+		}
+		{
+			dependencies: ["62D6605D203F0CB6"]
+			description: ["Research &fArrow Volley&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:arrow_volley"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6F3EBBE8B5B74CEC"
+			rewards: [
+				{
+					id: "6F0B1EF752E38BA4"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:arrow_volley"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "67B67A205B4EA6AC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Evocation · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "6E7E85D0C2409F23"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "63B2EEE2BE766BD1"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fArrow Volley"
+			x: 14.0d
+			y: 15.7d
+		}
+		{
+			dependencies: ["6F3EBBE8B5B74CEC"]
+			description: ["Research &fChain Creeper&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:chain_creeper"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "671D91CA60AB7080"
+			rewards: [
+				{
+					id: "62407FE9A71C2DA1"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:chain_creeper"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6B22DFFBAF744770"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Evocation · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "631EFC7E3ECD80C7"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "67D50DFE9359D893"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fChain Creeper"
+			x: 14.0d
+			y: 17.4d
+		}
+		{
+			dependencies: ["671D91CA60AB7080"]
+			description: ["Research &fGust&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:gust"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "61E4C8611B4F23C3"
+			rewards: [
+				{
+					id: "6A86F8AE6D4D8B40"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:gust"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6EAF119FD6C63A44"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Evocation · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "615E1AC98145AABA"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6B49F882EEA2D948"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fGust"
+			x: 14.0d
+			y: 19.099999999999998d
+		}
+		{
+			dependencies: ["61E4C8611B4F23C3"]
+			description: ["Research &fLob Creeper&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:lob_creeper"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6471B1CCE976DAB0"
+			rewards: [
+				{
+					id: "6232302C2E238081"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:lob_creeper"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6D2CFBD1FCDA2348"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Evocation · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "688BAAE8B8291C20"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "69AB2FC77CB42DFB"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fLob Creeper"
+			x: 14.0d
+			y: 20.799999999999997d
+		}
+		{
+			dependencies: ["6471B1CCE976DAB0"]
+			description: ["Research &fSpectral Hammer&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:spectral_hammer"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6B7741237A439820"
+			rewards: [
+				{
+					id: "6F20D4336885B96C"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:spectral_hammer"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "611F95B06F1B4B13"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Evocation · Uncommon"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "692B0DE9790BF481"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "633352429F39E4CA"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&fSpectral Hammer"
+			x: 14.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["6B7741237A439820"]
+			description: ["Research &fInvisibility&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:invisibility"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "61A07007F7D72821"
+			rewards: [
+				{
+					id: "67B29D2138E01EBD"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:invisibility"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "642E9CAE5DC606CB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Evocation · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "63C0F6718D82747D"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "64A1D338C569F7B2"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "62FDB7B88D21B5D5"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+			]
+			title: "&fInvisibility"
+			x: 14.0d
+			y: 24.799999999999997d
+		}
+		{
+			dependencies: ["61A07007F7D72821"]
+			description: ["Research &fSummon Vex&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:summon_vex"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "69E7EDB0BCDF2C13"
+			rewards: [
+				{
+					id: "6D98D8A372DA26B7"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:summon_vex"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6DF15B5C49ADE6C0"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Evocation · Rare"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "6C2EF949774C1356"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6E5996421DE939C9"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6952036EC3230188"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+			]
+			title: "&fSummon Vex"
+			x: 14.0d
+			y: 26.499999999999996d
+		}
+		{
+			dependencies: ["69E7EDB0BCDF2C13"]
+			description: ["Research &fLingering Strain&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "traveloptics:lingering_strain"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "65E99CBB503DE2A8"
+			rewards: [
+				{
+					id: "684E27B86AF4E90E"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "traveloptics:lingering_strain"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6FCFE63434538CFA"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Evocation · Epic"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "688AD8C203D95EF5"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6957402CBBBAF542"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "62A7E0F56C4E611A"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+			]
+			title: "&fLingering Strain"
+			x: 14.0d
+			y: 39.0d
+		}
+		{
+			dependencies: ["65E99CBB503DE2A8"]
+			description: ["Research &fSlow&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:slow"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6067BF1F06FFBA5D"
+			rewards: [
+				{
+					id: "6442EDB0C46B3B30"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:slow"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64FEBF862F8F2450"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Evocation · Epic"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "669A39A6B536A088"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6E6EF0EBAED6C9C9"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "6DF08B2EC64548CF"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+			]
+			title: "&fSlow"
+			x: 14.0d
+			y: 40.7d
+		}
+		{
+			dependencies: ["6067BF1F06FFBA5D"]
+			description: ["Research &fWololo&r to get its scroll (level 1). Researching it opens the next spell of this school.", "", "&7Inscribe the scroll into your spellbook, then check the &fSpell Collection&7 page for a reward."]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:wololo"
+								index: 0
+								level: 1
+								locked: 1b
+							}
+						]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "6612EB74B5469007"
+			rewards: [
+				{
+					id: "66AC6412B8026597"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:wololo"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+								]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A84957021484101"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Evocation · Legendary"
+			tasks: [
+				{
+					consume_items: true
+					count: 48L
+					id: "612B461B61E7003C"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1L
+					id: "6241C1848F1BA59A"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 3L
+					id: "6639528F53660F9B"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+			]
+			title: "&fWololo"
+			x: 14.0d
+			y: 43.0d
+		}
+	]
+	title: "&d&lLight And Void&r"
+}

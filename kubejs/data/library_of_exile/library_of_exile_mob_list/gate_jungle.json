@@ -1,0 +1,35 @@
+{
+  "id": "gate_jungle",
+  "mobs": [
+    {
+      "mob_id": "mowziesmobs:umvuthana",
+      "weight": 250
+    },
+    {
+      "mob_id": "mowziesmobs:umvuthana_crane",
+      "weight": 60
+    },
+    {
+      "mob_id": "mowziesmobs:foliaath",
+      "weight": 120
+    },
+    {
+      "mob_id": "minecraft:spider",
+      "weight": 200
+    },
+    {
+      "mob_id": "minecraft:cave_spider",
+      "weight": 150
+    },
+    {
+      "mob_id": "minecraft:witch",
+      "weight": 80
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}
