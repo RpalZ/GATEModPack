@@ -13,7 +13,7 @@ ServerEvents.tick(event => {
 
     //find dopplegangers
 
-    const doppleGangers = server.getEntities().filter(m => m.getEntityType().toString().includes("dark_doppelganger"))
+    const doppleGangers = global.gateEntitiesOfTypes(server, ["darkdoppelganger:dark_doppelganger"])
 
     if(doppleGangers.size() <= 0) return
 

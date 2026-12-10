@@ -25,7 +25,7 @@ ServerEvents.tick(event => {
     if (tick % 20 !== 0) return
 
     event.server.getAllLevels().forEach(level => {
-    const sandwormList = level.getEntities().filter(m => m.getType() === "block_factorys_bosses:sandworm")
+    const sandwormList = global.gateEntitiesOfTypes(level, ["block_factorys_bosses:sandworm"])
     sandwormList.forEach(sandworm => {
         let currentPos = sandworm.blockPosition()
         let radius = sandworm.persistentData.getInt("radius")
