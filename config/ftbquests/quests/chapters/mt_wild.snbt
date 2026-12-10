@@ -149,12 +149,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_acid_orb.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 3.2d
 		}
 		{
@@ -179,12 +179,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_gluttony.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 4.9d
 		}
 		{
@@ -209,12 +209,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_oakskin.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 6.6d
 		}
 		{
@@ -239,12 +239,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_poison_arrow.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 8.3d
 		}
 		{
@@ -269,12 +269,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_poison_breath.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 10.0d
 		}
 		{
@@ -299,12 +299,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_traveloptics_stele_cascade.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 11.7d
 		}
 		{
@@ -329,12 +329,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_traveloptics_aerial_collapse.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 14.0d
 		}
 		{
@@ -359,12 +359,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_earthquake.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 15.7d
 		}
 		{
@@ -389,12 +389,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_firefly_swarm.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 17.4d
 		}
 		{
@@ -419,12 +419,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_poison_splash.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 19.1d
 		}
 		{
@@ -449,12 +449,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_root.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 20.8d
 		}
 		{
@@ -479,12 +479,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_stomp.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 22.5d
 		}
 		{
@@ -509,12 +509,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_spider_aspect.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 24.799999999999997d
 		}
 		{
@@ -539,12 +539,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_blight.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 26.499999999999996d
 		}
 		{
@@ -569,12 +569,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_touch_dig.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 3.0d
+			width: 2.25d
+			x: 2.9d
 			y: 28.199999999999996d
 		}
 		{
@@ -609,12 +609,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_traveloptics_nocturnal_swarm.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 3.2d
 		}
 		{
@@ -639,12 +639,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_ray_of_siphoning.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 4.9d
 		}
 		{
@@ -669,12 +669,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_traveloptics_blood_howl.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 14.0d
 		}
 		{
@@ -699,12 +699,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_blood_needles.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 15.7d
 		}
 		{
@@ -729,12 +729,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_blood_step.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 17.4d
 		}
 		{
@@ -759,12 +759,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_devour.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 19.1d
 		}
 		{
@@ -789,12 +789,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_raise_dead.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 20.8d
 		}
 		{
@@ -819,12 +819,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_wither_skull.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 22.5d
 		}
 		{
@@ -849,12 +849,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_acupuncture.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 24.799999999999997d
 		}
 		{
@@ -879,12 +879,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_blood_slash.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 26.499999999999996d
 		}
 		{
@@ -909,12 +909,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_heartstop.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 28.199999999999996d
 		}
 		{
@@ -939,12 +939,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_irons_spellbooks_sacrifice.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 29.9d
 		}
 		{
@@ -969,12 +969,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_traveloptics_vigor_siphon.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 32.199999999999996d
 		}
 		{
@@ -999,12 +999,12 @@
 		}
 		{
 			alpha: 255
-			height: 0.41d
+			height: 0.39d
 			image: "gate:textures/quests/mt_name_traveloptics_eek.png"
 			order: -1
 			rotation: 0.0d
-			width: 2.6d
-			x: 10.0d
+			width: 2.25d
+			x: 9.9d
 			y: 34.49999999999999d
 		}
 	]
