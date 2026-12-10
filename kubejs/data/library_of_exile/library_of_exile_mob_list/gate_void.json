@@ -1,0 +1,31 @@
+{
+  "id": "gate_void",
+  "mobs": [
+    {
+      "mob_id": "minecraft:enderman",
+      "weight": 200
+    },
+    {
+      "mob_id": "minecraft:endermite",
+      "weight": 200
+    },
+    {
+      "mob_id": "cataclysm:endermaptera",
+      "weight": 200
+    },
+    {
+      "mob_id": "cataclysm:ender_golem",
+      "weight": 20
+    },
+    {
+      "mob_id": "minecraft:phantom",
+      "weight": 60
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gate_catacombs",
+  "mobs": [
+    {
+      "mob_id": "minecraft:zombie",
+      "weight": 300
+    },
+    {
+      "mob_id": "minecraft:skeleton",
+      "weight": 300
+    },
+    {
+      "mob_id": "irons_spellbooks:catacombs_zombie",
+      "weight": 300
+    },
+    {
+      "mob_id": "undead_unleashed:haunter",
+      "weight": 120
+    },
+    {
+      "mob_id": "iceandfire:dread_thrall",
+      "weight": 150
+    },
+    {
+      "mob_id": "iceandfire:dread_ghoul",
+      "weight": 100
+    },
+    {
+      "mob_id": "iceandfire:dread_scuttler",
+      "weight": 50
+    },
+    {
+      "mob_id": "cataclysm:draugr",
+      "weight": 120
+    },
+    {
+      "mob_id": "cataclysm:elite_draugr",
+      "weight": 30
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}

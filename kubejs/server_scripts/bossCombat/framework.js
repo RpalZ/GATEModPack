@@ -1,3 +1,4 @@
+// priority: 100
 // Data-driven boss damage stages. Add boss profiles in profiles.js and
 // mod-specific classifiers through global.GateBossCombat.registerClassifier(...).
 // Rhino compatibility: use let instead of const here. Rhino can report false
