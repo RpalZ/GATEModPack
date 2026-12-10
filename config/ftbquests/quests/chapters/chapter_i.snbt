@@ -1,105 +1,159 @@
 {
+	autofocus_id: "0A6F2D1E9C7B4F20"
 	default_hide_dependency_lines: false
 	default_quest_shape: "diamond"
 	filename: "chapter_i"
 	group: "7A2C563D6EFC2809"
 	icon: "ars_nouveau:archmage_spell_book"
 	id: "4E619074F1B8F8D4"
+	images: [
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_magic.png"
+			order: -4
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_magic.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 0.0d
+			y: -15.125d
+		}
+		{
+			alpha: 255
+			height: 29.167d
+			image: "gate:textures/quests/miron_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 25.083d
+			x: -15.25d
+			y: -0.125d
+		}
+		{
+			alpha: 255
+			height: 23.917d
+			image: "gate:textures/quests/mars_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 18.083d
+			x: 12.25d
+			y: -0.125d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
+			description: [
+				"&6There are two kinds of magic. Iron's is on the left and Ars is on the right.&r"
+			]
 			dependencies: ["0D0908845786A009"]
-			description: ["&6Two Paths of Magic!&r"]
 			entity_vis_size: 1.0f
 			icon: "effortlessbuilding:building_techniques_book"
 			id: "0A6F2D1E9C7B4F20"
+			title: "Two Kinds of Magic"
 			shape: "octagon"
-			size: 2.5d
+			size: 2.75d
 			tasks: [{
 				id: "0AE2E233D87BCAFF"
 				title: "Mageeck!"
 				type: "checkmark"
 			}]
-			title: "Arcane Kickoff"
 			x: 0.0d
-			y: 0.0d
+			y: 2.25d
 		}
 		{
+			description: [
+				"&6Your first Iron's spellbook.&r"
+			]
 			dependencies: ["0A6F2D1E9C7B4F20"]
-			description: ["&6Your first (Iron's) spellbook!&r"]
 			entity_vis_size: 1.0f
 			id: "2C1D4E6F8A9B0C11"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [{
 				id: "746EFA886F079B01"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "diamond"
-			size: 2.0d
 			tasks: [{
 				id: "3D5E7F9A1B2C3D4E"
 				item: "irons_spellbooks:copper_spell_book"
 				type: "item"
 			}]
 			title: "Rookie Magician"
-			x: -4.0d
+			x: -6.25d
 			y: -2.0d
 		}
 		{
+			description: [
+				"&6Spells take time to cast. Don't get hit while you're doing it.&r"
+			]
 			dependencies: ["2C1D4E6F8A9B0C11"]
-			description: ["&6Spells take time to cast. Be sure not to get interrupted while at it!&r"]
 			entity_vis_size: 1.0f
 			id: "1C847371327AAF79"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "32554F61EB0573F7"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "257DA8850B2658EB"
 				title: "Interrupted!"
 				type: "checkmark"
 			}]
 			title: "Interrupted"
-			x: -2.0d
-			y: -3.5d
+			x: -9.25d
+			y: -7.125d
 		}
 		{
+			description: [
+				"&6This is where you put scrolls into your spellbook.&r"
+			]
 			dependencies: ["2C1D4E6F8A9B0C11"]
-			description: ["&6Build the Inscription Table. You can use these to slot your scrolls into the spellbooks!&r"]
 			entity_vis_size: 1.0f
 			id: "4E5F60718293A401"
+			title: "Spell Slots"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1498225D737437F8"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "5F708192A3B4C5D6"
 				item: "irons_spellbooks:inscription_table"
 				type: "item"
 			}]
-			title: "Inscription Table: Slot Up"
-			x: -7.0d
-			y: -3.5d
+			x: -9.25d
+			y: -1.5d
 		}
 		{
+			description: [
+				"&6Make your first scroll. You can imbue it, or upgrade it with ink later.&r"
+			]
 			dependencies: ["4E5F60718293A401"]
-			description: ["&6Forge your first scrolls. These can be imbued or combined with inks later on!&r"]
 			entity_vis_size: 1.0f
 			id: "60718293A4B5C6D7"
+			title: "First Scroll"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1DB98221F26FFDB4"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [
 				{
 					id: "718293A4B5C6D7E8"
@@ -112,22 +166,24 @@
 					type: "item"
 				}
 			]
-			title: "Scrollcraft: First Spell"
-			x: -10.0d
-			y: -5.0d
+			x: -12.25d
+			y: -1.5d
 		}
 		{
+			description: [
+				"&6Get some ink and runes. Better materials, better spells.&r"
+			]
 			dependencies: ["2C1D4E6F8A9B0C11"]
-			description: ["&6Stock inks and runes. Better materials, better spells.&r"]
 			entity_vis_size: 1.0f
 			id: "41CE9F9924EABC5A"
+			title: "Ink and Runes"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "6E4C44D777F92623"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					id: "6680FF862A417007"
@@ -140,127 +196,139 @@
 					type: "item"
 				}
 			]
-			title: "Ink and Runes: Stock Up"
-			x: -4.0d
-			y: -5.0d
+			x: -9.25d
+			y: 9.75d
 		}
 		{
+			description: [
+				"&6You need this for basically everything.&r"
+			]
 			dependencies: ["41CE9F9924EABC5A"]
-			description: ["&6Farm arcane essence. This stuff powers everything.&r"]
 			entity_vis_size: 1.0f
 			id: "48FA6268F7AC738B"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7650EBE948FDF64F"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "2A0B1C2D3E4F5061"
 				item: "irons_spellbooks:arcane_essence"
 				type: "item"
 			}]
 			title: "Essence Grind"
-			x: -4.0d
-			y: -7.0d
+			x: -12.25d
+			y: 8.625d
 		}
 		{
+			description: [
+				"&6You upgrade your spells here.&r"
+			]
 			dependencies: ["60718293A4B5C6D7"]
-			description: ["&6Use the arcane anvil to upgrade your spells!&r"]
 			entity_vis_size: 1.0f
 			id: "47A5F8F27081A599"
+			title: "Arcane Anvil"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "25685DE97500D2B6"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "741AC505A8A650BC"
 				item: "irons_spellbooks:arcane_anvil"
 				type: "item"
 			}]
-			title: "Arcane Anvil: Upgrade Time"
-			x: -10.0d
-			y: -7.5d
+			x: -15.25d
+			y: 1.875d
 		}
 		{
+			description: [
+				"&6Better ink makes a better scroll.&r"
+			]
 			dependencies: ["47A5F8F27081A599"]
-			description: ["&6Use higher tier inks to upgrade scrolls!&r"]
 			entity_vis_size: 1.0f
 			id: "69C72F6DAF9B790E"
+			title: "Level Up"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "628DB6A4E14F9CDE"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "684F32B9CD0C75FD"
 				title: "Level up"
 				type: "checkmark"
 			}]
-			title: "Scroll Merging: Level Up"
-			x: -13.5d
-			y: -7.5d
+			x: -18.25d
+			y: -2.625d
 		}
 		{
+			description: [
+				"&6Put a spell on a weapon. Now your sword can cast.&r"
+			]
 			dependencies: ["47A5F8F27081A599"]
-			description: ["&6Imbue a weapon with a spell for on-demand casts!&r"]
 			entity_vis_size: 1.0f
 			id: "26103CFB603D3E95"
+			title: "Magic Sword"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "2C7194B6A26D7360"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "065B40714EDB1501"
 				title: "Imbue!"
 				type: "checkmark"
 			}]
-			title: "Imbued Weapon: Spell on Swing"
-			x: -13.0d
-			y: -5.5d
+			x: -18.25d
+			y: -0.375d
 		}
 		{
+			description: [
+				"&6The cauldron makes special fluids. Like blood, and other things...&r"
+			]
 			dependencies: ["60718293A4B5C6D7"]
-			description: ["&6Cauldrons are really useful to create special fluids. Namely blood and other things...&r"]
 			entity_vis_size: 1.0f
 			id: "4C071D2CE51896D2"
+			title: "Definitely Not Soup"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1297B9F49ACD4275"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "577B42BB1E545619"
 				item: "irons_spellbooks:alchemist_cauldron"
 				type: "item"
 			}]
-			title: "Cauldron Lab"
-			x: -7.0d
-			y: -7.5d
+			x: -15.25d
+			y: -4.875d
 		}
 		{
+			description: [
+				"&6Better ink for the higher tier spells.&r"
+			]
 			dependencies: ["41CE9F9924EABC5A"]
-			description: ["&6Upgrade your ink game for higher tier spells!&r"]
 			entity_vis_size: 1.0f
 			id: "4E567CFF3A2EB322"
+			title: "Better Ink"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "062738495A6B7C8D"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					id: "1738495A6B7C8D9E"
@@ -273,106 +341,116 @@
 					type: "item"
 				}
 			]
-			title: "Ink Refinement: Tier Up"
-			x: -1.0d
-			y: -9.5d
+			x: -12.25d
+			y: 10.875d
 		}
 		{
+			description: [
+				"&6Ol' reliable.&r"
+			]
 			dependencies: ["47A5F8F27081A599"]
-			description: ["&6Ol' Reliable Upgrade!&r"]
 			entity_vis_size: 1.0f
 			id: "394A5B6C7D8E9F00"
+			title: "Iron Spellbook"
+			shape: "octagon"
+			size: 2.0d
 			rewards: [{
 				id: "495A6B7C8D9E0F10"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "octagon"
-			size: 1.75d
 			tasks: [{
 				id: "5A6B7C8D9E0F1021"
 				item: "irons_spellbooks:iron_spell_book"
 				type: "item"
 			}]
-			title: "Iron Spellbook: Step Up"
-			x: -13.0d
-			y: -9.5d
+			x: -18.25d
+			y: 6.375d
 		}
 		{
+			description: [
+				"&6Mid tier. It's decent at everything.&r"
+			]
 			dependencies: ["394A5B6C7D8E9F00"]
-			description: ["&6Mid Tier Generalist Upgrade!&r"]
 			entity_vis_size: 1.0f
 			id: "6B7C8D9E0F102132"
+			title: "Gold Spellbook"
+			shape: "octagon"
+			size: 2.0d
 			rewards: [{
 				id: "7C8D9E0F10213243"
 				type: "xp"
 				xp: 250
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [{
 				id: "333327EED298FF38"
 				item: "irons_spellbooks:gold_spell_book"
 				type: "item"
 			}]
-			title: "Gold Spellbook: Shine"
-			x: -13.0d
-			y: -12.0d
+			x: -21.25d
+			y: 6.375d
 		}
 		{
+			description: [
+				"&6The best all-rounder. Also, it's diamond.&r"
+			]
 			dependencies: ["6B7C8D9E0F102132"]
-			description: ["&6Diamond spellbook! The Ultimate Generalist!&r"]
 			entity_vis_size: 1.0f
 			id: "085F44521227E94A"
+			title: "Diamond Spellbook"
+			shape: "octagon"
+			size: 2.0d
 			rewards: [{
 				id: "0F10213243546576"
 				type: "xp"
 				xp: 300
 			}]
-			shape: "octagon"
-			size: 2.25d
 			tasks: [{
 				id: "1021324354657687"
 				item: "irons_spellbooks:diamond_spell_book"
 				type: "item"
 			}]
-			title: "Diamond Spellbook: Flex"
-			x: -13.0d
-			y: -14.5d
+			x: -24.25d
+			y: 6.375d
 		}
 		{
+			description: [
+				"&6You find these in Ancient Cities. Some spellbooks need it, so try not to wake anything up.&r"
+			]
 			dependencies: ["47A5F8F27081A599"]
-			description: ["&6Found in Ancient Cities! These are very useful for certain spellbooks!&r"]
 			entity_vis_size: 1.0f
 			id: "2132435465768798"
+			title: "Ruined Book"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "32435465768798A9"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "435465768798A9BA"
 				item: "irons_spellbooks:ruined_book"
 				type: "item"
 			}]
-			title: "Ruined Knowledge: Loot Run"
-			x: -10.0d
-			y: -12.0d
+			x: -18.25d
+			y: 1.875d
 		}
 		{
+			description: [
+				"&6You're gonna need these later.&r"
+			]
 			dependencies: ["47A5F8F27081A599"]
-			description: ["&6Essential Crafting materials later on!&r"]
 			entity_vis_size: 1.0f
 			id: "5465768798A9BACB"
+			title: "Cloth and Salvage"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "65768798A9BACBDC"
 				type: "xp"
 				xp: 250
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					id: "768798A9BACBDCED"
@@ -385,22 +463,24 @@
 					type: "item"
 				}
 			]
-			title: "Arcane Materials: Weave It"
-			x: -7.100000000000001d
-			y: -12.0d
+			x: -18.25d
+			y: 4.125d
 		}
 		{
+			description: [
+				"&6Your first Ars spellbook. With this one, you build your own spells.&r"
+			]
 			dependencies: ["0A6F2D1E9C7B4F20"]
-			description: ["&6Your first (Ars) spellbook!&r"]
 			entity_vis_size: 1.0f
 			id: "0112233445566778"
+			title: "The Other Spellbook"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [{
 				id: "08192A3B4C5D6E7F"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 2.0d
 			tasks: [
 				{
 					id: "1223344556677889"
@@ -413,22 +493,24 @@
 					type: "item"
 				}
 			]
-			title: "Ars Foundations: Notebook -> Novice"
-			x: 4.0d
-			y: -2.0d
+			x: 6.25d
+			y: -3.5d
 		}
 		{
+			description: [
+				"&6Build the Scribe's Table. Right click it with your book, then pick your glyph.&r"
+			]
 			dependencies: ["0112233445566778"]
-			description: ["&6Build the Scribe's Table and stamp your first glyph. Simply right click on the scribe table with your book and select your glyph.&r"]
 			entity_vis_size: 1.0f
 			id: "3445566778899AAB"
+			title: "First Glyph"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "192A3B4C5D6E7F80"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [
 				{
 					id: "45566778899AABBC"
@@ -441,22 +523,24 @@
 					type: "item"
 				}
 			]
-			title: "First Glyph: Touch"
-			x: 10.0d
-			y: -2.0d
+			x: 9.25d
+			y: 1.25d
 		}
 		{
+			description: [
+				"&6Projectile plus harm. Now you can hit things from far away.&r"
+			]
 			dependencies: ["3445566778899AAB"]
-			description: ["&6Projectile plus harm. Now you can tag targets from range. Very useful!&r"]
 			entity_vis_size: 1.0f
 			id: "0F1E2D3C4B5A6978"
+			title: "Pew"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1E2D3C4B5A697889"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [
 				{
 					id: "2D3C4B5A6978899A"
@@ -469,22 +553,24 @@
 					type: "item"
 				}
 			]
-			title: "Ranged Casting: Pew"
-			x: 13.0d
-			y: -2.0d
+			x: 12.25d
+			y: -0.375d
 		}
 		{
+			description: [
+				"&6Ignite plus amplify. It's also good for cooking.&r"
+			]
 			dependencies: ["0F1E2D3C4B5A6978"]
-			description: ["&6Ignite plus amplify. Good cookware!&r"]
 			entity_vis_size: 1.0f
 			id: "4B5A6978899AABBC"
+			title: "Fire"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "5A6978899AABBCCD"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [
 				{
 					id: "6A7B8C9D0E1F2031"
@@ -497,38 +583,42 @@
 					type: "item"
 				}
 			]
-			title: "Elemental Glyphs: Ignite"
-			x: 16.0d
-			y: -2.0d
+			x: 15.25d
+			y: -0.375d
 		}
 		{
+			description: [
+				"&6Mana runs out fast, so plan your spells.&r"
+			]
 			dependencies: ["4B5A6978899AABBC"]
-			description: ["&6Knowing how to plan your mana is very important!&r"]
 			entity_vis_size: 1.0f
 			id: "0DA121181C9CB14B"
-			shape: "hexagon"
+			title: "Mana Budget"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "7A08E37AC76DFD77"
 				title: "Budgeting"
 				type: "checkmark"
 			}]
-			title: "Augment Math: Amplify Costs"
-			x: 19.0d
-			y: -1.0d
+			x: 18.25d
+			y: -0.375d
 		}
 		{
+			description: [
+				"&6Ars machines run on source. The easy way to get it is this sourcelink, because it takes it from growing crops.&r"
+			]
 			dependencies: ["3445566778899AAB"]
-			description: ["&6One of the easier ways to get source energy is to use a sourcelink. This sourcelink specifically harness magical energy from growing crops!&r"]
 			entity_vis_size: 1.0f
 			id: "6778899AABBCCDDE"
+			title: "Source"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "2A3B4C5D6E7F8081"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					id: "78899AABBCCDDEEF"
@@ -541,22 +631,24 @@
 					type: "item"
 				}
 			]
-			title: "Source Handling: Jar It"
-			x: 10.0d
-			y: -5.0d
+			x: 12.25d
+			y: 6.375d
 		}
 		{
+			description: [
+				"&6Moves source from one place to another.&r"
+			]
 			dependencies: ["6778899AABBCCDDE"]
-			description: ["&6This allows you to pipeline and transport magical energy&r"]
 			entity_vis_size: 1.0f
 			id: "75FC8D9C21CB8882"
+			title: "Source Delivery"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "2C89BB397243787A"
 				type: "xp"
 				xp: 150
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					id: "69D6A01E311A5CCF"
@@ -574,43 +666,47 @@
 					type: "item"
 				}
 			]
-			title: "Relay Network: Route It"
-			x: 13.0d
-			y: -5.0d
+			x: 15.25d
+			y: 4.125d
 		}
 		{
+			description: [
+				"&6You need this to craft the stronger items.&r"
+			]
 			dependencies: ["6778899AABBCCDDE"]
-			description: ["&6This allows you to craft even more powerful items!&r"]
 			entity_vis_size: 1.0f
 			id: "7C42F157AA3B0EA6"
+			title: "Imbuement"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "3B4C5D6E7F808192"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "52ABF01BD9F1ED2F"
 				item: "ars_nouveau:imbuement_chamber"
 				type: "item"
 			}]
-			title: "Imbuement: Infuse"
-			x: 16.0d
-			y: -6.5d
+			x: 15.25d
+			y: 6.375d
 		}
 		{
+			description: [
+				"&6The big crafting bench. Build the apparatus and its core.&r"
+			]
 			dependencies: ["6778899AABBCCDDE"]
-			description: ["&6Build the Apparatus and its core. This is the big craft bench.&r"]
 			entity_vis_size: 1.0f
 			id: "1F355CC66CF429FD"
+			title: "Enchanting Apparatus"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "4C5D6E7F808192A3"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [
 				{
 					id: "6D32FA17F3DFE3EB"
@@ -628,22 +724,24 @@
 					type: "item"
 				}
 			]
-			title: "Enchanting Apparatus: Build It"
-			x: 16.0d
-			y: -3.5d
+			x: 15.25d
+			y: 8.625d
 		}
 		{
+			description: [
+				"&6Hunt some Wilden. You need the parts for glyphs.&r"
+			]
 			dependencies: ["3445566778899AAB"]
-			description: ["&6Hunt Wilden. These are useful crafting materials for glyphs.&r"]
 			entity_vis_size: 1.0f
 			id: "5F9BB57BB4E2D91D"
+			title: "Wilden Hunt"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "732FF265B7670F7F"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "diamond"
-			size: 1.5d
 			tasks: [
 				{
 					id: "3E084C12270201C3"
@@ -661,22 +759,24 @@
 					type: "item"
 				}
 			]
-			title: "Wilden Hunt: Parts"
-			x: 10.0d
-			y: -7.5d
+			x: 12.25d
+			y: 1.875d
 		}
 		{
+			description: [
+				"&6Don't want to look for Wilden? Summon them with a ritual brazier.&r"
+			]
 			dependencies: ["5F9BB57BB4E2D91D"]
-			description: ["&6Ritual Braziers are essential to summon and farm wilden to upgrade your gear!&r"]
 			entity_vis_size: 1.0f
 			id: "1122334455667788"
+			title: "Wilden Delivery"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "2233445566778899"
 				type: "xp"
 				xp: 250
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [
 				{
 					id: "33445566778899AA"
@@ -689,22 +789,24 @@
 					type: "item"
 				}
 			]
-			title: "Ritual Prep: Tribute"
-			x: 13.0d
-			y: -9.5d
+			x: 15.25d
+			y: 1.875d
 		}
 		{
+			description: [
+				"&6A turret that casts spells. So now mages have automatic weapons too.&r"
+			]
 			dependencies: ["1F355CC66CF429FD"]
-			description: ["&6Drop a turret, then upgrade it. Magic's own automated weapon system!&r"]
 			entity_vis_size: 1.0f
 			id: "0A1B2C3D4E5F6071"
+			title: "Magic Turret"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1B2C3D4E5F607182"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [
 				{
 					id: "2C3D4E5F60718293"
@@ -717,64 +819,69 @@
 					type: "item"
 				}
 			]
-			title: "Spell Turrets: Set and Forget"
-			x: 19.0d
-			y: -6.5d
+			x: 18.25d
+			y: 8.625d
 		}
 		{
+			description: [
+				"&6Next tier. It hits different.&r"
+			]
 			dependencies: ["0112233445566778"]
-			description: ["&6Apprentice tier hits different. Upgrade now!&r"]
 			entity_vis_size: 1.0f
 			id: "24B2CFC31B9AE4A5"
+			title: "Apprentice Spellbook"
+			shape: "octagon"
+			size: 2.0d
 			rewards: [{
 				id: "5D6E7F808192A3B4"
 				type: "xp"
 				xp: 200
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [{
 				id: "28B48BC17208A39D"
 				item: "ars_nouveau:apprentice_spell_book"
 				type: "item"
 			}]
-			title: "Apprentice Spellbook: Next Tier"
-			x: 4.5d
-			y: -6.5d
+			x: 9.25d
+			y: -7.125d
 		}
 		{
+			description: [
+				"&6The last one. Super coool.&r"
+			]
 			dependencies: ["24B2CFC31B9AE4A5"]
-			description: ["&6Archmage tier. Super coool!&r"]
 			entity_vis_size: 1.0f
 			id: "26C97ECD8F35E4D5"
+			title: "Archmage Spellbook"
+			shape: "octagon"
+			size: 2.0d
 			rewards: [{
 				id: "6B4D726A0542C122"
 				type: "xp"
 				xp: 300
 			}]
-			shape: "octagon"
-			size: 2.25d
 			tasks: [{
 				id: "440FE8BF453BB839"
 				item: "ars_nouveau:archmage_spell_book"
 				type: "item"
 			}]
-			title: "Archmage Spellbook: Peak"
-			x: 7.0d
-			y: -9.0d
+			x: 12.25d
+			y: -7.125d
 		}
 		{
-			description: ["&6You have unlocked Magic! Full of miracles that bypass the laws of science!&r"]
+			description: [
+				"&6You unlocked magic. It basically ignores science.&r"
+			]
 			entity_vis_size: 1.0f
 			icon: "waystones:bound_scroll"
 			id: "0D0908845786A009"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [{
 				id: "12D208C78FC5910A"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 2.0d
 			tasks: [{
 				icon: "waystones:bound_scroll"
 				id: "3CD98C0AC429E1B8"
@@ -782,74 +889,82 @@
 				type: "custom"
 			}]
 			x: 0.0d
-			y: -2.5d
+			y: -2.0d
 		}
 		{
+			description: [
+				"&6Can't stop getting hit? Wear this and nothing interrupts you.&r"
+			]
 			dependencies: ["1C847371327AAF79"]
-			description: ["&6Cant stop getting hit? This will allow you to become uninterruptable!&r"]
 			entity_vis_size: 1.0f
 			id: "031AABD8F1337643"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7C139DD3733677B1"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "3431D25EBB877A95"
 				item: "irons_spellbooks:concentration_amulet"
 				type: "item"
 			}]
-			x: -1.0d
-			y: -5.5d
+			x: -12.25d
+			y: -7.125d
 		}
 		{
+			description: [
+				"&6Mages have storage problems too. So here's the fix.&r"
+			]
 			dependencies: ["0112233445566778"]
-			description: ["&6Magic also suffers from logistics! So heres a solution!&r"]
 			entity_vis_size: 1.0f
 			id: "2FFD8706EF398A71"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "412830AD3C7FB207"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "75B277F8CFE7FBFB"
 				item: "ars_nouveau:storage_lectern"
 				type: "item"
 			}]
-			x: 7.0d
-			y: 0.5d
+			x: 9.25d
+			y: -4.875d
 		}
 		{
+			description: [
+				"&6Right click the lectern with these. Each bookwyrm can handle 8 inventories.&r"
+			]
 			dependencies: ["2FFD8706EF398A71"]
-			description: ["&6Right click the lectern with these charms. Each bookwyrm can handle 8 inventories!&r"]
 			entity_vis_size: 1.0f
 			id: "6DFBC4B3EB852BEA"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "447CF7CD9CC79363"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "54B0F73AF3CFEFCC"
 				item: "ars_nouveau:bookwyrm_charm"
 				type: "item"
 			}]
-			x: 9.5d
-			y: 2.5d
+			x: 12.25d
+			y: -4.875d
 		}
 		{
+			description: [
+				"&6Use this wand to link the inventories.&r"
+			]
 			dependencies: ["6DFBC4B3EB852BEA"]
-			description: ["&6Use this wand to link the inventories together!&r"]
 			entity_vis_size: 1.0f
 			id: "40E67C4879CC30E5"
-			shape: "circle"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "58D7FE9265BC3E9D"
@@ -865,21 +980,23 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: 2.5d
+			x: 15.25d
+			y: -4.875d
 		}
 		{
+			description: [
+				"&6You can save a spell on paper. Put the parchment on the scribe's table, then right click it with the book that has the spell.&r"
+			]
 			dependencies: ["3445566778899AAB"]
-			description: ["&6You can imbue certain spells into a parchment paper. Simply place the parchment paper on the scribes table and right click with your book which contains the spell&r"]
 			entity_vis_size: 1.0f
 			id: "3C4B805539363AF8"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "12D10D8864962468"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "3E62FC09B027BA62"
 				item: {
@@ -889,28 +1006,30 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: 0.5d
+			x: 12.25d
+			y: -2.625d
 		}
 		{
+			description: [
+				"&6Press K to see your magic stats.&r"
+			]
 			dependencies: ["2C1D4E6F8A9B0C11"]
-			description: ["&6You can view your magic stats by pressing the default keybind K!&r"]
 			entity_vis_size: 1.0f
 			id: "07BF919AD1AEE488"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7E4A8FA22006169E"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "6969DB476005C771"
 				title: "Stats"
 				type: "checkmark"
 			}]
-			x: -6.5d
-			y: 0.0d
+			x: -9.25d
+			y: -9.375d
 		}
 	]
 	title: "&d&lChapter I&r"

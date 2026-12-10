@@ -24,6 +24,7 @@ PlayerEvents.tick((event) => {
   const tick = event.server.tickCount;
 
   if (tick % 20 !== 0) return;
+  if (event.server.persistentData.getBoolean("gateMiasmaEnded")) return;
   const level = event.level;
   const player = event.player;
   const playerPos = player.blockPosition();

@@ -222,7 +222,8 @@
 	#When enabled, chunks are automatically scanned for Redstone Lamps and Pointed Dripstone.
 	#When disabled, only manual registration/unregistration of blocks will occur.
 	#This affects Redstone Lamp flickering and Pointed Dripstone falling effects near explosions.
-	enableBlockIndexing = true
+	#GATE: off. It only drives those two effects, and with it on the mod asks "Found existing scan data" on every join.
+	enableBlockIndexing = false
 	#Controls visibility of the scanning progress HUD.
 	#When disabled, no progress bar will be shown even if scanning is enabled.
 	#Shows percentage of chunks scanned during world initialization and automatically hides when complete.

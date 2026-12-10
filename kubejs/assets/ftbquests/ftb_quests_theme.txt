@@ -1,0 +1,87 @@
+// GATE questbook look. Colors per chapter; everything else falls back to FTB Quests' own theme.
+[*]
+background: gate:textures/quests/background.png; color=#F0D8D8E6; tile_size=128
+text_color: #F2ECDC
+hover_text_color: #FFD98A
+widget_border: #5C4F38
+selected_chapter_highlight_1: #70C9A227
+selected_chapter_highlight_2: #30C9A227
+quest_view_title: #F0C866
+tasks_text_color: #8FC7FF
+rewards_text_color: #F0C866
+quest_view_border: #8A7343
+quest_completed_color: #E06FD68A
+quest_started_color: #E0FFD56B
+quest_not_started_color: #B4E8E2D2
+quest_locked_color: #FF6E6E78
+dependency_line_completed_color: #6FD68A
+dependency_line_uncompleted_color: #B48C8494
+dependency_line_thickness: 0.13
+
+// Humans
+[29D8A11EBD2DCB10]
+background: gate:textures/quests/background.png; color=#F0EFD29B; tile_size=128
+
+// Vampires
+[78F3BC8A12C08206]
+background: gate:textures/quests/background.png; color=#F0EA95A3; tile_size=128
+
+// Elves
+[3EC3407131B0D126]
+background: gate:textures/quests/background.png; color=#F0A7E0B7; tile_size=128
+
+// Orcs
+[37CB885529D1239D]
+background: gate:textures/quests/background.png; color=#F0E3BB99; tile_size=128
+
+// Merfolk
+[06A3EF04CB274321]
+background: gate:textures/quests/background.png; color=#F091DBE8; tile_size=128
+
+// Dragonborne
+[7594B28AA63CFF79]
+background: gate:textures/quests/background.png; color=#F0F8B291; tile_size=128
+
+// Celestials
+[03DD4612C1C0B4FE]
+background: gate:textures/quests/background.png; color=#F0FDEFBE; tile_size=128
+
+// Stormkin
+[66C47E8EFBACE08D]
+background: gate:textures/quests/background.png; color=#F0AFC9FF; tile_size=128
+
+// Yetis
+[73AF92231957EA83]
+background: gate:textures/quests/background.png; color=#F0D3F1FD; tile_size=128
+
+// Enderians
+[3B3E9347E0F5B4DD]
+background: gate:textures/quests/background.png; color=#F0D6B0F7; tile_size=128
+
+// Technology
+[2DE047DB37981E79]
+background: gate:textures/quests/background.png; color=#F0A3E3F7; tile_size=128
+
+// Magic
+[4E619074F1B8F8D4]
+background: gate:textures/quests/background.png; color=#F0E5BBF7; tile_size=128
+
+// Main I
+[6CB996386DE98E97]
+background: gate:textures/quests/background.png; color=#F0F3D8A4; tile_size=128
+
+// Main II
+[7978A173146F39D6]
+background: gate:textures/quests/background.png; color=#F0F3AC9B; tile_size=128
+
+// Main III
+[1BA590D288B1A250]
+background: gate:textures/quests/background.png; color=#F0C3A4E6; tile_size=128
+
+// ???
+[479C7C6F3675D98E]
+background: gate:textures/quests/background.png; color=#F0E19292; tile_size=128
+
+// Black Market
+[4EDB040F6439965B]
+background: gate:textures/quests/background.png; color=#F0D8A8A8; tile_size=128

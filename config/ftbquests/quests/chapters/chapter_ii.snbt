@@ -1,10 +1,653 @@
 {
+	autofocus_id: "7E2ECADBF5753E0B"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_ii"
 	group: "6D2B89F1088DF239"
 	id: "7978A173146F39D6"
 	images: [
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_main2.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 6.5d
+			y: -10.75d
+		}
+		{
+			alpha: 255
+			height: 14.0d
+			image: "gate:textures/quests/aura_nether.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.667d
+			x: 11.0d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 12.8d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 14.1d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 16.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 9.05d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 12.8d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 14.1d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 16.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 10.35d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 12.8d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 14.1d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/nether_portal"
+			order: 1
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 16.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 11.65d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 12.8d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 14.1d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 15.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 16.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "minecraft:block/obsidian"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 12.95d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 1.495d
+			image: "gate:textures/quests/lab_nether.png"
+			order: 4
+			rotation: 0.0d
+			width: 7.0d
+			x: 11.0d
+			y: 11.55d
+		}
+		{
+			alpha: 255
+			height: 12.833d
+			image: "gate:textures/quests/aura_endoff.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.833d
+			x: 41.5d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 40.2d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/corrupted_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 40.2d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 41.5d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/guardian_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 41.5d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 42.8d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/old_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 42.8d
+			y: 23.4d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 44.1d
+			y: 24.7d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/cold_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 44.1d
+			y: 24.7d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 44.1d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/wither_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 44.1d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 44.1d
+			y: 27.3d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/exotic_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 44.1d
+			y: 27.3d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 42.8d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/lost_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 42.8d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 41.5d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/cursed_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 41.5d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 40.2d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/evil_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 40.2d
+			y: 28.6d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 38.9d
+			y: 27.3d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/undead_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 38.9d
+			y: 27.3d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 38.9d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/black_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 38.9d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			height: 1.524d
+			image: "endrem:block/ancient_portal_frame_top"
+			order: 2
+			rotation: 0.0d
+			width: 1.524d
+			x: 38.9d
+			y: 24.7d
+		}
+		{
+			alpha: 255
+			height: 0.91d
+			image: "endrem:item/nether_eye"
+			order: 3
+			rotation: 0.0d
+			width: 0.91d
+			x: 38.9d
+			y: 24.7d
+		}
+		{
+			alpha: 255
+			height: 1.495d
+			image: "gate:textures/quests/lab_endoff.png"
+			order: 4
+			rotation: 0.0d
+			width: 7.0d
+			x: 41.5d
+			y: 30.2d
+		}
+		{
+			alpha: 255
+			color: 16711680
+			height: 1.75d
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: 5
+			rotation: 0.0d
+			width: 1.75d
+			x: 46.0d
+			y: 26.0d
+		}
+		{
+			alpha: 255
+			color: 5635925
+			height: 1.167d
+			image: "ftbquests:textures/gui/arrow_right.png"
+			order: 5
+			rotation: 0.0d
+			width: 1.167d
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 31.792d
+			image: "gate:textures/quests/m2old_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 23.917d
+			x: 6.5d
+			y: 6.875d
+		}
+		{
+			alpha: 255
+			height: 10.208d
+			image: "gate:textures/quests/m2fire_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 31.5d
+			x: 22.75d
+			y: 25.875d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_5dbf.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_7e2e.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 6.5d
+			y: -0.75d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_5fb3.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 13.0d
+			y: -0.75d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_0fe6.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 13.0d
+			y: 7.25d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_05d0.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 6.5d
+			y: 5.75d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_2b81.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_7dae.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 1.5d
+			y: 16.15d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_5843.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 13.0d
+			y: 26.75d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_5861.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 19.5d
+			y: 26.75d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_21cf.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 26.0d
+			y: 26.75d
+		}
+		{
+			alpha: 255
+			height: 7.933d
+			image: "gate:textures/quests/main2_1680.png"
+			order: -3
+			rotation: 0.0d
+			width: 7.0d
+			x: 32.5d
+			y: 26.75d
+		}
 		{
 			height: 2.0d
 			image: "create:block/palettes/stone_types/brick/crimsite_cut_brick"
@@ -469,1577 +1112,23 @@
 			x: 48.25d
 			y: 9.5d
 		}
-		{
-			color: 5635925
-			height: 4.0d
-			image: "block_factorys_bosses:textures/particle/yeti/circle_3.png"
-			rotation: 0.0d
-			width: 4.0d
-			x: 13.532738095238095d
-			y: -8.610119047619058d
-		}
-		{
-			color: 5635925
-			height: 2.0d
-			image: "ftbquests:textures/gui/arrow_expanded.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 13.5d
-			y: -11.5d
-		}
-		{
-			color: 16711680
-			height: 2.0d
-			image: "ftbquests:textures/gui/arrow_right.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 53.630952380952394d
-			y: 0.3392857142857295d
-		}
-		{
-			color: 16711680
-			height: 4.0d
-			image: "block_factorys_bosses:textures/particle/ring_5.png"
-			rotation: 0.0d
-			width: 4.0d
-			x: 51.02380952380953d
-			y: 0.410714285714306d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: -6.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: -6.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: -6.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: -4.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: -4.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: -4.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: -6.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: -4.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: -7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: -2.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: -2.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: -2.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ancient_metal_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: -8.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: -1.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: -1.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: 0.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 0.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: -1.5d
-			y: -1.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: -1.5d
-			y: 0.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: -1.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 0.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: 2.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: -1.5d
-			y: 2.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/azure_seastone"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: -2.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: -1.5d
-			y: 4.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: 4.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: -1.5d
-			y: 6.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: 6.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.25d
-			y: 6.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.25d
-			y: 4.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: -1.5d
-			y: 7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: 7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: -3.25d
-			y: 7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 6.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 9.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.25d
-			y: 9.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 9.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 9.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 9.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 11.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 11.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 11.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 6.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 6.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 7.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 4.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 14.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/cursium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 11.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 2.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: 2.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: 0.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 0.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.5d
-			y: 0.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.5d
-			y: 2.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: -1.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: -1.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.5d
-			y: 0.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.5d
-			y: 2.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.5d
-			y: 4.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.75d
-			y: 4.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 6.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: 4.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: 6.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/black_steel_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.5d
-			y: -1.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 4.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/witherite_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 2.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 20.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 20.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 14.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 14.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 14.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 20.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 20.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.75d
-			y: 21.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 5.5d
-			y: 21.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/chiseled_stone_brick_pillar_top"
-			rotation: 0.0d
-			width: 2.0d
-			x: 2.0d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.5d
-			y: 19.0d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.25d
-			y: 19.0d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.0d
-			y: 19.0d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.0d
-			y: 17.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.25d
-			y: 17.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.5d
-			y: 17.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.5d
-			y: 15.5d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.25d
-			y: 15.5d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.0d
-			y: 15.5d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.0d
-			y: 17.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.0d
-			y: 15.5d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: 15.5d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.0d
-			y: 15.5d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.25d
-			y: 17.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.25d
-			y: 17.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.0d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 16.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.0d
-			y: 16.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.5d
-			y: 16.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 17.5d
-			y: 19.0d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.25d
-			y: 19.0d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 19.75d
-			y: 18.0d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.0d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.5d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.25d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.0d
-			y: 13.75d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.75d
-			y: 13.75d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 13.75d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.75d
-			y: 12.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 12.25d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.75d
-			y: 10.75d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 10.75d
-		}
-		{
-			height: 2.0d
-			image: "traveloptics:textures/entity/asteroid/asteroid.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 9.0d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 7.25d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.75d
-			y: 7.25d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.75d
-			y: 5.5d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 5.5d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.75d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 16.75d
-			y: 9.0d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.0d
-			y: 9.0d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.0d
-			y: 10.75d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.0d
-			y: 12.25d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.25d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.25d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 18.5d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 22.0d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 22.0d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 20.25d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "block_factorys_bosses:block/iceparticules"
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.0d
-			y: 7.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 23.75d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 25.5d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 27.25d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 27.25d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 25.5d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 23.75d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 25.5d
-			y: -1.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 27.25d
-			y: -1.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 29.0d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 29.0d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 30.75d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 29.0d
-			y: -1.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 22.0d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 23.75d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 25.5d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 30.75d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/blackstone_pillar"
-			rotation: 0.0d
-			width: 2.0d
-			x: 32.5d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 7.25d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 14.75d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: 14.75d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.5d
-			y: 14.75d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.5d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 9.0d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 12.5d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 10.75d
-			y: 18.25d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 13.25d
-			y: 13.0d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 13.25d
-			y: 14.75d
-		}
-		{
-			height: 2.0d
-			image: "minecraft:block/nether_portal"
-			rotation: 0.0d
-			width: 2.0d
-			x: 13.25d
-			y: 16.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 32.5d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 34.25d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 34.25d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 36.0d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 37.75d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 37.75d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 36.0d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 39.5d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 39.5d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 39.5d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 37.75d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 36.0d
-			y: 3.75d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 41.25d
-			y: 0.25d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 41.25d
-			y: 2.0d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 32.5d
-			y: -1.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 34.25d
-			y: -1.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 36.0d
-			y: -1.5d
-		}
-		{
-			height: 2.0d
-			image: "cataclysm:block/ignitium_block"
-			rotation: 0.0d
-			width: 2.0d
-			x: 43.0d
-			y: 0.25d
-		}
 	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3C6500736BA4FCB9"]
 			description: [
-				"&6&oAs the Council's envoy, the Magical Races have called upon you. Their scryers are baffled: the 'Warden' leaves no mana signature whatsoever. They have concluded it is an Eldritch God, soulless and born of the Void.&r"
-				"&r&r"
+				"&6The magical races have summoned you. Their scryers searched for the Warden's mana and found none at all. They have decided it must be a god of the Void.&r"
 				""
-				"&4&o\"We do not comprehend this anomaly's power. It lacks the ancient magic our races wield. Use whatever crude logic or power you have to shatter its lieutenants.\"&r&r"
+				"&4&o\"Our magic cannot explain it. Use whatever you have, and break its lieutenants.\"&r&r"
 			]
+			dependencies: ["3C6500736BA4FCB9"]
 			entity_vis_size: 1.0f
 			icon: "iceandfire:dread_portal"
 			id: "5DBF17299A0DE31E"
+			title: "The Story Continues"
+			shape: "hexagon"
+			size: 2.75d
 			rewards: [
 				{
 					id: "5D86CC3DCFD90267"
@@ -2054,27 +1143,26 @@
 					type: "gamestage"
 				}
 			]
-			shape: "hexagon"
-			size: 3.0d
 			tasks: [{
 				id: "4EA2F82403092B2D"
 				title: "Story Continue"
 				type: "checkmark"
 			}]
-			title: "Story Continue"
-			x: 13.5d
-			y: -8.625d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["5DBF17299A0DE31E"]
 			description: [
-				"&6&oThe first signs came from the remnants of ancient power. Something in the deep was roused, and what should have stayed buried now moves again beneath the stone. When it falls, it should leave more than silence behind.&r&r"
+				"&6Something ancient has woken beneath the stone. It was buried for a reason, and it was buried with treasure.&r"
 				""
-				"&4&o\"Old ruins do not stay buried forever, and neither do their treasures.\"&r&r"
+				"&4&o\"Graves this deep are not dug for the dead.\"&r&r"
 			]
+			dependencies: ["5DBF17299A0DE31E"]
 			entity_vis_size: 1.0f
 			icon: "cataclysm:desert_eye"
 			id: "7E2ECADBF5753E0B"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "5A949C67F4FE4255"
@@ -2095,7 +1183,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "cataclysm:ancient_remnant"
 				entity_use_tag: false
@@ -2112,19 +1199,21 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 3.75d
-			y: -5.25d
+			x: 6.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["7E2ECADBF5753E0B"]
 			description: [
-				"&6&oThe seas answered next. High above the water, an ancient acropolis stands over the coastline, and within its broken halls something vast and ancient has stirred with the same corruption that touched the land. Its defeat would leave the old ruins open to salvage.&r&r"
+				"&6An old acropolis stands above the sea, and the corruption has reached its halls. Defeat Scylla, and the ruins are yours.&r"
 				""
-				"&4&o\"Even what floats above the sea can still be claimed by the deep.\"&r&r"
+				"&4&o\"She was born of the deep. What drove her up here?\"&r&r"
 			]
+			dependencies: ["7E2ECADBF5753E0B"]
 			entity_vis_size: 1.0f
 			icon: "cataclysm:storm_eye"
 			id: "5FB3D665CD41869F"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "5DD9A5828FC3E8D8"
@@ -2156,7 +1245,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "cataclysm:scylla"
 				entity_use_tag: false
@@ -2173,19 +1261,21 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 0.375d
+			x: 13.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["5FB3D665CD41869F"]
 			description: [
-				"&6&oThe signs are no longer just beasts, but messengers. A harbinger has appeared, as if the corruption itself has learned how to warn us before the next strike.&r&r"
+				"&6This is no mere beast. The Harbinger is a messenger, as if the Miasma wants you to know what is coming.&r"
 				""
-				"&4&o\"It is not just coming. It is announcing itself.\"&r&r"
+				"&4&o\"It warns us before it strikes. It is not afraid of us.\"&r&r"
 			]
+			dependencies: ["5FB3D665CD41869F"]
 			entity_vis_size: 1.0f
 			icon: "cataclysm:mech_eye"
 			id: "0FE651D356CB46EF"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -2206,7 +1296,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "cataclysm:the_harbinger"
 				entity_use_tag: false
@@ -2223,19 +1312,23 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -1.875d
-			y: 6.375d
+			x: 13.0d
+			y: 6.5d
 		}
 		{
-			dependencies: ["0FE651D356CB46EF"]
 			description: [
-				"&6&oFrom the ruins came a curse that still clings to the living world. The Elven scholars scoff at the entity: 'It is a mockery of real magic. Its spells are crude, forced into form by the same primitive, soulless logic as those who abandoned the arcane long ago.' They see only corruption; you see a pattern.&r&r"
+				"&6Maledictus has cursed these ruins. The Elves mock its spells. They call them crude, like the work of those who abandoned magic long ago.&r"
 				""
-				"&4&o\"The ruins are not empty, but they are not mindless either. It fights with strategy... with logic.\"&r&r"
+				"&6They see only corruption. You begin to see a pattern.&r"
+				""
+				"&4&o\"It fights with strategy. Monsters do not plan.\"&r&r"
 			]
+			dependencies: ["0FE651D356CB46EF"]
 			entity_vis_size: 1.0f
 			icon: "cataclysm:cursed_eye"
 			id: "05D0DB6789B4538D"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "13334E56068E28B8"
@@ -2267,7 +1360,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "cataclysm:maledictus"
 				entity_use_tag: false
@@ -2284,16 +1376,16 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 5.625d
-			y: 9.375d
+			x: 6.5d
+			y: 6.5d
 		}
 		{
-			dependencies: ["05D0DB6789B4538D"]
 			description: [
-				"&6&oWhat was once crowned and buried has begun to rise in anger. The dead will not stay quiet forever, and something has pushed its king back onto the field.&r&r"
+				"&6The Dead King was buried with his crown and his name. Something has pushed him back onto the throne.&r"
 				""
-				"&4&o\"The grave is losing its patience.\"&r&r"
+				"&4&o\"Even the dead are not allowed to rest.\"&r&r"
 			]
+			dependencies: ["05D0DB6789B4538D"]
 			entity_vis_size: 1.0f
 			icon: {
 				Count: 1
@@ -2309,6 +1401,8 @@
 				}
 			}
 			id: "7DAE690D826E7B66"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "567315B0289F371C"
@@ -2340,7 +1434,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "irons_spellbooks:dead_king"
 				entity_use_tag: false
@@ -2357,18 +1450,20 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 4.5d
-			y: 19.5d
+			x: 1.5d
+			y: 15.4d
 		}
 		{
-			dependencies: ["7DAE690D826E7B66"]
 			description: [
-				"&6&oThe trail has turned toward fire. In the heat below, a new force has begun to gather, and it will not remain hidden for long.&r&r"
+				"&6The trail turns toward fire. Something is gathering in the Nether, and it will not stay hidden for long.&r"
 				""
-				"&4&o\"If the world is being remade, it starts here in the flames.\"&r&r"
+				"&4&o\"If the world is being remade, it begins here in the flames.\"&r&r"
 			]
+			dependencies: ["7DAE690D826E7B66"]
 			entity_vis_size: 1.0f
 			id: "6E6E267A2E4701AC"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "50B70C137A50938D"
@@ -2383,25 +1478,26 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				id: "737CB8DBAC2F20B5"
 				title: "Story Continue"
 				type: "checkmark"
 			}]
-			x: 10.5d
-			y: 14.625d
+			x: 11.0d
+			y: 15.4d
 		}
 		{
-			dependencies: ["6E6E267A2E4701AC"]
 			description: [
-				"&6&oThe path ahead leads through ash and oath. Whatever guards this place was forged for war, and it will not yield without being broken.&r&r"
+				"&6The way forward lies through Tyros, the First Flamebearer. He was made for war, and he will not let you pass.&r"
 				""
-				"&4&o\"Steel, flame, and broken vows. That is all the underworld seems to keep now.\"&r&r"
+				"&4&o\"He has burned for an age. Let us put him out.\"&r&r"
 			]
+			dependencies: ["6E6E267A2E4701AC"]
 			entity_vis_size: 1.0f
 			icon: "irons_spellbooks:tyros_statue"
 			id: "5843DA256AA06E05"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "3B9C22E4D41E6A10"
@@ -2433,7 +1529,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "irons_spellbooks:fire_boss"
 				entity_use_tag: false
@@ -2450,16 +1545,16 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 18.0d
-			y: 17.25d
+			x: 13.0d
+			y: 26.0d
 		}
 		{
-			dependencies: ["5843DA256AA06E05"]
 			description: [
-				"&6&oAt the edge of the blaze, something far older and harsher waits. It carries the weight of the Nether like a wound that never closed, and its fall will expose more than just another enemy.&r&r"
+				"&6Helvar is older and harsher than anything you have faced. Defeat the Underworld Knight, and you may learn more than you wanted to know.&r"
 				""
-				"&4&o\"The fire has a keeper. Break it, and the lie begins to crack.\"&r&r"
+				"&4&o\"The story we were told is starting to crack.\"&r&r"
 			]
+			dependencies: ["5843DA256AA06E05"]
 			entity_vis_size: 1.0f
 			icon: {
 				Count: 1
@@ -2469,6 +1564,8 @@
 				}
 			}
 			id: "58617F3E045ACF32"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "10D0CC7DDF425DB7"
@@ -2500,7 +1597,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "block_factorys_bosses:underworld_knight"
 				entity_use_tag: false
@@ -2517,19 +1613,21 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 17.625d
-			y: 4.125d
+			x: 19.5d
+			y: 26.0d
 		}
 		{
-			dependencies: ["58617F3E045ACF32"]
 			description: [
-				"&6&oBlackened armor, molten fury, and a body built to crush all resistance. This monstrosity stands where the trail of corruption finally begins to point upward again.&r&r"
+				"&6A furnace given armor, and a will to crush whatever stands before it. The Monstrosity holds the next key, and there is no way around it.&r"
 				""
-				"&4&o\"Even the deepest furnace can hide a key.\"&r&r"
+				"&4&o\"Someone forged this. I would like to know who it was meant to kill.\"&r&r"
 			]
+			dependencies: ["58617F3E045ACF32"]
 			entity_vis_size: 1.0f
 			icon: "cataclysm:monstrous_eye"
 			id: "21CF7E618D1C486E"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "58542FE7C64D502A"
@@ -2561,7 +1659,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "cataclysm:netherite_monstrosity"
 				entity_use_tag: false
@@ -2578,19 +1675,21 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 26.625d
-			y: 0.0d
+			x: 26.0d
+			y: 26.0d
 		}
 		{
-			dependencies: ["21CF7E618D1C486E"]
 			description: [
-				"&6&oThe final mark from this chain is not a beast, but a path. The last eye has been claimed, and the way forward now points toward a place where the world grows quiet and the sky stops answering.&r&r"
+				"&6Ignis holds the last eye. Beyond it, the trail leads somewhere quiet, where even the sky does not answer.&r"
 				""
-				"&4&o\"When the trail goes silent, that is when the real hunt begins.\"&r&r"
+				"&4&o\"When the trail goes silent, the real hunt begins.\"&r&r"
 			]
+			dependencies: ["21CF7E618D1C486E"]
 			entity_vis_size: 1.0f
 			icon: "cataclysm:flame_eye"
 			id: "1680504501FCFF80"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "1DF11E99896991FA"
@@ -2622,7 +1721,6 @@
 					type: "gamestage"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "cataclysm:ignis"
 				entity_use_tag: false
@@ -2639,43 +1737,47 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 37.875d
-			y: 1.875d
+			x: 32.5d
+			y: 26.0d
 		}
 		{
-			dependencies: ["1680504501FCFF80"]
 			description: [
-				"&o&6The miasma has not been destroyed. Scryers note its strange behavior: it doesn't just devour; it attempts to rewrite the land, acting almost like a 'Superior Magic' trying to force all realms under one dark shadow. A chain of corrupted relics points to a final gate beyond the worlds we know. The anomaly watches from there, like a silent judge.&r&r"
+				"&6The Miasma is not gone. The scryers have seen that it does more than destroy. It tries to rewrite the land, as if to bring every realm under a single magic.&r"
 				""
-				"&4&o\"It attacks all races equally. As if holding an ancient grudge against both the magical and the mundane.\"&r&r"
+				"&6Every relic points to one last gate. Beyond it, the Warden is watching.&r"
+				""
+				"&4&o\"It strikes every race alike. As if we had all wronged it.\"&r&r"
 			]
+			dependencies: ["1680504501FCFF80"]
 			entity_vis_size: 1.0f
 			icon: "iceandfire:dread_portal"
 			id: "46EDEABF8BD324D7"
+			shape: "octagon"
+			size: 2.5d
 			rewards: [{
 				id: "668DCA508EFC4DD3"
 				type: "xp"
 				xp: 500
 			}]
-			shape: "octagon"
-			size: 2.5d
 			tasks: [{
 				id: "3E9CE5A5042C905C"
 				title: "End Again?"
 				type: "checkmark"
 			}]
-			x: 51.0d
-			y: 0.375d
+			x: 41.5d
+			y: 26.0d
 		}
 		{
-			dependencies: ["05D0DB6789B4538D"]
 			description: [
-				"&o&6With its cursified magic, comes a spawn of soulless entity that lurks within the shadows of the deep ocean. Its tentacles reap hardened flesh with no remorse. It fights with no strategy and all brute; a spark contrast to its predecessor. Hibernating under the structure of atlantis, it waits for the next challenger.&r&r"
+				"&6When Maledictus fell, something woke in the deep ocean. The Leviathan has no strategy, only strength. It waits under the sunken city for anyone willing to face it.&r"
 				""
-				"&o&4\"It pose no threat for now but we do not take compromises for our future\"&r&r"
+				"&4&o\"It is no threat to us yet. I would rather not wait.\"&r&r"
 			]
+			dependencies: ["05D0DB6789B4538D"]
 			entity_vis_size: 1.0f
 			id: "2B8194EF0313DB81"
+			shape: "circle"
+			size: 2.0d
 			rewards: [
 				{
 					id: "5DD9E067DC2C160D"
@@ -2689,7 +1791,6 @@
 					type: "all_table"
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				entity: "cataclysm:the_leviathan"
 				entity_use_tag: false
@@ -2708,8 +1809,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 10.125d
-			y: 1.125d
+			x: 0.0d
+			y: 6.5d
 		}
 	]
 	title: "&l&6Chapter II&r&r"

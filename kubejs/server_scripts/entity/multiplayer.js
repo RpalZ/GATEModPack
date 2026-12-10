@@ -19,7 +19,7 @@ ServerEvents.tick((event) => {
   const players = server.players;
   const activeBosses = new Set();
 
-  server.entities.forEach((entity) => {
+  global.gateEntitiesOfTypes(server, bosses).forEach((entity) => {
     if (!bosses.includes(entity.type)) return;
 
     let uuid = entity.uuid.toString().slice(0, 8);

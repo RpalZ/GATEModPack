@@ -22,6 +22,10 @@ let gunTypeModifier = {
   rifle: {
     spellPower: 0.7,
   },
+  // the spell is cast once per shot, not once per pellet
+  shotgun: {
+    spellPower: 3,
+  },
 };
 
 let $JavaUtil = Java.loadClass("java.util.UUID");
@@ -48,9 +52,12 @@ NativeEvents.onEvent($ItemAttributeModifierEvent, (event) => {
   let gunData = TaCZJSUtils.getGunIndex(gunId);
 
   /**
-   * @type {"mg" | "smg" | "pistol" | "rifle" | "sniper"}
+   * @type {"mg" | "smg" | "pistol" | "rifle" | "sniper" | "shotgun"}
    */
-  let gunType = gunData.getType();
+  let gunType = String(gunData.getType());
+
+  // rocket and grenade launchers get no spell buff
+  if (!gunTypeModifier[gunType]) return;
 
 
   /**@type {Internal.Multimap<Internal.Attribute, Internal.AttributeModifier>} */

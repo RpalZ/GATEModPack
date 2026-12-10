@@ -1,1 +1,1 @@
-const $GameVersion = "0.2.4"
+const $GameVersion = "0.4.0"

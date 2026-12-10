@@ -880,7 +880,7 @@
   ServerEvents.tick((/** @type {Internal.ServerEventJS} */ event) => {
     if (event.server.tickCount % 20 !== 0) return;
 
-    event.server.entities.forEach((entity) => {
+    global.gateEntitiesOfTypes(event.server, Object.keys(profiles)).forEach((entity) => {
       bossStage(entity, true, "server health observer");
     });
   });

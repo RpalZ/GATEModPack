@@ -1,4 +1,5 @@
 {
+	autofocus_id: "115FD8B1A3AFD0E8"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	disable_toast: true
@@ -7,73 +8,61 @@
 	id: "4EDB040F6439965B"
 	images: [
 		{
-			alpha: 38
-			height: 17.5d
-			image: "minecraft:block/crying_obsidian"
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_market.png"
+			order: -4
 			rotation: 0.0d
-			width: 19.5d
-			x: -13.0d
-			y: 13.0d
-		}
-		{
-			alpha: 38
-			height: 17.5d
-			image: "minecraft:block/gilded_blackstone"
-			rotation: 0.0d
-			width: 28.5d
-			x: 15.0d
-			y: 13.0d
-		}
-		{
-			alpha: 28
-			height: 10.0d
-			image: "minecraft:block/red_nether_bricks"
-			rotation: 0.0d
-			width: 6.0d
+			width: 6.067d
 			x: 0.0d
-			y: -1.25d
+			y: 0.0d
 		}
 		{
-			alpha: 190
-			color: 5636095
-			height: 4.75d
-			image: "block_factorys_bosses:textures/particle/ring_5.png"
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_market.png"
+			order: -1
 			rotation: 0.0d
-			width: 4.75d
-			x: -13.0d
-			y: 3.5d
-		}
-		{
-			alpha: 190
-			color: 16755200
-			height: 4.75d
-			image: "block_factorys_bosses:textures/particle/ring_5.png"
-			rotation: 0.0d
-			width: 4.75d
-			x: 15.0d
-			y: 3.5d
-		}
-		{
-			alpha: 100
-			height: 3.25d
-			image: "minecraft:item/nether_star"
-			rotation: 0.0d
-			width: 3.25d
+			width: 18.667d
 			x: 0.0d
-			y: -3.0d
+			y: -9.0d
+		}
+		{
+			alpha: 255
+			height: 25.258d
+			image: "gate:textures/quests/mkemx_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 26.658d
+			x: -15.425d
+			y: 5.325d
+		}
+		{
+			alpha: 255
+			height: 25.258d
+			image: "gate:textures/quests/mkgun_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 37.392d
+			x: 20.025d
+			y: 5.325d
 		}
 	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
+			description: [
+				"&6Trade Nether Stars for Black Coins, then spend them on weapon cases. You can also find coins in tier 4 and 5 dungeon chests.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["&6Exchange Nether Stars for Black Coins. Black Coins purchase normal weapon cases. You can also find these coins in tier 4 and tier 5 dungeon chests.&r"]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: "libraryferret:netherite_coins_jtl"
 			id: "115FD8B1A3AFD0E8"
+			shape: "diamond"
+			size: 2.25d
 			optional: true
 			rewards: [{
 				count: 5
@@ -81,8 +70,6 @@
 				item: "libraryferret:netherite_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 2.0d
 			subtitle: "&8Nether Stars → Black Coins → Weapon Cases&r"
 			tasks: [{
 				consume_items: true
@@ -93,12 +80,14 @@
 			}]
 			title: "&8&l◆ &6Mint Black Coins &8&l◆&r"
 			x: 0.0d
-			y: -3.0d
+			y: -4.0d
 		}
 		{
+			description: [
+				"&63 Black Coins for an EMX case. Rainbow guns are in there too.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Exchange Black Coins for an EMX Arms case. Rainbow weapons are included."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -109,6 +98,9 @@
 				}
 			}
 			id: "56AA4912DA77BC73"
+			subtitle: "&bNo questions asked.&r"
+			shape: "hexagon"
+			size: 2.5d
 			optional: true
 			rewards: [{
 				id: "2B85FC23ADBED871"
@@ -121,9 +113,6 @@
 				}
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 2.5d
-			subtitle: "&bExperimental arms. No questions asked.&r"
 			tasks: [{
 				consume_items: true
 				count: 3L
@@ -132,13 +121,15 @@
 				type: "item"
 			}]
 			title: "&b&lEMX ARMS \\& RAINBOW&r"
-			x: -13.0d
-			y: 0.0d
+			x: -20.425d
+			y: -1.5d
 		}
 		{
+			description: [
+				"&6Unlucky? Bring 20 Diamond Pity Coins and you get a legendary.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Exchange Diamond Pity Coins for a guaranteed legendary case."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -149,6 +140,9 @@
 				}
 			}
 			id: "1FEED66C2C5F5C92"
+			subtitle: "&dNo luck needed.&r"
+			shape: "octagon"
+			size: 3.0d
 			optional: true
 			rewards: [{
 				id: "20A631A6EF8B968F"
@@ -161,9 +155,6 @@
 				}
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 3.0d
-			subtitle: "&dGuaranteed legendary contraband.&r"
 			tasks: [{
 				consume_items: true
 				count: 20L
@@ -172,13 +163,15 @@
 				type: "item"
 			}]
 			title: "&d&lEMX LEGENDARY GUARANTEE&r"
-			x: -13.0d
-			y: 3.5d
+			x: -10.425d
+			y: -1.5d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 1 Diamond Pity Coin. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this common case weapon for 1 Diamond Pity Coin. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -189,14 +182,14 @@
 				}
 			}
 			id: "42C998520FED4186"
+			shape: "circle"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				id: "1866E68D15D0A406"
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "circle"
-			size: 1.5d
 			subtitle: "&7COMMON  •  1 DIAMOND PITY COIN&r"
 			tasks: [{
 				consume_items: true
@@ -213,13 +206,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&7Recycle EMX Pulse&r"
-			x: -16.75d
-			y: 7.0d
+			x: -19.85d
+			y: 4.0d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 1 Diamond Pity Coin. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this common case weapon for 1 Diamond Pity Coin. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -230,14 +225,14 @@
 				}
 			}
 			id: "44517FBF99627AA5"
+			shape: "circle"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				id: "1DD84CDA606AA281"
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "circle"
-			size: 1.5d
 			subtitle: "&7COMMON  •  1 DIAMOND PITY COIN&r"
 			tasks: [{
 				consume_items: true
@@ -254,13 +249,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&7Recycle EMX Umx32&r"
-			x: -14.25d
-			y: 7.0d
+			x: -17.55d
+			y: 4.0d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 1 Diamond Pity Coin. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this common case weapon for 1 Diamond Pity Coin. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -271,14 +268,14 @@
 				}
 			}
 			id: "0126B4C1849EC7A7"
+			shape: "circle"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				id: "264A6F1A810BD7B8"
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "circle"
-			size: 1.5d
 			subtitle: "&7COMMON  •  1 DIAMOND PITY COIN&r"
 			tasks: [{
 				consume_items: true
@@ -295,13 +292,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&7Recycle EMX Mk951r&r"
-			x: -11.75d
-			y: 7.0d
+			x: -15.25d
+			y: 4.0d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 1 Diamond Pity Coin. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this common case weapon for 1 Diamond Pity Coin. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -312,14 +311,14 @@
 				}
 			}
 			id: "7BE0CF171155D048"
+			shape: "circle"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				id: "13882A9DE0364BEC"
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "circle"
-			size: 1.5d
 			subtitle: "&7COMMON  •  1 DIAMOND PITY COIN&r"
 			tasks: [{
 				consume_items: true
@@ -336,13 +335,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&7Recycle EMX Expel32se&r"
-			x: -9.25d
-			y: 7.0d
+			x: -12.95d
+			y: 4.0d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -353,6 +354,8 @@
 				}
 			}
 			id: "122553FCBB90D9D9"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -360,8 +363,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -378,13 +379,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle EMX Kund50&r"
-			x: -18.0d
-			y: 10.0d
+			x: -19.85d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -395,6 +398,8 @@
 				}
 			}
 			id: "77465C1B344F147F"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -402,8 +407,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -420,13 +423,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle EMX Mk951lmg&r"
-			x: -15.5d
-			y: 10.0d
+			x: -17.55d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -437,6 +442,8 @@
 				}
 			}
 			id: "0B1AB445B9B13F05"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -444,8 +451,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -462,13 +467,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle EMX Mac50&r"
-			x: -13.0d
-			y: 10.0d
+			x: -15.25d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -479,6 +486,8 @@
 				}
 			}
 			id: "505713D88756D0CC"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -486,8 +495,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -504,13 +511,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle EMX Tknife&r"
-			x: -10.5d
-			y: 10.0d
+			x: -12.95d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -521,6 +530,8 @@
 				}
 			}
 			id: "3240DF7479DB5E76"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -528,8 +539,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -546,13 +555,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle EMX Mg57&r"
-			x: -19.25d
-			y: 13.0d
+			x: -19.85d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -563,6 +574,8 @@
 				}
 			}
 			id: "26C4FA3F2F06E8B0"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -570,8 +583,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -588,13 +599,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle EMX Umx57&r"
-			x: -16.75d
-			y: 13.0d
+			x: -17.55d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -605,6 +618,8 @@
 				}
 			}
 			id: "6461277106F13F9C"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -612,8 +627,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -630,13 +643,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle EMX Rivet&r"
-			x: -14.25d
-			y: 13.0d
+			x: -15.25d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -647,6 +662,8 @@
 				}
 			}
 			id: "328C5C3D4E1F666E"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -654,8 +671,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -672,13 +687,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle EMX Kund50ex&r"
-			x: -11.75d
-			y: 13.0d
+			x: -12.95d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -689,6 +706,8 @@
 				}
 			}
 			id: "503BA4A10F5B3B51"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -696,8 +715,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -714,13 +731,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle EMX Expel32&r"
-			x: -9.25d
-			y: 13.0d
+			x: -10.65d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -731,6 +750,8 @@
 				}
 			}
 			id: "545024A48D0F292A"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -738,8 +759,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -756,13 +775,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle EMX Mk951l&r"
-			x: -6.75d
-			y: 13.0d
+			x: -8.35d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -773,6 +794,8 @@
 				}
 			}
 			id: "7D1662EBC47F1630"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -780,8 +803,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -798,13 +819,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle EMX Pulsex2&r"
-			x: -15.5d
-			y: 16.0d
+			x: -19.85d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -815,6 +838,8 @@
 				}
 			}
 			id: "22744744E23C4F38"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -822,8 +847,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -840,13 +863,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle EMX Mac100&r"
-			x: -13.0d
-			y: 16.0d
+			x: -17.55d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -857,6 +882,8 @@
 				}
 			}
 			id: "15C9DF2B5BCBA72B"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -864,8 +891,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -882,13 +907,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle RB40&r"
-			x: -10.5d
-			y: 16.0d
+			x: -15.25d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -899,6 +926,8 @@
 				}
 			}
 			id: "382100E42337746C"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -906,8 +935,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -924,13 +951,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle EMX Mg90&r"
-			x: -20.5d
-			y: 19.0d
+			x: -19.85d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -941,6 +970,8 @@
 				}
 			}
 			id: "3A0F7FF333D317F9"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -948,8 +979,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -966,13 +995,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle EMX Scgraves&r"
-			x: -8.0d
-			y: 10.0d
+			x: -10.65d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -983,6 +1014,8 @@
 				}
 			}
 			id: "599E9DA91D1888A1"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -990,8 +1023,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1008,13 +1039,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle EMX Mk88&r"
-			x: -18.0d
-			y: 19.0d
+			x: -17.55d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1025,6 +1058,8 @@
 				}
 			}
 			id: "275647F0CADA623E"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -1032,8 +1067,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1050,13 +1083,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle EMX Enforcer&r"
-			x: -15.5d
-			y: 19.0d
+			x: -15.25d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1067,6 +1102,8 @@
 				}
 			}
 			id: "0D3CEE7F62B94095"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -1074,8 +1111,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1092,13 +1127,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle EMX Draftsman&r"
-			x: -13.0d
-			y: 19.0d
+			x: -12.95d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1109,6 +1146,8 @@
 				}
 			}
 			id: "1D469D9D0593ECE9"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -1116,8 +1155,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1134,13 +1171,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle EMX Sf7b&r"
-			x: -10.5d
-			y: 19.0d
+			x: -10.65d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1151,6 +1190,8 @@
 				}
 			}
 			id: "3338133F2BF61ABA"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -1158,8 +1199,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1176,13 +1215,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle EMX Pmg90&r"
-			x: -8.0d
-			y: 19.0d
+			x: -8.35d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Diamond Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Diamond Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1193,6 +1234,8 @@
 				}
 			}
 			id: "6BC22DED7F558A89"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -1200,8 +1243,6 @@
 				item: "libraryferret:diamond_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 DIAMOND PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1218,13 +1259,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle RB60 GS&r"
-			x: -5.5d
-			y: 19.0d
+			x: -6.05d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&61 Black Coin for a case of really old guns.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Exchange 1 Black Coin for a Gunpowder Revolution case."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1235,6 +1278,9 @@
 				}
 			}
 			id: "18939018760A27AA"
+			subtitle: "&6Old, but they still work.&r"
+			shape: "hexagon"
+			size: 2.5d
 			optional: true
 			rewards: [{
 				id: "1DED2508840F29AC"
@@ -1247,9 +1293,6 @@
 				}
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 2.5d
-			subtitle: "&6Relics of an older and bloodier age.&r"
 			tasks: [{
 				consume_items: true
 				id: "5531982DEB66A87B"
@@ -1257,13 +1300,15 @@
 				type: "item"
 			}]
 			title: "&6&lGUNPOWDER REVOLUTION&r"
-			x: 15.0d
-			y: 0.0d
+			x: 15.025d
+			y: -1.5d
 		}
 		{
+			description: [
+				"&6Unlucky? Bring 10 Gold Pity Coins and you get a legendary.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Exchange Gold Pity Coins for a guaranteed legendary case."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1274,6 +1319,9 @@
 				}
 			}
 			id: "580C76244F1C1EDC"
+			subtitle: "&6No luck needed.&r"
+			shape: "octagon"
+			size: 3.0d
 			optional: true
 			rewards: [{
 				id: "6B2F5454225878B6"
@@ -1286,9 +1334,6 @@
 				}
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 3.0d
-			subtitle: "&6Guaranteed legendary relic.&r"
 			tasks: [{
 				consume_items: true
 				count: 10L
@@ -1297,13 +1342,15 @@
 				type: "item"
 			}]
 			title: "&6&lGUNPOWDER LEGENDARY GUARANTEE&r"
-			x: 15.0d
-			y: 3.5d
+			x: 25.025d
+			y: -1.5d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 1 Gold Pity Coin. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this common case weapon for 1 Gold Pity Coin. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1314,14 +1361,14 @@
 				}
 			}
 			id: "22592DC4AEEFEC29"
+			shape: "circle"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				id: "7EF7BE0E023C0D42"
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "circle"
-			size: 1.5d
 			subtitle: "&7COMMON  •  1 GOLD PITY COIN&r"
 			tasks: [{
 				consume_items: true
@@ -1338,13 +1385,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&7Recycle Lugerp08&r"
-			x: 12.7d
-			y: 7.0d
+			x: 11.0d
+			y: 4.0d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 1 Gold Pity Coin. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this common case weapon for 1 Gold Pity Coin. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1355,14 +1404,14 @@
 				}
 			}
 			id: "318D4FA4A4205F45"
+			shape: "circle"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				id: "594BFEF426C86E5F"
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "circle"
-			size: 1.5d
 			subtitle: "&7COMMON  •  1 GOLD PITY COIN&r"
 			tasks: [{
 				consume_items: true
@@ -1379,13 +1428,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&7Recycle Makarov&r"
-			x: 15.0d
-			y: 7.0d
+			x: 13.3d
+			y: 4.0d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 1 Gold Pity Coin. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this common case weapon for 1 Gold Pity Coin. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1399,14 +1450,14 @@
 				}
 			}
 			id: "23C619CEF59E78BD"
+			shape: "circle"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				id: "7FA08340B892D2FD"
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "circle"
-			size: 1.5d
 			subtitle: "&7COMMON  •  1 GOLD PITY COIN&r"
 			tasks: [{
 				consume_items: true
@@ -1426,13 +1477,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&7Recycle One Barrel&r"
-			x: 17.3d
-			y: 7.0d
+			x: 15.6d
+			y: 4.0d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1443,6 +1496,8 @@
 				}
 			}
 			id: "698C425188575F82"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1450,8 +1505,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1468,13 +1521,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle Coltm1892&r"
-			x: 5.8d
-			y: 10.0d
+			x: 11.0d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1485,6 +1540,8 @@
 				}
 			}
 			id: "1F89BFCACC3CB177"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1492,8 +1549,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1510,13 +1565,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle Coltm1892pair&r"
-			x: 8.1d
-			y: 10.0d
+			x: 13.3d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1527,6 +1584,8 @@
 				}
 			}
 			id: "08C688FCF4CEA0CE"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1534,8 +1593,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1552,13 +1609,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle Coltm1851&r"
-			x: 10.4d
-			y: 10.0d
+			x: 15.6d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1569,6 +1628,8 @@
 				}
 			}
 			id: "13DD7C5156651245"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1576,8 +1637,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1594,13 +1653,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle Nagantm1895&r"
-			x: 12.7d
-			y: 10.0d
+			x: 17.9d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1611,6 +1672,8 @@
 				}
 			}
 			id: "6E9C3276D9FB2C10"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1618,8 +1681,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1636,13 +1697,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle Nagantcarbine&r"
-			x: 15.0d
-			y: 10.0d
+			x: 20.2d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1653,6 +1716,8 @@
 				}
 			}
 			id: "1063BDFB2B72283F"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1660,8 +1725,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1678,13 +1741,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle S\\&W MKII&r"
-			x: 17.3d
-			y: 10.0d
+			x: 22.5d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1695,6 +1760,8 @@
 				}
 			}
 			id: "3B7DFFBDD06FCE93"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1702,8 +1769,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1720,13 +1785,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle Madsen&r"
-			x: 19.6d
-			y: 10.0d
+			x: 24.8d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1737,6 +1804,8 @@
 				}
 			}
 			id: "5DB45AF3CE244E69"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1744,8 +1813,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1762,13 +1829,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle MG1417&r"
-			x: 21.9d
-			y: 10.0d
+			x: 27.1d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 2 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this uncommon case weapon for 2 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1779,6 +1848,8 @@
 				}
 			}
 			id: "562494E36386C629"
+			shape: "square"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 2
@@ -1786,8 +1857,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "square"
-			size: 1.5d
 			subtitle: "&aUNCOMMON  •  2 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1804,13 +1873,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&aRecycle SKS&r"
-			x: 24.2d
-			y: 10.0d
+			x: 29.4d
+			y: 6.6d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1821,6 +1892,8 @@
 				}
 			}
 			id: "744ADA77BE98E7D3"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -1828,8 +1901,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1846,13 +1917,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle M1879revolver&r"
-			x: 10.4d
-			y: 13.0d
+			x: 11.0d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1863,6 +1936,8 @@
 				}
 			}
 			id: "2501ABC2F2FACAA4"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -1870,8 +1945,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1888,13 +1961,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle S\\&W MKII .41&r"
-			x: 12.7d
-			y: 13.0d
+			x: 13.3d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1905,6 +1980,8 @@
 				}
 			}
 			id: "421682D6B1E1A000"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -1912,8 +1989,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1930,13 +2005,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle Webley&r"
-			x: 15.0d
-			y: 13.0d
+			x: 15.6d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1947,6 +2024,8 @@
 				}
 			}
 			id: "2CAC9D5D76FFA31A"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -1954,8 +2033,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -1972,13 +2049,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle Win1873&r"
-			x: 17.3d
-			y: 13.0d
+			x: 17.9d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 3 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this rare case weapon for 3 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -1989,6 +2068,8 @@
 				}
 			}
 			id: "2DC51B5F000530B2"
+			shape: "diamond"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 3
@@ -1996,8 +2077,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			subtitle: "&9RARE  •  3 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2014,13 +2093,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&9Recycle M1 Garand&r"
-			x: 19.6d
-			y: 13.0d
+			x: 20.2d
+			y: 9.2d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2031,6 +2112,8 @@
 				}
 			}
 			id: "176E70D94B772B49"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2038,8 +2121,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2056,13 +2137,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Colt1873&r"
-			x: 3.5d
-			y: 16.0d
+			x: 11.0d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2073,6 +2156,8 @@
 				}
 			}
 			id: "3A9B464DDA30CB8D"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2080,8 +2165,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2098,13 +2181,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Krag&r"
-			x: 5.8d
-			y: 16.0d
+			x: 13.3d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2115,6 +2200,8 @@
 				}
 			}
 			id: "40C4235F6B40A0B3"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2122,8 +2209,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2140,13 +2225,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Luger1906&r"
-			x: 8.1d
-			y: 16.0d
+			x: 15.6d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2157,6 +2244,8 @@
 				}
 			}
 			id: "699ED93813F2742E"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2164,8 +2253,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2182,13 +2269,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Type99&r"
-			x: 10.4d
-			y: 16.0d
+			x: 17.9d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2199,6 +2288,8 @@
 				}
 			}
 			id: "71B7603C7AD21392"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2206,8 +2297,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2224,13 +2313,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Gew98&r"
-			x: 12.7d
-			y: 16.0d
+			x: 20.2d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2241,6 +2332,8 @@
 				}
 			}
 			id: "14997963A412B13E"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2248,8 +2341,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2266,13 +2357,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Berthier&r"
-			x: 15.0d
-			y: 16.0d
+			x: 22.5d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2283,6 +2376,8 @@
 				}
 			}
 			id: "17FD6A9DE4B636F8"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2290,8 +2385,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2308,13 +2401,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle M1903&r"
-			x: 17.3d
-			y: 16.0d
+			x: 24.8d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2325,6 +2420,8 @@
 				}
 			}
 			id: "23EB3F0E234ECE65"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2332,8 +2429,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2350,13 +2445,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Smle Mk3&r"
-			x: 19.6d
-			y: 16.0d
+			x: 27.1d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2367,6 +2464,8 @@
 				}
 			}
 			id: "5B78F693DF6C194A"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2374,8 +2473,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2392,13 +2489,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Win1894&r"
-			x: 21.9d
-			y: 16.0d
+			x: 29.4d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2409,6 +2508,8 @@
 				}
 			}
 			id: "6B3CC44695812557"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2416,8 +2517,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2434,13 +2533,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Gras1874&r"
-			x: 24.2d
-			y: 16.0d
+			x: 31.7d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 5 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this epic case weapon for 5 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2451,6 +2552,8 @@
 				}
 			}
 			id: "2963CCE99933BE5D"
+			shape: "hexagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 5
@@ -2458,8 +2561,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			subtitle: "&5EPIC  •  5 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2476,13 +2577,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&5Recycle Lebel1886&r"
-			x: 26.5d
-			y: 16.0d
+			x: 34.0d
+			y: 11.8d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2493,6 +2596,8 @@
 				}
 			}
 			id: "14B009E8220F86EF"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -2500,8 +2605,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2518,13 +2621,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle M1887&r"
-			x: 8.1d
-			y: 19.0d
+			x: 11.0d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2535,6 +2640,8 @@
 				}
 			}
 			id: "0F307E6AED8999B1"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -2542,8 +2649,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2560,13 +2665,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle Mosin9130&r"
-			x: 10.4d
-			y: 19.0d
+			x: 13.3d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2577,6 +2684,8 @@
 				}
 			}
 			id: "5A94C2738628EF28"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -2584,8 +2693,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2602,13 +2709,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle Mosin91&r"
-			x: 12.7d
-			y: 19.0d
+			x: 15.6d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2622,6 +2731,8 @@
 				}
 			}
 			id: "552A1AF64082F9ED"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -2629,8 +2740,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2650,13 +2759,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle MP18&r"
-			x: 15.0d
-			y: 19.0d
+			x: 17.9d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2667,6 +2778,8 @@
 				}
 			}
 			id: "57042DE230344946"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -2674,8 +2787,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2692,13 +2803,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle Auto5&r"
-			x: 17.3d
-			y: 19.0d
+			x: 20.2d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2709,6 +2822,8 @@
 				}
 			}
 			id: "03DFD9E572851858"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -2716,8 +2831,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2734,13 +2847,15 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle Martinihenry&r"
-			x: 19.6d
-			y: 19.0d
+			x: 22.5d
+			y: 14.4d
 		}
 		{
+			description: [
+				"&6Don't want it? Trade it in for 10 Gold Pity Coins. Attachments and ammo don't matter.&r"
+			]
 			can_repeat: true
 			dependencies: ["6FE1BE1E785D1CBB"]
-			description: ["Recycle this legendary case weapon for 10 Gold Pity Coins. Attachments, ammo and other gun state are accepted."]
 			disable_toast: true
 			entity_vis_size: 1.0f
 			icon: {
@@ -2751,6 +2866,8 @@
 				}
 			}
 			id: "13C74D2E35AE8228"
+			shape: "octagon"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				count: 10
@@ -2758,8 +2875,6 @@
 				item: "libraryferret:gold_coins_jtl"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 1.5d
 			subtitle: "&6LEGENDARY  •  10 GOLD PITY COINS&r"
 			tasks: [{
 				consume_items: true
@@ -2776,13 +2891,14 @@
 				weak_nbt_match: true
 			}]
 			title: "&6Recycle Sharps&r"
-			x: 21.9d
-			y: 19.0d
+			x: 24.8d
+			y: 14.4d
 		}
 		{
 			description: [
-				"&6Trade forbidden currency for weapons unavailable from ordinary workbenches.&r"
+				"&6Guns you can't make anywhere else. Don't ask where they came from.&r"
 				""
+				"&6Got one you don't want? Trade it in for Pity Coins:&r"
 				"&7COMMON &8• 1 Pity Coin&r"
 				"&aUNCOMMON &8• 2 Pity Coins&r"
 				"&9RARE &8• 3 Pity Coins&r"
@@ -2792,14 +2908,14 @@
 			entity_vis_size: 1.0f
 			hide_dependent_lines: true
 			id: "6FE1BE1E785D1CBB"
+			subtitle: "&8Coins • Cases • Trade-ins&r"
+			shape: "octagon"
+			size: 3.0d
 			rewards: [{
 				id: "3ACF0397233CC29E"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "octagon"
-			size: 3.0d
-			subtitle: "&8Currencies • Cases • Reclamation&r"
 			tasks: [{
 				id: "374642B03DB8DE59"
 				title: "The Blackmarket"

@@ -1,10 +1,53 @@
 {
+	autofocus_id: "4A7E03006D1C9E34"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "merfolk"
 	group: "0FFECF43B1AA7173"
 	icon: "traveloptics:hullbreaker_scales"
 	id: "06A3EF04CB274321"
+	images: [
+		{
+			alpha: 255
+			height: 7.583d
+			image: "gate:textures/quests/story_merfolk.png"
+			order: -3
+			rotation: 0.0d
+			width: 24.792d
+			x: 12.875d
+			y: -2.5d
+		}
+		{
+			alpha: 255
+			height: 18.667d
+			image: "gate:textures/quests/path_merfolk.png"
+			order: -3
+			rotation: 0.0d
+			width: 21.583d
+			x: 11.5d
+			y: 9.25d
+		}
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_merfolk.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_merfolk.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 10.875d
+			y: -8.25d
+		}
+	]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -12,7 +55,8 @@
 			description: ["&9You are born as Merfolk.&r"]
 			entity_vis_size: 1.0f
 			id: "4632A6E031717E3B"
-			size: 1.5d
+			shape: "octagon"
+			size: 2.75d
 			tasks: [{
 				icon: "traveloptics:hullbreaker_scales"
 				id: "7EC6B96F6D25DE7B"
@@ -24,10 +68,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: [
-				"6211AF8D50907902"
-				"7540421CEC6FD4B3"
-			]
+			dependencies: ["7540421CEC6FD4B3"]
 			description: [
 				"SCROLL SWAP SHOP"
 				""
@@ -35,12 +76,13 @@
 			]
 			entity_vis_size: 1.0f
 			id: "0AC4DC13F49D46FF"
+			shape: "diamond"
+			size: 1.75d
 			rewards: [{
 				id: "7583829B58D3DD45"
 				table_id: 3736362546917244830L
 				type: "random"
 			}]
-			size: 1.5d
 			tasks: [{
 				consume_items: true
 				count: 20L
@@ -66,14 +108,15 @@
 				type: "item"
 			}]
 			title: "Scroll Shop"
-			x: 7.5d
-			y: 2.0d
+			x: 19.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["4632A6E031717E3B"]
 			description: ["&9If you havent already noticed, you are given an aqua echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
 			entity_vis_size: 1.0f
 			id: "3E32EA47C98F158A"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "34852EA14CAA0C4F"
@@ -87,90 +130,95 @@
 				weak_nbt_match: true
 			}]
 			x: 4.0d
-			y: -3.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["4632A6E031717E3B"]
 			description: ["&9Merfolks can only eat seafood! Small price to pay for water abilities!&r"]
 			entity_vis_size: 1.0f
 			id: "49E8DE67EAAF6973"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "0A68BCF3D6AD6D44"
 				item: "minecraft:salmon"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -3.0d
+			x: 4.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["3E32EA47C98F158A"]
 			description: ["&9You gotta find these bad boys. These gives you essential pearls that makes up your build!&r"]
 			entity_vis_size: 1.0f
 			id: "1F19A25514768A0E"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "121A40B3CA63DDDE"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "355A1153F1A924F7"
 				item: "alexscaves:mussel"
 				type: "item"
 			}]
-			x: 8.0d
-			y: -3.0d
+			x: 7.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["1F19A25514768A0E"]
 			description: ["&9Quite tedious to get but definitely worth it!&r"]
 			entity_vis_size: 1.0f
 			id: "2CCE593E9059D55D"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "3A98976985336106"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "40C2DE0690D2E275"
 				item: "alexscaves:pearl"
 				type: "item"
 			}]
-			x: 11.5d
-			y: -3.0d
+			x: 10.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["2CCE593E9059D55D"]
 			description: ["&9The basis of your aquatic powers!&r"]
 			entity_vis_size: 1.0f
 			id: "1B2D058B3EA29D8B"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "1B2E406A655DDA99"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "66D59190983D02E3"
 				item: "traveloptics:aqua_rune"
 				type: "item"
 			}]
-			x: 14.5d
-			y: -5.5d
+			x: 13.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["1B2D058B3EA29D8B"]
 			description: ["&9One of the only sets but it is really powerful!&r"]
 			entity_vis_size: 1.0f
 			id: "1EE485C4CF7C0B09"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "54112699925615D9"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "3CD6A383903B650E"
@@ -226,20 +274,21 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
-			y: -1.0d
+			x: 16.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["1EE485C4CF7C0B09"]
 			description: ["&9A slight upgrade but totally worth it!&r"]
 			entity_vis_size: 1.0f
 			id: "0AC93B046E7C56CA"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "3D350F2FC7C6C0FF"
 				type: "xp"
 				xp: 1000
 			}]
-			size: 1.5d
 			tasks: [
 				{
 					id: "0DA83DD776873843"
@@ -276,20 +325,21 @@
 					type: "item"
 				}
 			]
-			x: 20.5d
-			y: -1.0d
+			x: 19.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["1B2D058B3EA29D8B"]
 			description: ["&9Aqua upgrade orb!! Imbue these to all your gears and maximize your potential!&r"]
 			entity_vis_size: 1.0f
 			id: "7540421CEC6FD4B3"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "7EF4981514B5B2EF"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "59D6F308528523FE"
 				item: {
@@ -301,20 +351,21 @@
 				}
 				type: "item"
 			}]
-			x: 11.0d
-			y: 0.0d
+			x: 16.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["1B2D058B3EA29D8B"]
 			description: ["&9Aqua Book 1!&r"]
 			entity_vis_size: 1.0f
 			id: "7D4F5704A045D76F"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "75ACD0DFA7F768AA"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "262C01D380B691F8"
 				item: {
@@ -331,20 +382,21 @@
 				}
 				type: "item"
 			}]
-			x: 11.5d
-			y: -7.0d
+			x: 16.0d
+			y: 15.5d
 		}
 		{
 			dependencies: ["7D4F5704A045D76F"]
 			description: ["&9Aqua Book 2!&r"]
 			entity_vis_size: 1.0f
 			id: "6D6473F736791648"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "024C2885FD400DF9"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "39C722621F920182"
 				item: {
@@ -371,14 +423,15 @@
 				}
 				type: "item"
 			}]
-			x: 10.0d
-			y: -10.0d
+			x: 19.0d
+			y: 15.5d
 		}
 		{
 			dependencies: ["1B2D058B3EA29D8B"]
 			description: ["&9A quick cast weapon!&r"]
 			entity_vis_size: 1.0f
 			id: "585A102956B7E3BF"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "41EB93F5AF3E7167"
@@ -396,14 +449,15 @@
 				}
 				type: "item"
 			}]
-			x: 15.5d
-			y: -9.0d
+			x: 16.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1B2D058B3EA29D8B"]
 			description: ["&9The cooler water blaster!&r"]
 			entity_vis_size: 1.0f
 			id: "2A6B0ECE06230499"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "69C7B4C6D01832AD"
@@ -426,8 +480,102 @@
 				}
 				type: "item"
 			}]
-			x: 18.5d
-			y: -6.5d
+			x: 16.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4632A6E031717E3B"]
+			description: ["&6&oThe sea keeps everything that sinks. Some of it was written down.&r" "" "You find a harbor log sealed in wax. Read it."]
+			icon: "minecraft:written_book"
+			id: "4A7E01006D1C9E34"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 1, id: "4A7E01026D1C9E34", item: { Count: 1, id: "minecraft:written_book", tag: { author: "Harbormaster", title: "Harbor Log", pages: ["{\"text\": \"Harbor Log\\n\\nShips in: 40.\\nShips leaking oil: 40.\"}", "{\"text\": \"One raft. One passenger, human, a mage. No port will have him.\\n\\nPaid with his last coin. Sent back out. The tide was leaving.\"}"] } }, type: "item" }]
+			tasks: [{ id: "4A7E01016D1C9E34", title: "Take the book", type: "checkmark" }]
+			title: "Harbor Log"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E01006D1C9E34"]
+			description: ["&6&oThey spilled oil on your reefs. Then they sank, and now they will not leave.&r" "" "Kill ten Drowned."]
+			icon: "minecraft:trident"
+			id: "4A7E02006D1C9E34"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 16, id: "4A7E02026D1C9E34", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E02016D1C9E34", entity: "minecraft:drowned", entity_use_tag: false, type: "kill", value: 10L }]
+			title: "Sailors Who Stayed"
+			x: 7.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E02006D1C9E34"]
+			description: ["&6&oOn land they call you a big fish. Let them come and say it in the water.&r" "" "Kill 15 monsters while you are in water. Earlier kills count."]
+			icon: "minecraft:water_bucket"
+			id: "4A7E03006D1C9E34"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ count: 24, id: "4A7E03026D1C9E34", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E03016D1C9E34", icon: "minecraft:water_bucket", title: "Kill 15 monsters while in water", type: "custom" }]
+			title: "Home Water"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E03006D1C9E34" "3C6500736BA4FCB9"]
+			description: ["&6&oOnly one person alive still remembers that day.&r" "" "Use the Hero Gem and talk to Mer'Kol in the Leaders' Hall. Say you found the book."]
+			icon: "kubejs:hero_gem"
+			id: "4A7E04006D1C9E34"
+			shape: "hexagon"
+			size: 1.75d
+			rewards: [{ id: "4A7E04026D1C9E34", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E04016D1C9E34", icon: "kubejs:hero_gem", title: "Talk to Mer'Kol", type: "custom" }]
+			title: "Ask Mer'Kol"
+			x: 13.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E04006D1C9E34" "79D58811F20E6909"]
+			description: ["&6&oThe whales sang one word when the Miasma came: 'fading'. It was never a threat. It was a human on a raft, talking to the only ones who would listen.&r" "" "You can only choose once what to do about it."]
+			icon: "minecraft:paper"
+			id: "4A7E05006D1C9E34"
+			shape: "hexagon"
+			size: 1.75d
+			max_completable_dependents: 1
+			rewards: [{ id: "4A7E05026D1C9E34", type: "xp", xp: 1000 }]
+			tasks: [{ id: "4A7E05016D1C9E34", title: "Remember the Warden", type: "checkmark" }]
+			title: "Fading"
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E34"]
+			description: ["&6&oYou set a lantern on the dock. Any raft may follow it.&r" "" "&cChoosing this locks \"Harden the Harbor\".&r" "" "&aYou get 10% stronger aqua magic for as long as you stay one of the Merfolk.&r"]
+			icon: "minecraft:lantern"
+			id: "4A7E06006D1C9E34"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E06026D1C9E34", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E06016D1C9E34", title: "Choose", type: "checkmark" }]
+			title: "Bring Him Ashore"
+			x: 21.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["4A7E05006D1C9E34"]
+			description: ["&6&oYou rebuild the harbor with your own scales, strong enough to never fear a stranger.&r" "" "&cChoosing this locks \"Bring Him Ashore\".&r" "" "&aYou get 4 extra armor for as long as you stay one of the Merfolk.&r"]
+			icon: "minecraft:prismarine_bricks"
+			id: "4A7E07006D1C9E34"
+			shape: "diamond"
+			size: 2.0d
+			optional: true
+			rewards: [{ count: 64, id: "4A7E07026D1C9E34", item: "minecraft:emerald", type: "item" }]
+			tasks: [{ id: "4A7E07016D1C9E34", title: "Choose", type: "checkmark" }]
+			title: "Harden the Harbor"
+			x: 21.0d
+			y: -0.75d
 		}
 	]
 	title: "Merfolk"

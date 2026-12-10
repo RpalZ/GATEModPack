@@ -1,23 +1,96 @@
 {
+	autofocus_id: "72DE04CAE8F6BF13"
 	default_hide_dependency_lines: false
 	default_quest_shape: "square"
 	filename: "chapter_1"
 	group: "512657B907DC593B"
 	icon: "ae2:controller"
 	id: "2DE047DB37981E79"
+	images: [
+		{
+			alpha: 200
+			height: 6.067d
+			image: "gate:textures/quests/sigil_tech.png"
+			order: -4
+			rotation: 0.0d
+			width: 6.067d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 255
+			height: 3.733d
+			image: "gate:textures/quests/banner_tech.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.667d
+			x: 0.0d
+			y: -17.0d
+		}
+		{
+			alpha: 255
+			height: 11.375d
+			image: "gate:textures/quests/tguns_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 23.625d
+			x: 14.625d
+			y: -8.875d
+		}
+		{
+			alpha: 255
+			height: 11.958d
+			image: "gate:textures/quests/tveh_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 23.625d
+			x: 14.625d
+			y: 2.625d
+		}
+		{
+			alpha: 255
+			height: 11.375d
+			image: "gate:textures/quests/tarm_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 18.083d
+			x: -12.25d
+			y: -8.875d
+		}
+		{
+			alpha: 255
+			height: 11.958d
+			image: "gate:textures/quests/tpow_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 18.083d
+			x: -12.25d
+			y: 2.625d
+		}
+		{
+			alpha: 255
+			height: 11.667d
+			image: "gate:textures/quests/tauto_m.png"
+			order: -5
+			rotation: 0.0d
+			width: 52.208d
+			x: 2.375d
+			y: 14.25d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&6With the world of tech you can do anything! (mostly). &r"
+				"&6With tech you can do anything. Mostly.&r"
 				""
-				"&6Here you can automate your resources and become stronger using science!&r"
+				"&6Automate your resources, get stronger, never touch a wand.&r"
 			]
 			entity_vis_size: 1.0f
 			id: "72DE04CAE8F6BF13"
-			shape: "octagon"
-			size: 2.5d
+			shape: "gear"
+			size: 2.75d
 			subtitle: "Welcome"
 			tasks: [{
 				icon: {
@@ -32,14 +105,18 @@
 				type: "custom"
 			}]
 			title: "Science!"
-			x: 2.0d
-			y: -3.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
+			description: [
+				"&6Humans don't have magic, so they made guns. Now a normal person can beat a mage, which I feel like is fair.&r"
+			]
 			dependencies: ["72DE04CAE8F6BF13"]
-			description: ["&6To compensate for the lack of magic, humans invented the Equalizer. Weapons that puts them on par with mages.&r"]
 			entity_vis_size: 1.0f
 			id: "5685A1F438D805C5"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [
 				{
 					id: "6B12D54A9030A47C"
@@ -63,30 +140,30 @@
 					type: "item"
 				}
 			]
-			shape: "diamond"
-			size: 2.0d
 			tasks: [{
 				id: "2B014C89CBD3FE3C"
 				item: "tacz:gun_smith_table"
 				type: "item"
 			}]
 			title: "Second Amendment"
-			x: 8.0d
-			y: -9.5d
+			x: 7.0d
+			y: -9.0d
 		}
 		{
+			description: [
+				"&6Guns don't run out of power, they run out of bullets. So you have to deal with the logistics all the time...&r"
+			]
 			dependencies: ["5685A1F438D805C5"]
-			description: ["&6The only caveat isnt the lack of power but the lack of infinity. You just gotta deal with the logistics all the time...&r"]
 			entity_vis_size: 1.0f
 			id: "134CC6917B81213D"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				count: 4
 				id: "523E4F68EFE19D9A"
 				item: "minecraft:glass"
 				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.5d
 			tasks: [
 				{
 					id: "27763B668C07D3D4"
@@ -112,15 +189,17 @@
 				}
 			]
 			title: "Copper Hungry"
-			x: 11.5d
-			y: -9.5d
+			x: 10.5d
+			y: -9.0d
 		}
 		{
+			description: [
+				"&6Make your weapons look &ocool&r&6 by putting &ocool&r&6 things on them.&r"
+			]
 			dependencies: ["134CC6917B81213D"]
-			description: ["&6&6Make your weapons look &oCOOL&r&6 by putting &ocool&r&6 things on it.&r&r&r&r"]
 			entity_vis_size: 1.0f
 			id: "13E2E4C2C47A6F5E"
-			shape: "diamond"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "353E0AA7FEC28C55"
@@ -134,13 +213,15 @@
 				type: "item"
 			}]
 			title: "Tacticoool"
-			x: 11.5d
-			y: -12.0d
+			x: 14.0d
+			y: -9.0d
 		}
 		{
+			description: [
+				"&6Too lazy to get the villager? Just get it from here.&r"
+			]
 			can_repeat: true
 			dependencies: ["61DA7816093C9DBF"]
-			description: ["&6Too lazy to get the villager? Just get it from here!&r"]
 			entity_vis_size: 1.0f
 			icon: {
 				Count: 1
@@ -152,14 +233,14 @@
 				}
 			}
 			id: "5247AE5B424F7DB4"
+			shape: "rsquare"
+			size: 1.5d
 			optional: true
 			rewards: [{
 				id: "4F1DB73F5A1832CF"
 				item: "superbwarfare:rpg_blueprint"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [{
 				consume_items: true
 				count: 512L
@@ -167,41 +248,45 @@
 				item: "minecraft:emerald"
 				type: "item"
 			}]
-			x: 15.0d
-			y: -9.5d
+			x: 17.5d
+			y: -5.75d
 		}
 		{
+			description: [
+				"&6Explosives are really useful for some bosses.&r"
+			]
 			dependencies: ["13E2E4C2C47A6F5E"]
-			description: ["&2These explosives may prove to be useful for some bosses!&r"]
 			entity_vis_size: 1.0f
 			id: "61DA7816093C9DBF"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "3C1552FBBE798F34"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "diamond"
-			size: 1.5d
 			tasks: [{
 				id: "027136097D8D6DE8"
 				title: "Heavy Hitters"
 				type: "checkmark"
 			}]
-			x: 15.0d
-			y: -13.5d
+			x: 17.5d
+			y: -9.0d
 		}
 		{
+			description: [
+				"&6Really good against heavy bosses, especially the Wither.&r"
+			]
 			dependencies: ["61DA7816093C9DBF"]
-			description: ["&5This is really good against Heavy Bosses especially the wither.&r"]
 			entity_vis_size: 1.0f
 			id: "1B4A93303299BE79"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "44CEB5D6AEC23723"
 				type: "xp"
 				xp: 500
 			}]
-			shape: "diamond"
-			size: 1.5d
 			tasks: [{
 				id: "24B2FCF6548FB1D0"
 				item: {
@@ -215,36 +300,38 @@
 				}
 				type: "item"
 			}]
-			x: 17.5d
-			y: -13.5d
+			x: 21.5d
+			y: -11.5d
 		}
 		{
+			description: [
+				"&6Can't hurt to bring a nade or two.&r"
+			]
 			dependencies: ["61DA7816093C9DBF"]
-			description: ["&9Cant hurt to bring a nade or two&r"]
 			entity_vis_size: 1.0f
 			id: "2E7D488619B1E9F8"
-			shape: "diamond"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "07663F72FD168110"
 				item: "superbwarfare:hand_grenade"
 				type: "item"
 			}]
-			x: 20.0d
-			y: -13.5d
+			x: 21.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["61DA7816093C9DBF"]
 			description: ["&dGood to be planted on B&r"]
 			entity_vis_size: 1.0f
 			id: "6BCBBFE5B8DCDBB7"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "630A3C6481032331"
 				item: "superbwarfare:detonator"
 				type: "item"
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [{
 				id: "05A125E3CA305E7E"
 				item: {
@@ -256,365 +343,419 @@
 				}
 				type: "item"
 			}]
-			x: 22.5d
-			y: -13.5d
+			x: 21.5d
+			y: -6.5d
 		}
 		{
+			description: [
+				"&6The world is big and walking takes forever. So get something faster.&r"
+			]
 			dependencies: ["72DE04CAE8F6BF13"]
-			description: ["&6As you explore the world, things can get really slow so naturally you would need a faster mode of travel!&r"]
 			entity_vis_size: 1.0f
 			id: "22B3F7178DC09415"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [{
 				id: "59E93E820AB678A5"
 				item: "superbwarfare:large_motor"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 2.0d
 			tasks: [{
 				id: "7A7DF59B0D32BECE"
 				item: "superbwarfare:vehicle_assembling_table"
 				type: "item"
 			}]
 			title: "Helis, Tanks and Cars!"
-			x: 8.0d
-			y: -3.0d
+			x: 7.0d
+			y: 3.0d
 		}
 		{
+			description: [
+				"&6Craft your first vehicle.&r"
+			]
 			dependencies: ["22B3F7178DC09415"]
-			description: ["&6Craft your first vehicle!&r"]
 			entity_vis_size: 1.0f
 			id: "4794EFA6D2E007B9"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "660BD3D86007D80B"
 				item: "superbwarfare:medium_battery_pack"
 				type: "item"
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "4CC4CCABF96D2304"
 				item: "superbwarfare:container"
 				type: "item"
 			}]
 			title: "Reinventing the wheel"
-			x: 11.5d
-			y: -5.0d
+			x: 10.5d
+			y: 3.0d
 		}
 		{
+			description: [
+				"&6Every vehicle weapon needs its own ammo, so here's a quick guide.&r"
+			]
 			dependencies: ["4794EFA6D2E007B9"]
-			description: ["&6Many Vehicles require specific ammo types for their weapons. Here is a quick guide for it.&r"]
 			entity_vis_size: 1.0f
 			id: "3F117041BE0C2184"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "025737D62A87D150"
 				title: "Mechanized Weapons"
 				type: "checkmark"
 			}]
-			x: 15.0d
-			y: -5.0d
+			x: 14.0d
+			y: 3.0d
 		}
 		{
+			description: [
+				"&6For machine guns. The mounted ones, and the small ones on some vehicles.&r"
+			]
 			dependencies: ["3F117041BE0C2184"]
-			description: ["&9This ammo is commonly used in machine guns such as mounted HMGs and Coaxial MG from certain vehicles.&r"]
 			entity_vis_size: 1.0f
 			id: "313DA812878894A1"
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.5d
 			rewards: [{
 				id: "6FF72CE1011D709A"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "4634ED41F2929AD7"
 				item: "superbwarfare:rifle_ammo"
 				type: "item"
 			}]
-			x: 18.5d
-			y: -5.0d
+			x: 17.5d
+			y: 0.6d
 		}
 		{
+			description: [
+				"&6For small autocannons, like 20 to 30 mm.&r"
+			]
 			dependencies: ["3F117041BE0C2184"]
-			description: ["&9These are commonly used in small calibre autocannons such as 20-30mm cannons.&r"]
 			entity_vis_size: 1.0f
 			id: "31FB38C5B687BA79"
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.5d
 			rewards: [{
 				id: "119FD2B444E0EEB0"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "2FF6D88CF1FC6B0A"
 				item: "superbwarfare:small_shell_ap"
 				type: "item"
 			}]
-			x: 18.5d
-			y: -2.5d
+			x: 19.9d
+			y: 0.6d
 		}
 		{
+			description: [
+				"&6Armor piercing. Tanks use it on things with a lot of armor.&r"
+			]
 			dependencies: ["3F117041BE0C2184"]
-			description: ["&9Armor Piercing Shells commonly used in Tanks to shred highly armored targets.&r"]
 			entity_vis_size: 1.0f
 			id: "0C2F5560C6FC83CF"
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.5d
 			rewards: [{
 				id: "2E9AA60047C89AD4"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "0F768FFDF06D5FC5"
 				item: { Count: 64, id: "superbwarfare:medium_rocket_ap" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 0.0d
+			x: 22.3d
+			y: 0.6d
 		}
 		{
+			description: [
+				"&6High explosive. Tanks use it on buildings, or when the targets are all over the place.&r"
+			]
 			dependencies: ["3F117041BE0C2184"]
-			description: ["&9High Explosive shells. Great for destroying fortifications and scattered targets. Used in Tanks.&r"]
 			entity_vis_size: 1.0f
 			id: "26136E5852D02737"
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.5d
 			rewards: [{
 				id: "787A11256D4A66CF"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "4339ECE4328E3059"
 				item: { Count: 64, id: "superbwarfare:medium_rocket_he" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 2.5d
+			x: 17.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3F117041BE0C2184"]
 			description: ["&9Perfect for Warcrime.&r"]
 			entity_vis_size: 1.0f
 			id: "761F7EEE6196144E"
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.5d
 			rewards: [{
 				id: "31F149CB9B116716"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [{
 				id: "52BF04E3E2C9F74F"
 				item: "superbwarfare:medium_rocket_cm"
 				type: "item"
 			}]
-			x: 18.5d
-			y: 5.0d
+			x: 19.9d
+			y: 3.0d
 		}
 		{
+			description: [
+				"&6Missiles for things with armor. They go right through.&r"
+			]
 			dependencies: ["3F117041BE0C2184"]
-			description: ["&9Commonly used in missile launchers. These ATGMs have great armor piercing capabilities.&r"]
 			entity_vis_size: 1.0f
 			id: "7F9720B12B5E6169"
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.5d
 			rewards: [{
 				id: "644914DAA8EF4CD5"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "67CEEDBB1415A6CF"
 				item: { Count: 4, id: "superbwarfare:medium_anti_ground_missile" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: -2.5d
+			x: 22.3d
+			y: 3.0d
 		}
 		{
+			description: [
+				"&6If it flies, use this.&r"
+			]
 			dependencies: ["3F117041BE0C2184"]
-			description: ["&9Anti Air Missile.&r"]
 			entity_vis_size: 1.0f
 			id: "3ACEF1BCAF658867"
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.5d
 			rewards: [{
 				id: "3525F514979F8100"
 				type: "xp"
 				xp: 100
 			}]
-			size: 1.5d
 			tasks: [{
 				id: "14327390A4641226"
 				item: "superbwarfare:medium_anti_air_missile"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 0.0d
+			x: 17.5d
+			y: 5.4d
 		}
 		{
+			description: [
+				"&6Same missile, but bigger.&r"
+			]
 			dependencies: ["3F117041BE0C2184"]
-			description: ["&9A Larger Ground ATGM&r"]
 			entity_vis_size: 1.0f
 			id: "0DADEC0B270E33C9"
+			hide_dependency_lines: true
+			shape: "circle"
 			size: 1.5d
 			tasks: [{
 				id: "78E4E08F5F806384"
 				item: { Count: 2, id: "superbwarfare:large_anti_ground_missile" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 2.5d
+			x: 19.9d
+			y: 5.4d
 		}
 		{
+			description: [
+				"&6Spammy rockets, mainly for helis and planes.&r"
+			]
 			dependencies: ["3F117041BE0C2184"]
-			description: ["&9Spammy Rockets mainly used in Helis and Planes&r"]
 			entity_vis_size: 1.0f
 			id: "5B14ED7E3351D12D"
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.5d
 			rewards: [{
 				id: "45F1B59F452DE202"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [{
 				id: "4ACDFF090621E267"
 				item: "superbwarfare:small_rocket"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 5.0d
+			x: 22.3d
+			y: 5.4d
 		}
 		{
+			description: [
+				"&6Your first power. Burn coal in it, or surround it with lava.&r"
+			]
 			dependencies: ["72DE04CAE8F6BF13"]
-			description: ["&9Your first Power Generation! Simply burn coal to get power or Surround this block with lots of lava!&r"]
 			entity_vis_size: 1.0f
 			id: "48F43DA44253436E"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [{
 				id: "760C91F46303292B"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 2.0d
 			tasks: [{
 				id: "09E2615B0A771789"
 				item: "mekanismgenerators:heat_generator"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: -7.0d
+			y: 1.25d
 		}
 		{
+			description: [
+				"&6Free power, non stop. The higher you put it, the more you get.&r"
+			]
 			dependencies: ["48F43DA44253436E"]
-			description: ["&9Non stop renewable energy! The higher you go the greater the power!&r"]
 			entity_vis_size: 1.0f
 			id: "6FFA48A5B82CF8C7"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "2FE775B585B8F294"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "5536A85CDD366435"
 				item: "mekanismgenerators:wind_generator"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 2.5d
+			x: -10.5d
+			y: 1.25d
 		}
 		{
+			description: [
+				"&6Turns your crops into fuel.&r"
+			]
 			dependencies: ["6FFA48A5B82CF8C7"]
-			description: ["&9Turn your crops into fuel!&r"]
 			entity_vis_size: 1.0f
 			id: "62F2BFE7DD617C19"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "0D586ADA05BDD778"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "451BD8C485A37459"
 				item: "mekanismgenerators:bio_generator"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 5.0d
+			x: -14.0d
+			y: 1.25d
 		}
 		{
+			description: [
+				"&6This one is kind of OP.&r"
+			]
 			dependencies: ["62F2BFE7DD617C19"]
-			description: ["&9Very effective and OP generator. &r"]
 			entity_vis_size: 1.0f
 			id: "6D6D08AB2438B3DD"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "0E9EDEAAB6AF3CF3"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [{
 				id: "17C916896E7AACE9"
 				item: "mekanismgenerators:gas_burning_generator"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 7.5d
+			x: -17.5d
+			y: 1.25d
 		}
 		{
+			description: [
+				"&6There's another way to make power. This is the manual.&r"
+			]
 			dependencies: ["72DE04CAE8F6BF13"]
-			description: ["&9Alternative Power Generation Manual!&r"]
 			entity_vis_size: 1.0f
 			id: "66346571462DAF25"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [{
 				id: "28165EF52BAF75D5"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 2.0d
 			tasks: [{
 				id: "44B2618A9DF4A212"
 				item: "powah:book"
 				type: "item"
 			}]
 			title: "POWAHHH"
-			x: 5.0d
-			y: 0.0d
+			x: -7.0d
+			y: 5.0d
 		}
 		{
+			description: [
+				"&6Armor, but tactical.&r"
+			]
 			dependencies: ["72DE04CAE8F6BF13"]
-			description: ["&9Tacticool Armor!&r"]
 			entity_vis_size: 1.0f
 			id: "08CD8CA4F99F9A9B"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [{
 				id: "112655A5DF789B20"
 				type: "xp"
 				xp: 500
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "37016DB59080F15B"
 				title: "Tech Armor!"
 				type: "checkmark"
 			}]
-			x: 2.0d
-			y: -9.299999999999999d
+			x: -7.0d
+			y: -9.0d
 		}
 		{
+			description: [
+				"&6Reliable and classic. You can put plates in it.&r"
+			]
 			dependencies: ["08CD8CA4F99F9A9B"]
-			description: ["&9Reliable and classic. Can be plated.&r"]
 			entity_vis_size: 1.0f
 			id: "40A97BB722B9D549"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "08C11F38E201DB26"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [
 				{
 					id: "184EC14517984FF0"
@@ -661,21 +802,23 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -11.5d
+			x: -11.0d
+			y: -10.75d
 		}
 		{
+			description: [
+				"&6Most tech armor can hold plates. They protect you a lot, until they break.&r"
+			]
 			dependencies: ["08CD8CA4F99F9A9B"]
-			description: ["&9Most of tech armor can be equipped with armor plates. They provide Maximum protection for their durability.&r"]
 			entity_vis_size: 1.0f
 			id: "6E4B2273F1F1F8AB"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "336625409EA43CAE"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 1.5d
 			tasks: [{
 				id: "2AB6122E4CC662D6"
 				item: {
@@ -685,16 +828,18 @@
 				}
 				type: "item"
 			}]
-			x: 4.0d
-			y: -11.5d
+			x: -11.0d
+			y: -7.25d
 		}
 		{
+			description: [
+				"&6The best tech armor. You're almost invincible, to be honest.&r"
+			]
 			dependencies: ["08CD8CA4F99F9A9B"]
-			description: ["&9The Ultimate Techarmor. Makes you almost invincible!&r"]
 			entity_vis_size: 1.0f
 			id: "459947473ACE913E"
 			shape: "octagon"
-			size: 2.0d
+			size: 2.5d
 			tasks: [
 				{
 					id: "155CCACCEDFAFC0C"
@@ -723,50 +868,56 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -16.5d
+			x: -16.0d
+			y: -9.0d
 		}
 		{
+			description: [
+				"&6You always need more resources, and getting them yourself takes too long. So let the machines do it.&r"
+			]
 			dependencies: ["72DE04CAE8F6BF13"]
-			description: ["&6With all the constant demand for resources, logistics become a massive hurdle. Thats why automation should be your best friend!&r"]
 			entity_vis_size: 1.0f
 			id: "451EC034EB67335B"
-			shape: "circle"
+			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
 				id: "56E96952A8C8FDBD"
-				title: "Logistics !01"
+				title: "Logistics 101"
 				type: "checkmark"
 			}]
-			x: -2.0d
-			y: -3.0d
+			x: 0.0d
+			y: 13.0d
 		}
 		{
+			description: [
+				"&6First, find a weird meteorite. It's hard to miss.&r"
+			]
 			dependencies: ["451EC034EB67335B"]
-			description: ["&6Your first step is to find a weird meteorite. They are hard to miss!&r"]
 			entity_vis_size: 1.0f
 			id: "3E7BCA1A62F165AB"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "622205421513862B"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "58AB933B576D63BE"
 				structure: "ae2:meteorite"
 				type: "structure"
 			}]
 			x: -4.0d
-			y: -6.0d
+			y: 13.0d
 		}
 		{
+			description: [
+				"&6Dig down and mine the mysterious block in the middle.&r"
+			]
 			dependencies: ["3E7BCA1A62F165AB"]
-			description: ["&6Dig down the meteorite and mine the mysterious block in the middle!&r"]
 			entity_vis_size: 1.0f
 			id: "6BAE5095065CF278"
-			shape: "circle"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [
 				{
@@ -790,14 +941,18 @@
 					type: "item"
 				}
 			]
-			x: -8.5d
-			y: -6.0d
+			x: -8.0d
+			y: 13.0d
 		}
 		{
+			description: [
+				"&6Mine the quartz crystals, but don't mine the budding block. Move it with a cardboard box. Already mined it? It's okay, have a free one.&r"
+			]
 			dependencies: ["6BAE5095065CF278"]
-			description: ["&6Mine the crystal quartz! However, dont mine the budding. Use a cardboard box to preserve their state! Already mined it? Oh well, you can get a free one!&r"]
 			entity_vis_size: 1.0f
 			id: "3661C56EA3F47AEF"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [
 				{
 					id: "48BDC287882B5B82"
@@ -810,8 +965,6 @@
 					xp: 500
 				}
 			]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					id: "3916AAC048190600"
@@ -824,21 +977,23 @@
 					type: "item"
 				}
 			]
-			x: -8.5d
-			y: -3.0d
+			x: -12.0d
+			y: 13.0d
 		}
 		{
+			description: [
+				"&6The heart of AE2. Well... not really, but you need them early on.&r"
+			]
 			dependencies: ["3661C56EA3F47AEF"]
-			description: ["&6The heart of AE2 System! Well... Not really but they are really essential early game.&r"]
 			entity_vis_size: 1.0f
 			id: "2744FF71F28A8F5B"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "6B0FD8DAE13951F6"
 				type: "xp"
 				xp: 500
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					id: "61DE3CE40C2B8C56"
@@ -851,14 +1006,18 @@
 					type: "item"
 				}
 			]
-			x: -12.0d
-			y: -3.0d
+			x: -16.0d
+			y: 13.0d
 		}
 		{
+			description: [
+				"&6Okay, this one is actually the heart of AE2. Your network starts here.&r"
+			]
 			dependencies: ["2744FF71F28A8F5B"]
-			description: ["&6Now finally... The heart of the AE2 System! Here you will learn a bit more about networking!&r"]
 			entity_vis_size: 1.0f
 			id: "058AA658C81156A8"
+			shape: "hexagon"
+			size: 2.0d
 			rewards: [
 				{
 					id: "37F44317CE85B442"
@@ -872,124 +1031,134 @@
 					type: "item"
 				}
 			]
-			shape: "circle"
-			size: 2.0d
 			tasks: [{
 				id: "030735531EB9B743"
 				item: "ae2:controller"
 				type: "item"
 			}]
-			x: -8.5d
-			y: 0.0d
+			x: -16.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6Put this on any storage block and wire it to the controller. Now your network can see what's inside.&r"
+			]
 			dependencies: ["058AA658C81156A8"]
-			description: ["&6The basic component that allows you to \"see\" your inventory! Simply attach this to any storage block and wire em to the controller!&r"]
 			entity_vis_size: 1.0f
 			id: "36CE311147B2018C"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "05AFFA345912813A"
 				type: "xp"
 				xp: 500
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "0FBCBDA130A87138"
 				item: "ae2:storage_bus"
 				type: "item"
 			}]
-			x: -14.5d
-			y: 0.0d
+			x: -12.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6It doesn't matter how you wire things in AE2. If it's connected, it's in your system. Just watch how many channels you use. It's basically bandwidth.&r"
+			]
 			dependencies: ["36CE311147B2018C"]
-			description: ["&6Do note it doesnt matter how you wire them up in ae2. As long as it is connected, it is part of your system! However, do be mindful of how many channels you are taking up though! Thats basic bandwidth knowledge!&r"]
 			entity_vis_size: 1.0f
 			id: "6FB5FB3E2F3AFC27"
-			shape: "circle"
+			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
 				id: "3EB7D299B2664B8A"
 				title: "TIP"
 				type: "checkmark"
 			}]
-			x: -17.0d
-			y: -3.0d
+			x: -8.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6Out of bandwidth already? Upgrade your cables.&r"
+			]
 			dependencies: ["6FB5FB3E2F3AFC27"]
-			description: ["&6Out of bandwidth already? Upgrade your cabling!&r"]
 			entity_vis_size: 1.0f
 			id: "02AA26066DA47E05"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				count: 15
 				id: "247F4BF6A58EB8CC"
 				item: "ae2:fluix_covered_dense_cable"
 				type: "item"
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "22E0FBAE83E15CA9"
 				item: "ae2:fluix_covered_dense_cable"
 				type: "item"
 			}]
-			x: -21.5d
-			y: -3.0d
+			x: -4.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6Don't know which cable is the bottleneck? This tells you.&r"
+			]
 			dependencies: ["02AA26066DA47E05"]
-			description: ["&6Cant figure out the bottleneck of your cables? This useful tool will change your life!&r"]
 			entity_vis_size: 1.0f
 			id: "572D080A846AB587"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "06EACD17F8B9F125"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "2DB7CCD778E6A6D6"
 				item: "ae2netanalyser:network_analyser"
 				type: "item"
 			}]
-			x: -19.5d
-			y: 0.0d
+			x: 0.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6Still out of channels? Look into P2P tunnels.&r"
+			]
 			dependencies: ["572D080A846AB587"]
-			description: ["&6If you still run out of channels and want to extend with scale in mind, look into P2P Tunnelling!&r"]
 			entity_vis_size: 1.0f
 			id: "01CDB1F9629A5EE5"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "21683ED39E17A89F"
 				type: "xp"
 				xp: 500
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "6E0BFA9201C5C3EC"
 				item: "ae2:me_p2p_tunnel"
 				type: "item"
 			}]
-			x: -24.5d
-			y: 0.0d
+			x: 4.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6Now the machines craft for you. This makes your life 10x easier.&r"
+			]
 			dependencies: ["01CDB1F9629A5EE5"]
-			description: ["&6The age of automation! These are the building blocks for automation! Anything from here will make your life 10x easier!&r"]
 			entity_vis_size: 1.0f
 			id: "658710A59250BA94"
+			shape: "octagon"
+			size: 2.5d
 			rewards: [{
 				id: "17A9BD6A8BADCFE0"
 				type: "xp"
 				xp: 5000
 			}]
-			shape: "octagon"
-			size: 2.25d
 			tasks: [
 				{
 					id: "2F7050F0EB61E784"
@@ -1018,21 +1187,23 @@
 				}
 			]
 			title: "Automated Crafting!"
-			x: -19.5d
-			y: 3.0d
+			x: 8.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6Ammo automation. You never have to craft bullets by hand again.&r"
+			]
 			dependencies: ["658710A59250BA94"]
-			description: ["&6Time for AMMO AUTOMATION. Here you can packagers to automate ammo creation!&r"]
 			entity_vis_size: 1.0f
 			id: "045A5BFC0528DA78"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "2E76A86568A41B64"
 				type: "xp"
 				xp: 500
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [
 				{
 					id: "7FD0F9CD90F2A209"
@@ -1055,68 +1226,78 @@
 					type: "item"
 				}
 			]
-			x: -27.0d
-			y: 3.0d
+			x: 12.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6Connect the packager and unpackager to your ME network. Then put the TaCZ assembler on TOP of the unpackager.&r"
+			]
 			dependencies: ["045A5BFC0528DA78"]
-			description: ["&6Simply connect the packager and unpackager to your ME Network. Once connected, place the TACZ Assembler on TOP of the unpackager. &r"]
 			entity_vis_size: 1.0f
 			id: "63707CD8B028EF78"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "4EA62F3A9E5B8022"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "345E06EBFE650BAD"
 				title: "Steps"
 				type: "checkmark"
 			}]
-			x: -31.0d
-			y: 3.0d
+			x: 16.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&61. Get 3 package holders.&r"
+				"&62. Put one in the encoder and click the first slot.&r"
+				"&63. Search your ammo in EMI, left click it, then click the + beside the recipe.&r"
+				"&64. Repeat for the other slots if you want more ammo types.&r"
+				"&65. Put the holders in the 3 blocks.&r"
+			]
 			dependencies: ["63707CD8B028EF78"]
-			description: ["&6Once you have the setup, grab yourself 3 package holders! Input the package holder into the encoder and click the first slot. Search the ammo type you want in the EMI. Left click it and click the \"+\" icon beside the recipe. You can keep repeating this step for the remaining slots. After all of that, distribute the holders into the 3 blocks!&r"]
 			entity_vis_size: 1.0f
 			id: "4D12D742DD76D7F8"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "4D8C7446B348BE02"
 				type: "xp"
 				xp: 500
 			}]
-			shape: "octagon"
-			size: 2.0d
 			tasks: [{
 				id: "13232DE0CEFBA885"
 				item: { Count: 61, id: "packagedauto:recipe_holder" }
 				type: "item"
 			}]
-			x: -31.0d
-			y: 0.0d
+			x: 20.0d
+			y: 17.0d
 		}
 		{
+			description: [
+				"&6Press K to upgrade your gun stats.&r"
+			]
 			dependencies: ["5685A1F438D805C5"]
-			description: ["&o&6Press the default keybind K to upgrade your gunslinging stats!&r&r"]
 			entity_vis_size: 1.0f
 			id: "308D07731F8FD32B"
+			shape: "rsquare"
+			size: 1.5d
 			rewards: [{
 				id: "249DF1CD66E0FC67"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "circle"
-			size: 1.5d
 			tasks: [{
 				id: "4D3B3CD4EB2BA311"
 				title: "Gunslinger"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: -13.0d
+			x: 7.0d
+			y: -5.75d
 		}
 	]
 	title: "&b&lChapter I&r"

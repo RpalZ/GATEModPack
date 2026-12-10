@@ -63,7 +63,7 @@
     }
   },
 
-  "cooldownTicker": {
+  "cooldown_ticker": {
     "type": "origins:action_over_time",
     "interval": 1,
     "entity_action": {

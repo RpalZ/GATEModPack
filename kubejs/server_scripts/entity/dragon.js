@@ -24,6 +24,10 @@ EntityEvents.spawned((event) => {
 
   const newMaxHealth = maxHealth * 1.65;
 
+  // Ice and Fire resets the max health from the dragon's age on every load, so it
+  // is raised again each time; the dragon is only healed the first time.
   entity.maxHealth = newMaxHealth;
+  if (entity.persistentData.getBoolean("gateHealthSet")) return;
+  entity.persistentData.putBoolean("gateHealthSet", true);
   entity.health = newMaxHealth;
 });
