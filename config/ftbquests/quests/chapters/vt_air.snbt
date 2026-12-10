@@ -139,23 +139,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_tom_6.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 3.02d
+			y: 2.98d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_tom_6.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 3.6500000000000004d
+			y: 3.62d
 		}
 		{
 			alpha: 255
@@ -169,23 +169,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_av8b.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 4.720000000000001d
+			y: 4.680000000000001d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_av8b.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 5.3500000000000005d
+			y: 5.32d
 		}
 		{
 			alpha: 255
@@ -199,23 +199,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_f14.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 18.419999999999998d
+			y: 18.38d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_f14.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 19.049999999999997d
+			y: 19.02d
 		}
 		{
 			alpha: 255
@@ -229,23 +229,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_a_10a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 20.119999999999997d
+			y: 20.08d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_a_10a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 20.749999999999996d
+			y: 20.72d
 		}
 		{
 			alpha: 255
@@ -269,23 +269,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_q5.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 3.02d
+			y: 2.98d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_q5.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 3.6500000000000004d
+			y: 3.62d
 		}
 		{
 			alpha: 255
@@ -299,23 +299,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j8.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 7.0200000000000005d
+			y: 6.98d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j8.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 7.65d
+			y: 7.62d
 		}
 		{
 			alpha: 255
@@ -329,23 +329,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_jf17.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 8.72d
+			y: 8.68d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_jf17.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 9.35d
+			y: 9.32d
 		}
 		{
 			alpha: 255
@@ -359,23 +359,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j10.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 10.42d
+			y: 10.379999999999999d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j10.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 11.049999999999999d
+			y: 11.02d
 		}
 		{
 			alpha: 255
@@ -389,23 +389,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j15t.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 12.719999999999999d
+			y: 12.679999999999998d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j15t.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 13.349999999999998d
+			y: 13.319999999999999d
 		}
 		{
 			alpha: 255
@@ -419,23 +419,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j11.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 14.419999999999998d
+			y: 14.379999999999997d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j11.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 15.049999999999997d
+			y: 15.019999999999998d
 		}
 		{
 			alpha: 255
@@ -449,23 +449,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j10c.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 16.119999999999997d
+			y: 16.08d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j10c.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 16.749999999999996d
+			y: 16.72d
 		}
 		{
 			alpha: 255
@@ -479,23 +479,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j16.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 22.419999999999998d
+			y: 22.38d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j16.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 23.049999999999997d
+			y: 23.02d
 		}
 		{
 			alpha: 255
@@ -509,23 +509,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j35.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 24.119999999999997d
+			y: 24.08d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j35.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 24.749999999999996d
+			y: 24.72d
 		}
 		{
 			alpha: 255
@@ -539,23 +539,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j20.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 25.819999999999997d
+			y: 25.779999999999998d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j20.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 26.449999999999996d
+			y: 26.419999999999998d
 		}
 		{
 			alpha: 255
@@ -569,23 +569,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j20.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 27.519999999999996d
+			y: 27.479999999999997d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_j20vtol.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 28.149999999999995d
+			y: 28.119999999999997d
 		}
 		{
 			alpha: 255
@@ -609,23 +609,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_ju_87.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 3.02d
+			y: 2.98d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_ju_87.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 3.6500000000000004d
+			y: 3.62d
 		}
 		{
 			alpha: 255
@@ -639,23 +639,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_jas39e.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 7.0200000000000005d
+			y: 6.98d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_jas39e.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 7.65d
+			y: 7.62d
 		}
 		{
 			alpha: 255
@@ -669,23 +669,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_rafale.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 18.419999999999998d
+			y: 18.38d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_refale.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 19.049999999999997d
+			y: 19.02d
 		}
 		{
 			alpha: 255
@@ -699,23 +699,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_rafale.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 20.119999999999997d
+			y: 20.08d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_refaleaa.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 20.749999999999996d
+			y: 20.72d
 		}
 		{
 			alpha: 255
@@ -739,23 +739,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_kv_16.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 3.02d
+			y: 2.98d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_kv_16.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 3.6500000000000004d
+			y: 3.62d
 		}
 		{
 			alpha: 255
@@ -769,13 +769,13 @@
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_syy651.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 13.349999999999998d
+			y: 12.899999999999999d
 		}
 	]
 	order_index: 2

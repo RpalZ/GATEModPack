@@ -159,13 +159,13 @@
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_motuo.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 3.6500000000000004d
+			y: 3.2d
 		}
 		{
 			alpha: 255
@@ -179,23 +179,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_wheel_chair.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 4.720000000000001d
+			y: 4.680000000000001d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_wheel_chair.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 5.3500000000000005d
+			y: 5.32d
 		}
 		{
 			alpha: 255
@@ -209,23 +209,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 6.42d
+			y: 6.38d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 7.05d
+			y: 7.02d
 		}
 		{
 			alpha: 255
@@ -239,23 +239,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_truck.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 8.120000000000001d
+			y: 8.08d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_truck.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 8.75d
+			y: 8.72d
 		}
 		{
 			alpha: 255
@@ -269,13 +269,13 @@
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_toyota_seiki.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 10.45d
+			y: 10.0d
 		}
 		{
 			alpha: 255
@@ -289,23 +289,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_wlsc.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 11.52d
+			y: 11.479999999999999d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_wlsc.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 12.149999999999999d
+			y: 12.12d
 		}
 		{
 			alpha: 255
@@ -319,23 +319,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_fav_a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 21.22d
+			y: 21.18d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_fav_a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 21.849999999999998d
+			y: 21.82d
 		}
 		{
 			alpha: 255
@@ -349,23 +349,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_sx1.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 22.919999999999998d
+			y: 22.88d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_sx1.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 23.549999999999997d
+			y: 23.52d
 		}
 		{
 			alpha: 255
@@ -379,13 +379,13 @@
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_wlhgzu23.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 25.849999999999998d
+			y: 25.4d
 		}
 		{
 			alpha: 255
@@ -399,23 +399,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_csk181.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 26.919999999999998d
+			y: 26.88d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_csk181.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 27.549999999999997d
+			y: 27.52d
 		}
 		{
 			alpha: 255
@@ -429,23 +429,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_hmg.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 28.619999999999997d
+			y: 28.58d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_hmg.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 29.249999999999996d
+			y: 29.22d
 		}
 		{
 			alpha: 255
@@ -459,23 +459,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_tow.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 30.32d
+			y: 30.28d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_tow.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 30.95d
+			y: 30.92d
 		}
 		{
 			alpha: 255
@@ -489,23 +489,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_rocket.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 38.32d
+			y: 38.28d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_rocket.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 38.95d
+			y: 38.92d
 		}
 		{
 			alpha: 255
@@ -529,23 +529,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_tiny_speedboat.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 3.02d
+			y: 2.98d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_tiny_speedboat.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 3.6500000000000004d
+			y: 3.62d
 		}
 		{
 			alpha: 255
@@ -559,23 +559,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_speedboat.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 32.62d
+			y: 32.58d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_speedboat.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 33.25d
+			y: 33.22d
 		}
 		{
 			alpha: 255
@@ -599,23 +599,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_dshk.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 13.82d
+			y: 13.78d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_dshk.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 14.45d
+			y: 14.42d
 		}
 		{
 			alpha: 255
@@ -629,23 +629,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m2.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 15.52d
+			y: 15.479999999999999d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_m2.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 16.15d
+			y: 16.12d
 		}
 		{
 			alpha: 255
@@ -659,23 +659,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_mk19.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 17.22d
+			y: 17.18d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_mk19.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 17.849999999999998d
+			y: 17.82d
 		}
 		{
 			alpha: 255
@@ -689,23 +689,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_qjz89.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 18.92d
+			y: 18.880000000000003d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_qjz89.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 19.55d
+			y: 19.520000000000003d
 		}
 		{
 			alpha: 255
@@ -719,23 +719,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zu23.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 21.22d
+			y: 21.18d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_zu23.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 21.849999999999998d
+			y: 21.82d
 		}
 		{
 			alpha: 255
@@ -749,23 +749,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_hyr0.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 38.32d
+			y: 38.28d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_hyr0.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 38.95d
+			y: 38.92d
 		}
 		{
 			alpha: 255
@@ -789,23 +789,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_laser_tower.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 13.82d
+			y: 13.78d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_laser_tower.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 14.45d
+			y: 14.42d
 		}
 		{
 			alpha: 255
@@ -819,23 +819,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_mk_42.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 21.22d
+			y: 21.18d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_mk_42.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 21.849999999999998d
+			y: 21.82d
 		}
 		{
 			alpha: 255
@@ -849,23 +849,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_mle_1934.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 25.22d
+			y: 25.18d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_mle_1934.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 25.849999999999998d
+			y: 25.82d
 		}
 		{
 			alpha: 255
@@ -879,13 +879,13 @@
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_type_63.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 33.25d
+			y: 32.8d
 		}
 		{
 			alpha: 255
@@ -899,23 +899,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_hpj_11.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 34.32d
+			y: 34.28d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_hpj_11.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 34.95d
+			y: 34.92d
 		}
 		{
 			alpha: 255
@@ -929,23 +929,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_bl_132.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 36.019999999999996d
+			y: 35.98d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_bl_132.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 36.65d
+			y: 36.62d
 		}
 		{
 			alpha: 255
@@ -959,23 +959,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_waveforce_tower.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 38.32d
+			y: 38.28d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_waveforce_tower.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 38.95d
+			y: 38.92d
 		}
 		{
 			alpha: 255
@@ -989,23 +989,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_annihilator.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 40.02d
+			y: 39.980000000000004d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_annihilator.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 40.650000000000006d
+			y: 40.620000000000005d
 		}
 	]
 	order_index: 4
@@ -1695,7 +1695,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank I &7· Artillery & Towers"
+			subtitle: "&6Rank I &7· Artillery \\& Towers"
 			tasks: [
 				{
 					consume_items: true
@@ -1732,7 +1732,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank II &7· Artillery & Towers"
+			subtitle: "&6Rank II &7· Artillery \\& Towers"
 			tasks: [
 				{
 					consume_items: true
@@ -1769,7 +1769,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank III &7· Artillery & Towers"
+			subtitle: "&6Rank III &7· Artillery \\& Towers"
 			tasks: [
 				{
 					consume_items: true
@@ -1806,7 +1806,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank IV &7· Artillery & Towers"
+			subtitle: "&6Rank IV &7· Artillery \\& Towers"
 			tasks: [
 				{
 					consume_items: true
@@ -1850,7 +1850,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank IV &7· Artillery & Towers"
+			subtitle: "&6Rank IV &7· Artillery \\& Towers"
 			tasks: [
 				{
 					consume_items: true
@@ -1894,7 +1894,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank IV &7· Artillery & Towers"
+			subtitle: "&6Rank IV &7· Artillery \\& Towers"
 			tasks: [
 				{
 					consume_items: true
@@ -1938,7 +1938,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank V &7· Artillery & Towers"
+			subtitle: "&6Rank V &7· Artillery \\& Towers"
 			tasks: [
 				{
 					consume_items: true
@@ -1982,7 +1982,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank V &7· Artillery & Towers"
+			subtitle: "&6Rank V &7· Artillery \\& Towers"
 			tasks: [
 				{
 					consume_items: true
@@ -2011,5 +2011,5 @@
 			y: 40.2d
 		}
 	]
-	title: "&6&lSupport & Naval&r"
+	title: "&6&lSupport \\& Naval&r"
 }

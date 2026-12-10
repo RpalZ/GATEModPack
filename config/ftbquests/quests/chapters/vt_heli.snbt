@@ -139,13 +139,13 @@
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_uh60.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 3.6500000000000004d
+			y: 3.2d
 		}
 		{
 			alpha: 255
@@ -159,23 +159,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_ah_6.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 5.32d
+			y: 5.28d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_ah_6.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 5.95d
+			y: 5.92d
 		}
 		{
 			alpha: 255
@@ -189,23 +189,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ah64.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 7.62d
+			y: 7.58d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_ah64.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 2.55d
-			y: 8.25d
+			y: 8.22d
 		}
 		{
 			alpha: 255
@@ -229,23 +229,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/superbwarfare_mi_28.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 5.32d
+			y: 5.28d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_superbwarfare_mi_28.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 5.95d
+			y: 5.92d
 		}
 		{
 			alpha: 255
@@ -259,23 +259,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ka50.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 12.219999999999999d
+			y: 12.179999999999998d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_ka50.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 9.55d
-			y: 12.849999999999998d
+			y: 12.819999999999999d
 		}
 		{
 			alpha: 255
@@ -299,13 +299,13 @@
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_z9.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 3.6500000000000004d
+			y: 3.2d
 		}
 		{
 			alpha: 255
@@ -319,23 +319,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_z10a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 7.62d
+			y: 7.58d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_z10a.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 8.25d
+			y: 8.22d
 		}
 		{
 			alpha: 255
@@ -349,23 +349,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_z10me.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 9.92d
+			y: 9.879999999999999d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_z10me.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 16.55d
-			y: 10.549999999999999d
+			y: 10.52d
 		}
 		{
 			alpha: 255
@@ -389,23 +389,23 @@
 		}
 		{
 			alpha: 255
-			height: 0.85d
+			height: 0.78d
 			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ec665.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 9.92d
+			y: 9.879999999999999d
 		}
 		{
 			alpha: 255
-			height: 0.38d
+			height: 0.5d
 			image: "gate:textures/quests/vt_name_dragonrise_reforge_ec665.png"
 			order: -1
 			rotation: 0.0d
 			width: 3.4d
 			x: 23.55d
-			y: 10.549999999999999d
+			y: 10.52d
 		}
 	]
 	order_index: 3
@@ -536,7 +536,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank II &7· USSR & Russia"
+			subtitle: "&6Rank II &7· USSR \\& Russia"
 			tasks: [
 				{
 					consume_items: true
@@ -573,7 +573,7 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "&6Rank V &7· USSR & Russia"
+			subtitle: "&6Rank V &7· USSR \\& Russia"
 			tasks: [
 				{
 					consume_items: true
