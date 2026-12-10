@@ -1,0 +1,3520 @@
+{
+	autofocus_id: "5191052DC45B6B3F"
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "vt_ground"
+	group: "512657B907DC593B"
+	icon: "superbwarfare:vehicle_assembling_table"
+	id: "567BE539B4A8FB51"
+	images: [
+		{
+			alpha: 255
+			height: 4.0d
+			image: "gate:textures/quests/vt_ground_banner.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.0d
+			x: 16.0d
+			y: -1.2d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_ground_rank1.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 5.75d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 39.0d
+			x: 16.0d
+			y: 2.35d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_ground_rank2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 13.149999999999999d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 39.0d
+			x: 16.0d
+			y: 9.75d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_ground_rank3.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 19.7d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 39.0d
+			x: 16.0d
+			y: 17.15d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_ground_rank4.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 26.25d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 39.0d
+			x: 16.0d
+			y: 22.849999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_ground_rank5.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 33.65d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 39.0d
+			x: 16.0d
+			y: 30.249999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_ground_col0.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 2.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_150.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 2.98d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_lav_150.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 3.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m3a3.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 4.680000000000001d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m3a3.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 5.32d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_25.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 6.38d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_lav_25.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 7.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_ad.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 8.08d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_lav_ad.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 8.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 10.6d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_bradley.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 10.379999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_bradley.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 11.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 12.299999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m4a2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 12.079999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m4a2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 12.719999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 14.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_m_1a_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 13.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_m_1a_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 14.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m10booker.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 17.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m10booker.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 18.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 23.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m1a2sepv2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 23.48d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m1a2sepv2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 24.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_pershing.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 30.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_pershing.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_ground_col1.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 9.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmd4m.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 2.98d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_bmd4.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 3.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 10.6d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_bmp_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 10.379999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_bmp_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 11.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 12.299999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmp3.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 12.079999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_bmp3.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 12.719999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 14.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_2s38.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 13.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_2s38.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 14.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_t_90a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 15.479999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_t_90a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 16.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_is2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 17.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_is2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 18.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 19.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t80.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 19.48d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_t80b.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 20.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 21.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t80.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 21.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_t80.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 21.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 23.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t90m.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 23.48d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_t90mh.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 24.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t3485.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 30.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_t3485.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 32.8d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_tunguska.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 32.58d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_tunguska.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 33.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 34.5d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_project640.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 34.28d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_project640.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 34.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 36.199999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmpt72.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 35.98d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_bmpt72.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 36.62d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_ground_col2.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 16.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zbl08.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 2.98d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_zbl08.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 3.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zlt11.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 4.680000000000001d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_zlt11.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 5.32d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_625e.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 6.38d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_625e.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 7.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 10.6d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zbd04a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 10.379999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_zbd04a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 11.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 12.299999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz59a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 12.079999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ztz59a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 12.719999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_ztz_99a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 17.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_ztz_99a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 18.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 19.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztq15.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 19.48d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ztq15.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 20.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 21.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_plz_05.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 21.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_plz_05.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 21.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 23.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_type100.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 23.48d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_type100.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 24.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz99a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 25.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ztz99a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 25.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 27.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_vt4a1.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 26.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_vt4a1.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 27.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 28.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_vt4b.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 28.58d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_vt4b.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 29.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz99bh.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 30.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ztz99bh.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_ground_col3.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 23.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cv90.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 2.98d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_cv90.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 3.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 10.6d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_panzer4.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 10.379999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_panzer4.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 11.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_strv103.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 17.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_strv103.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 18.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 23.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_amx56.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 23.48d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_amx56.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 24.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_churchill_vii.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 25.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_churchill_vii.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 25.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 27.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_comet.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 26.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_comet.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 27.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 28.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_tiger.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 28.58d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_tiger.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 29.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_maus.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 30.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_maus.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_ground_col4.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 30.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 30.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cm34.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 30.55d
+			y: 2.98d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_cm34.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 30.55d
+			y: 3.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 30.25d
+			y: 18.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_prism_tank.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 30.55d
+			y: 17.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_prism_tank.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 30.55d
+			y: 18.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 30.25d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cyborg_tank.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 30.55d
+			y: 30.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_cyborg_tank.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 30.55d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 30.25d
+			y: 32.8d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_yx_100.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 30.55d
+			y: 32.58d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_yx_100.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 30.55d
+			y: 33.22d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Research this to unlock the &fLAV-150 Commando&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 1 Light Armament Module, 1 Medium Battery Pack, 4 Wheel, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5191052DC45B6B3F"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "512EBE4EC1600759"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_lav_150"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5911686290DD39B8"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5228FDDA8A4BD776"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fLAV-150 Commando"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["5191052DC45B6B3F"]
+			description: ["Research this to unlock the &fM3A3 Bradley&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 7 Steel Block, 1 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "56E54469B1EE4928"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "514E1E7D31B47E35"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_m3a3"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5A680FA02A5BA4D4"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "502B7BE571F79B9A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fM3A3 Bradley"
+			x: 0.0d
+			y: 4.9d
+		}
+		{
+			dependencies: ["56E54469B1EE4928"]
+			description: ["Research this to unlock the &fLAV-25&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 7 Steel Block, 1 Medium Armament Module, 1 Medium Battery Pack, 8 Wheel, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5BCC6D072FAD4136"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5742D35D84A1EEB7"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_lav_25"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5FE0A4EE14EF85C2"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "505CADE9F1E3B978"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fLAV-25"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["5BCC6D072FAD4136"]
+			description: ["Research this to unlock the &fLAV-AD AAV&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 7 Steel Block, 1 Medium Armament Module, 1 Medium Battery Pack, 8 Wheel, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "58A621B7FCCE1849"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "512F70C7A39296E5"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_lav_ad"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5B926E18DE5AA429"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5719B2461A3EF6B0"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fLAV-AD AAV"
+			x: 0.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["58A621B7FCCE1849"]
+			description: ["Research this to unlock the &fM2 Bradley&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 1 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "57C47D0F2CE74568"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "51B0EED6C919CBFC"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_bradley"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5223CE34E6B9C6F5"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "54F75B6E306FC45A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fM2 Bradley"
+			x: 0.0d
+			y: 10.6d
+		}
+		{
+			dependencies: ["57C47D0F2CE74568"]
+			description: ["Research this to unlock the &fM4A2 Sherman&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5870662923835B4F"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5C9C8649E9B02B69"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_m4a2"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "58D3F2C59D30DA27"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "512856F864B29D24"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fM4A2 Sherman"
+			x: 0.0d
+			y: 12.299999999999999d
+		}
+		{
+			dependencies: ["5870662923835B4F"]
+			description: ["Research this to unlock the &fM1A2 MBT&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 2 Medium Battery Pack, 2 Track, 1 Large Motor, 1 Sand", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "52A47DC89590FDB6"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5138431D1ACA7C13"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_m_1a_2"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5B6A82544D3C38CE"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "55540345A42FABC7"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fM1A2 MBT"
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["52A47DC89590FDB6"]
+			description: ["Research this to unlock the &fM10 Booker&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "56E179AD14A7BC39"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "56B77BEDECDEC622"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_m10booker"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5F2193FAA4F8D9E9"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "55FEC4B54F9460C9"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fM10 Booker"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["56E179AD14A7BC39"]
+			description: ["Research this to unlock the &fM1A2 SEPv2&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 15 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "50DFBA3D72D65F53"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5B639FF34CE8C10A"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_m1a2sepv2"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 5L
+					id: "5F9E01F553710F0F"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5165214EBB195DCD"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "54B1388C7BF88634"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fM1A2 SEPv2"
+			x: 0.0d
+			y: 23.7d
+		}
+		{
+			dependencies: ["50DFBA3D72D65F53"]
+			description: ["Research this to unlock the &fM26 Pershing&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 14 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 3 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "56AD5A5CB77A0272"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "55A591595C63F77F"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_pershing"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· United States"
+			tasks: [
+				{
+					consume_items: true
+					count: 5L
+					id: "5D45554F8BEDD42A"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "557DD99B40C7331E"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "597EE033FE270505"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fM26 Pershing"
+			x: 0.0d
+			y: 31.099999999999998d
+		}
+		{
+			description: ["Research this to unlock the &fBMD-4M&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 5 Steel Block, 2 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Motor, 1 Armor Plate", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5D8EE9CEABF47F3F"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5760D123E38B4121"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_bmd4"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5EA7242FA2A55EEC"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "528C8B8C51E7B6AB"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fBMD-4M"
+			x: 7.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["5D8EE9CEABF47F3F"]
+			description: ["Research this to unlock the &fBMP-2&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 1 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "596B5F2A77700A93"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "55ABA89D5BCF6288"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_bmp_2"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5FC53F46A613F0A9"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "594CA442450A43FA"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fBMP-2"
+			x: 7.0d
+			y: 10.6d
+		}
+		{
+			dependencies: ["596B5F2A77700A93"]
+			description: ["Research this to unlock the &fBMP-3&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 7 Steel Block, 2 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Motor, 1 Armor Plate", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "54D3E9C7537DB7A7"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5EF5791537D6E13E"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_bmp3"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5662E005E942F178"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5AF7F5FBB43FFC9A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fBMP-3"
+			x: 7.0d
+			y: 12.299999999999999d
+		}
+		{
+			dependencies: ["54D3E9C7537DB7A7"]
+			description: ["Research this to unlock the &f2S38&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 2 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Motor, 1 Armor Plate", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "52AA01F7DF03B57A"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "580432D4B0658D3C"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_2s38"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5C49C49C47DCC570"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "54926939FC92A314"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&f2S38"
+			x: 7.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["52AA01F7DF03B57A"]
+			description: ["Research this to unlock the &fT-90A MBT&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 2 Medium Battery Pack, 2 Track, 1 Large Motor, 1 Green Dye", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5A20887DE9E64B57"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5626DA7181DC4A0A"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_t_90a"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5B43227C4EBC0264"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "54CE12C8187B086E"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fT-90A MBT"
+			x: 7.0d
+			y: 15.7d
+		}
+		{
+			dependencies: ["5A20887DE9E64B57"]
+			description: ["Research this to unlock the &fIS-2&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "584BC3DE4B66B7F1"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "54FB32F8D8CC366E"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_is2"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5D1BC2CB70D3845F"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5F6FDA1B53539458"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fIS-2"
+			x: 7.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["584BC3DE4B66B7F1"]
+			description: ["Research this to unlock the &fT-80B&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 9 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "546A8E073DB02192"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "517601210B2CC37C"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_t80b"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5954B0CA90B2C397"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5F94FEAF43651B42"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fT-80B"
+			x: 7.0d
+			y: 19.7d
+		}
+		{
+			dependencies: ["546A8E073DB02192"]
+			description: ["Research this to unlock the &fT-80BVM&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5717B98B04E8DA17"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "57D766FC458668AA"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_t80"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5348246F24F971C7"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "555C1ED904FDA05A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fT-80BVM"
+			x: 7.0d
+			y: 21.4d
+		}
+		{
+			dependencies: ["5717B98B04E8DA17"]
+			description: ["Research this to unlock the &fT-90M&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 12 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "54BCDDAAD091E6A3"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5A6B25E87DF258A6"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_t90mh"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5D57D25373D6E269"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "59DD6C21F82DAEA4"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "50257D31787AA837"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fT-90M"
+			x: 7.0d
+			y: 23.7d
+		}
+		{
+			dependencies: ["54BCDDAAD091E6A3"]
+			description: ["Research this to unlock the &fT-34-85&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 12 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 2 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5B3EC39042A87C5E"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "55D7F365F6DBBA32"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_t3485"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "587BFF84B1A4E8CE"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5A27BB6C86FF0086"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "579CE79A3C183674"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fT-34-85"
+			x: 7.0d
+			y: 31.099999999999998d
+		}
+		{
+			dependencies: ["5B3EC39042A87C5E"]
+			description: ["Research this to unlock the &f2K22 Tunguska&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Search Radar Module", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5FA5DD288171DBFB"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "50CCEEFA5A4A0C9A"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_tunguska"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5F964E25995B4E59"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "53AF0BB82BD73C7B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5D3708228DAC1B07"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&f2K22 Tunguska"
+			x: 7.0d
+			y: 32.8d
+		}
+		{
+			dependencies: ["5FA5DD288171DBFB"]
+			description: ["Research this to unlock the &fObject 640&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 20 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5A3EF05C9AF76A69"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5C85FBA4B008F464"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_project640"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 7L
+					id: "58C8122E7F68B8E2"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5B3F2D6ADB63C00A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "59B546EF3D1E6684"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fObject 640"
+			x: 7.0d
+			y: 34.5d
+		}
+		{
+			dependencies: ["5A3EF05C9AF76A69"]
+			description: ["Research this to unlock the &fBMPT-72&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 6 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Motor, 1 Armor Plate", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5C1E77F68EB48853"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5D35996076D1904F"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_bmpt72"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· USSR \\& Russia"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5F61E5A28D9025D0"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5FAEC8EA430FDCEE"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5D6187114499995B"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fBMPT-72"
+			x: 7.0d
+			y: 36.199999999999996d
+		}
+		{
+			description: ["Research this to unlock the &fZBL-08&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 7 Steel Block, 1 Light Armament Module, 1 Medium Battery Pack, 8 Wheel, 1 Motor, 1 Armor Plate", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5643F94E471D42A1"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "508F598ED567B1CB"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_zbl08"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5013396A5AC22EEC"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5738F58E6875E69D"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZBL-08"
+			x: 14.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["5643F94E471D42A1"]
+			description: ["Research this to unlock the &fZLT-11&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 1 Heavy Armament Module, 1 Medium Battery Pack, 8 Wheel, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "50D31635FE646DB4"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5012FBB610BF0848"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_zlt11"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5725DF205C588894"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "55A3F8AFB69CEB3A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZLT-11"
+			x: 14.0d
+			y: 4.9d
+		}
+		{
+			dependencies: ["50D31635FE646DB4"]
+			description: ["Research this to unlock the &f625E&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 1 Medium Armament Module, 1 Medium Battery Pack, 8 Wheel, 1 Large Motor, 1 Armor Plate", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5E7569A6A68298FE"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5ACFB4FAE943024E"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_625e"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "541C1D5816A6338C"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5E3BE86C4636BF45"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&f625E"
+			x: 14.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["5E7569A6A68298FE"]
+			description: ["Research this to unlock the &fZBD-04A&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 2 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Motor, 1 Armor Plate", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "526ACB516594047A"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5279920CE349534F"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_zbd04a"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5DCED28DC17EC020"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5F2DD4E7A451A9AA"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZBD-04A"
+			x: 14.0d
+			y: 10.6d
+		}
+		{
+			dependencies: ["526ACB516594047A"]
+			description: ["Research this to unlock the &fZTZ-59A&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 7 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 1 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "51E0D24BEEDF7BD5"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "57B98FE9EAC5BF23"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_ztz59a"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5529C51BBFD79082"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5FF030F9BA75052C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZTZ-59A"
+			x: 14.0d
+			y: 12.299999999999999d
+		}
+		{
+			dependencies: ["51E0D24BEEDF7BD5"]
+			description: ["Research this to unlock the &fZTZ-99A MBT&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 2 Medium Battery Pack, 2 Track, 1 Large Motor, 1 Red Dye", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5FF3A8ABCA652031"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "532F61C51DB0B9FA"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_ztz_99a"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "58DD156C81D3E482"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "58E06144BB91FFAC"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZTZ-99A MBT"
+			x: 14.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["5FF3A8ABCA652031"]
+			description: ["Research this to unlock the &fZTQ-15&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 9 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "597ECFBBFF423316"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "517AE6B805FEE996"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_ztq15"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5A4CB72888C9A3EA"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "53749CC06C258371"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZTQ-15"
+			x: 14.0d
+			y: 19.7d
+		}
+		{
+			dependencies: ["597ECFBBFF423316"]
+			description: ["Research this to unlock the &fPLZ-05 Self-Propelled Artillery&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Cannon Core, 1 Heavy Armament Module, 1 Medium Battery Pack, 2 Track, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5FF2FA747235F0D4"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5CF4CF332754FB70"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_plz_05"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5ED06A365981712F"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5F0152436CC5D9D6"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fPLZ-05 Self-Propelled Artillery"
+			x: 14.0d
+			y: 21.4d
+		}
+		{
+			dependencies: ["5FF2FA747235F0D4"]
+			description: ["Research this to unlock the &fType 100&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 1 Heavy Armament Module, 5 Battery, 2 Track, 2 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5F713F616E2BD10D"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5906BBB2FC487144"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_type100"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5D34A0D1086DD6C8"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5DB91D0EBAF3A9DD"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "5B6CC2AD19B15FD5"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fType 100"
+			x: 14.0d
+			y: 23.7d
+		}
+		{
+			dependencies: ["5F713F616E2BD10D"]
+			description: ["Research this to unlock the &fZTZ-99A&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 12 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5247BE9EFF9802CA"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "58E7662FFC9A3849"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_ztz99a"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5484E6E0A47D129F"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "546F597996CF4DB9"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "58B5CE0E922A03B3"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fZTZ-99A"
+			x: 14.0d
+			y: 25.4d
+		}
+		{
+			dependencies: ["5247BE9EFF9802CA"]
+			description: ["Research this to unlock the &fVT4A1&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 13 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "540C33C4D1DAFBB1"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "53FD69962AF81941"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_vt4a1"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 5L
+					id: "52B2D361E8C0B232"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "530E1C257602FCA2"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "551C154193F20F19"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fVT4A1"
+			x: 14.0d
+			y: 27.099999999999998d
+		}
+		{
+			dependencies: ["540C33C4D1DAFBB1"]
+			description: ["Research this to unlock the &fVT4B&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 14 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "578005795F675EAA"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5E8ACD342F8A9316"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_vt4b"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 5L
+					id: "5AD7910C0024C259"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "56076FEEBAFA8DE7"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "519433EB13949EF4"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fVT4B"
+			x: 14.0d
+			y: 28.799999999999997d
+		}
+		{
+			dependencies: ["578005795F675EAA"]
+			description: ["Research this to unlock the &fZTZ-99B&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 13 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 2 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "54FD00D86CD81D35"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "58C82B8840839B2A"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_ztz99bh"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· China"
+			tasks: [
+				{
+					consume_items: true
+					count: 5L
+					id: "542B684D9916C214"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5CAB28E3CF5F7734"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "57C522A44CE0F8B4"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fZTZ-99B"
+			x: 14.0d
+			y: 31.099999999999998d
+		}
+		{
+			description: ["Research this to unlock the &fCV90&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 7 Steel Block, 1 Medium Armament Module, 1 Medium Battery Pack, 2 Track, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "55B96DC8DCD4FD94"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "56649E4244C0FA21"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_cv90"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5F3F065114EAB286"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5C567EB68641F53C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fCV90"
+			x: 21.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["55B96DC8DCD4FD94"]
+			description: ["Research this to unlock the &fPanzer IV&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "526D6A0D795D5B18"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "54C3EB0433F55909"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_panzer4"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5313E74DD86B5B95"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5564AFAAC23AB2AF"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fPanzer IV"
+			x: 21.0d
+			y: 10.6d
+		}
+		{
+			dependencies: ["526D6A0D795D5B18"]
+			description: ["Research this to unlock the &fStrv 103&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5A939800D1453D7D"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "53FF499A5B4D4CC8"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_strv103"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "50633C1C62D47183"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5B75E6FE8B5B0411"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fStrv 103"
+			x: 21.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["5A939800D1453D7D"]
+			description: ["Research this to unlock the &fAMX-56 Leclerc&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 12 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 1 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5F64770A3EA8E3C7"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5462C40AD259156D"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_amx56"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5AF920F49A1EE6A8"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5CD8A36C31A4D456"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "552EE2E96FF92481"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fAMX-56 Leclerc"
+			x: 21.0d
+			y: 23.7d
+		}
+		{
+			dependencies: ["5F64770A3EA8E3C7"]
+			description: ["Research this to unlock the &fChurchill VII&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 2 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "57A4AB251EBA6B38"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "52390E8A03CC0A3A"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_churchill_vii"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "594F65AF85DDD965"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5EEC77D2E441DF27"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "524127871DBC564D"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fChurchill VII"
+			x: 21.0d
+			y: 25.4d
+		}
+		{
+			dependencies: ["57A4AB251EBA6B38"]
+			description: ["Research this to unlock the &fComet&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 2 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "54F58584799520C7"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "57959648F3310A51"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_comet"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5ADB81B1D0375EBA"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5293B998199FA01D"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "521191E6B95EFC4F"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fComet"
+			x: 21.0d
+			y: 27.099999999999998d
+		}
+		{
+			dependencies: ["54F58584799520C7"]
+			description: ["Research this to unlock the &fTiger I&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor, 2 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "51BB96E4B3457C03"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5065312357603395"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_tiger"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "58BAE16E446FD1CC"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "59C898E3CF8AFC5D"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "53EE7A62DC94504C"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fTiger I"
+			x: 21.0d
+			y: 28.799999999999997d
+		}
+		{
+			dependencies: ["51BB96E4B3457C03"]
+			description: ["Research this to unlock the &fMaus&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 16 Steel Block, 1 Heavy Armament Module, 1 Large Battery Pack, 3 Track, 2 Large Motor, 3 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5EAF81A428A37576"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "524632B85494F12C"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_maus"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Europe"
+			tasks: [
+				{
+					consume_items: true
+					count: 6L
+					id: "5143F50DEF7C80C4"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5C9D2A020BB8C550"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "576D7F462983F17F"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fMaus"
+			x: 21.0d
+			y: 31.099999999999998d
+		}
+		{
+			description: ["Research this to unlock the &fCM-34&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 1 Light Armament Module, 1 Medium Battery Pack, 8 Wheel, 1 Motor, 1 Armor Plate", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5EDAF62C074FAEDC"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "56F2400C00870985"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_cm34"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Prototypes"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5C43F8BE21B8FCB2"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "58926769D724AE2A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fCM-34"
+			x: 28.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["5EDAF62C074FAEDC"]
+			description: ["Research this to unlock the &fPrism Tank&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 9 Steel Block, 16 Laser Unit, 1 Large Battery Pack, 2 Track, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5F3EB043725D2AA1"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "56DB1E4C9B52F04B"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_prism_tank"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Prototypes"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "52C2F356889A61E6"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5195AB012550D500"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fPrism Tank"
+			x: 28.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["5F3EB043725D2AA1"]
+			description: ["Research this to unlock the &fAnnihilation Tank&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 24 Steel Block, 1 Heavy Armament Module, 1 Medium Armament Module, 4 Large Battery Pack, 2 Track, 1 Large Motor, 4 Cemented Carbide Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "54BFBDD42A4AFA58"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "53EFDD82881B05FB"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_cyborg_tank"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Prototypes"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "5131C94147730322"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5926EBD519BB00BA"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5D5ECE6E694A0022"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fAnnihilation Tank"
+			x: 28.0d
+			y: 31.099999999999998d
+		}
+		{
+			dependencies: ["54BFBDD42A4AFA58"]
+			description: ["Research this to unlock the &fYX-100 MBT&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 24 Cemented Carbide Block, 1 Heavy Armament Module, 1 Medium Armament Module, 1 Large Battery Pack, 2 Track, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5E6304B658EA64C6"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "522D716C35B37354"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_yx_100"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Prototypes"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5AA45354E18FB04A"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5297FC48F4812032"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5DE2462708E54CD5"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fYX-100 MBT"
+			x: 28.0d
+			y: 32.8d
+		}
+	]
+	title: "&6&lGround Forces&r"
+}

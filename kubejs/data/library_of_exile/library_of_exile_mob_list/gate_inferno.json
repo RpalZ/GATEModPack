@@ -1,0 +1,43 @@
+{
+  "id": "gate_inferno",
+  "mobs": [
+    {
+      "mob_id": "minecraft:wither_skeleton",
+      "weight": 250
+    },
+    {
+      "mob_id": "minecraft:blaze",
+      "weight": 180
+    },
+    {
+      "mob_id": "minecraft:magma_cube",
+      "weight": 150
+    },
+    {
+      "mob_id": "minecraft:piglin_brute",
+      "weight": 40
+    },
+    {
+      "mob_id": "undead_unleashed:flamebreather",
+      "weight": 70
+    },
+    {
+      "mob_id": "block_factorys_bosses:flaming_skeleton_guard_sword",
+      "weight": 70
+    },
+    {
+      "mob_id": "cataclysm:ignited_revenant",
+      "weight": 60
+    },
+    {
+      "mob_id": "cataclysm:ignited_berserker",
+      "weight": 40
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}

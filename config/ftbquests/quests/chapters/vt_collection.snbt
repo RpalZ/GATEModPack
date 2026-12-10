@@ -1,0 +1,9101 @@
+{
+	autofocus_id: "5D6341363F646F12"
+	default_hide_dependency_lines: true
+	default_quest_shape: "circle"
+	filename: "vt_collection"
+	group: "512657B907DC593B"
+	icon: "superbwarfare:container"
+	id: "53C2E0B4FE3F6BC0"
+	images: [
+		{
+			alpha: 255
+			height: 4.0d
+			image: "gate:textures/quests/vt_collection_banner.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.0d
+			x: 21.0d
+			y: -1.2d
+		}
+		{
+			alpha: 255
+			height: 0.95d
+			image: "gate:textures/quests/vt_collection_head_ground.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.5d
+			x: 9.0d
+			y: 2.4d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 3.8d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_150.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 3.5999999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_lav_150.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 4.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 3.8d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m3a3.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 3.5999999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m3a3.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 4.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 3.8d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_25.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 3.5999999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_lav_25.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 4.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 3.8d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_lav_ad.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 3.5999999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_lav_ad.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 4.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 3.8d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmd4m.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 3.5999999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_bmd4.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 4.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 5.699999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zbl08.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 5.499999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_zbl08.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 6.119999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 5.699999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zlt11.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 5.499999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_zlt11.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 6.119999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 5.699999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_625e.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 5.499999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_625e.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 6.119999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 5.699999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cv90.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 5.499999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_cv90.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 6.119999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 5.699999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cm34.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 5.499999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_cm34.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 6.119999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 7.6d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_bradley.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 7.3999999999999995d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_bradley.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 8.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 7.6d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m4a2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 7.3999999999999995d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m4a2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 8.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 7.6d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_m_1a_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 7.3999999999999995d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_m_1a_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 8.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 7.6d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_bmp_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 7.3999999999999995d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_bmp_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 8.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 7.6d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmp3.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 7.3999999999999995d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_bmp3.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 8.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 9.5d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_2s38.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 9.3d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_2s38.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 9.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 9.5d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_t_90a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 9.3d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_t_90a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 9.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 9.5d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zbd04a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 9.3d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_zbd04a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 9.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 9.5d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz59a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 9.3d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ztz59a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 9.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 9.5d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_panzer4.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 9.3d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_panzer4.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 9.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 11.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m10booker.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 11.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m10booker.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 11.819999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 11.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_is2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 11.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_is2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 11.819999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 11.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t80.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 11.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_t80b.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 11.819999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 11.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t80.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 11.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_t80.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 11.819999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 11.399999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_ztz_99a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 11.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_ztz_99a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 11.819999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 13.3d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztq15.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 13.100000000000001d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ztq15.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 13.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 13.3d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_plz_05.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 13.100000000000001d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_plz_05.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 13.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 13.3d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_strv103.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 13.100000000000001d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_strv103.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 13.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 13.3d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_prism_tank.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 13.100000000000001d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_prism_tank.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 13.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 13.3d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m1a2sepv2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 13.100000000000001d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m1a2sepv2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 13.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 15.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t90m.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 15.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_t90mh.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 15.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 15.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_type100.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 15.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_type100.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 15.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 15.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz99a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 15.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ztz99a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 15.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 15.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_vt4a1.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 15.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_vt4a1.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 15.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 15.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_vt4b.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 15.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_vt4b.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 15.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 17.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_amx56.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 16.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_amx56.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 17.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 17.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_churchill_vii.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 16.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_churchill_vii.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 17.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 17.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_comet.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 16.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_comet.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 17.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 17.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_tiger.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 16.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_tiger.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 17.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 17.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_pershing.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 16.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_pershing.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 17.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 19.0d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_t3485.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 18.8d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_t3485.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 19.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 19.0d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_tunguska.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 18.8d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_tunguska.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 19.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 19.0d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_project640.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 18.8d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_project640.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 19.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 19.0d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_bmpt72.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 18.8d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_bmpt72.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 19.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 19.0d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ztz99bh.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 18.8d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ztz99bh.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 19.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 20.9d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_maus.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 20.7d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_maus.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 21.32d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 20.9d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_cyborg_tank.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 20.7d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_cyborg_tank.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 21.32d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 20.9d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_yx_100.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 20.7d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_yx_100.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 21.32d
+		}
+		{
+			alpha: 255
+			height: 0.95d
+			image: "gate:textures/quests/vt_collection_head_air.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.5d
+			x: 9.0d
+			y: 24.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_tom_6.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 25.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_tom_6.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 25.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_av8b.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 25.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_av8b.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 25.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_q5.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 25.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_q5.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 25.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_ju_87.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 25.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_ju_87.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 25.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_kv_16.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 25.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_kv_16.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 25.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 27.299999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j8.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 27.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j8.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 27.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 27.299999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_jf17.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 27.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_jf17.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 27.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 27.299999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j10.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 27.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j10.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 27.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 27.299999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_jas39e.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 27.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_jas39e.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 27.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 27.299999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j15t.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 27.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j15t.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 27.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 29.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j11.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 29.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j11.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 29.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 29.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j10c.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 29.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j10c.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 29.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 29.2d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_syy651.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 29.2d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 29.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_f14.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 29.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_f14.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 29.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 29.2d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_a_10a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 29.0d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_a_10a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 29.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_rafale.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 30.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_refale.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_rafale.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 30.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_refaleaa.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j16.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 30.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j16.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j35.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 30.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j35.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 31.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j20.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 30.9d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j20.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 31.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 33.0d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_j20.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 32.8d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_j20vtol.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 33.42d
+		}
+		{
+			alpha: 255
+			height: 0.95d
+			image: "gate:textures/quests/vt_collection_head_heli.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.5d
+			x: 9.0d
+			y: 36.099999999999994d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 37.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_uh60.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 37.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 37.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_z9.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 37.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 37.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_ah_6.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 37.29999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_ah_6.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 37.919999999999995d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 37.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_mi_28.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 37.29999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_mi_28.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 37.919999999999995d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 37.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ah64.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 37.29999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ah64.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 37.919999999999995d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 39.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_z10a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 39.19999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_z10a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 39.81999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 39.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_z10me.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 39.19999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_z10me.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 39.81999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 39.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ec665.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 39.19999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ec665.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 39.81999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 39.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_ka50.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 39.19999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_ka50.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 39.81999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.95d
+			image: "gate:textures/quests/vt_collection_head_support.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.5d
+			x: 9.0d
+			y: 42.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 43.89999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_motuo.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 43.89999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 43.89999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_wheel_chair.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 43.69999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_wheel_chair.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 44.31999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 43.89999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 43.69999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 44.31999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 43.89999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_truck.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 43.69999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_truck.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 44.31999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 43.89999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_toyota_seiki.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 43.89999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 45.79999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_wlsc.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 45.59999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_wlsc.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 46.21999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 45.79999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_tiny_speedboat.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 45.59999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_tiny_speedboat.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 46.21999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 45.79999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_dshk.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 45.59999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_dshk.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 46.21999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 45.79999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 45.59999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m2.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 46.21999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 45.79999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_mk19.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 45.59999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_mk19.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 46.21999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 47.69999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_qjz89.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 47.499999999999986d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_qjz89.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 48.11999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 47.69999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_laser_tower.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 47.499999999999986d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_laser_tower.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 48.11999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 47.69999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_fav_a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 47.499999999999986d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_fav_a.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 48.11999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 47.69999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_sx1.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 47.499999999999986d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_sx1.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 48.11999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 47.69999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zu23.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 47.499999999999986d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_zu23.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 48.11999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 49.599999999999994d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_mk_42.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 49.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_mk_42.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 50.019999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 49.599999999999994d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_wlhgzu23.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 49.599999999999994d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 49.599999999999994d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_csk181.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 49.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_csk181.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 50.019999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 49.599999999999994d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_hmg.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 49.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_hmg.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 50.019999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 49.599999999999994d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_tow.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 49.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_tow.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 50.019999999999996d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 51.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_mle_1934.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 51.29999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_mle_1934.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 51.919999999999995d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 51.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_speedboat.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 51.29999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_speedboat.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 51.919999999999995d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 51.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_type_63.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 51.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 51.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_hpj_11.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 51.29999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_hpj_11.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 51.919999999999995d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 20.349999999999998d
+			y: 51.49999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_bl_132.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 51.29999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_bl_132.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 20.599999999999998d
+			y: 51.919999999999995d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 1.95d
+			y: 53.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_rocket.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 53.19999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_rocket.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 2.2d
+			y: 53.81999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 6.55d
+			y: 53.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_hyr0.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 53.19999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_hyr0.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 6.8d
+			y: 53.81999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 11.149999999999999d
+			y: 53.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_waveforce_tower.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 53.19999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_waveforce_tower.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 11.399999999999999d
+			y: 53.81999999999999d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.7d
+			x: 15.749999999999998d
+			y: 53.39999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.68d
+			image: "gate:textures/quests/vt_icons/superbwarfare_annihilator.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 53.19999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.43d
+			image: "gate:textures/quests/vt_name_superbwarfare_annihilator.png"
+			order: -1
+			rotation: 0.0d
+			width: 2.9d
+			x: 16.0d
+			y: 53.81999999999999d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5191052DC45B6B3F"]
+			description: ["Build the &fLAV-150 Commando&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5D6341363F646F12"
+			rewards: [
+				{
+					count: 24
+					id: "52B8AE1F0348E326"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "548B03F10B73324D"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5290196AA9332279"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "59458B03A8ABD4EA"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5B3BAC2E1FCC35A2"
+					title: "Build the LAV-150 Commando"
+					type: "custom"
+				}
+			]
+			title: "&fLAV-150 Commando"
+			x: 0.0d
+			y: 3.8d
+		}
+		{
+			dependencies: ["56E54469B1EE4928"]
+			description: ["Build the &fM3A3 Bradley&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5141133CD939BD49"
+			rewards: [
+				{
+					count: 24
+					id: "5EB2E12DB3E179D5"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "554FC1A2B7AC723B"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "58C3D8D3DCEB1AB0"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "52429E6F80E05ED8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "52228942024649A8"
+					title: "Build the M3A3 Bradley"
+					type: "custom"
+				}
+			]
+			title: "&fM3A3 Bradley"
+			x: 4.6d
+			y: 3.8d
+		}
+		{
+			dependencies: ["5BCC6D072FAD4136"]
+			description: ["Build the &fLAV-25&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5BB5FAC1A88E77AE"
+			rewards: [
+				{
+					count: 24
+					id: "550F125A8E8816F2"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5A6D75C9DBB04FF6"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A1EB2D67A759574"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5C5AAD034E6DD060"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5C6A5D7B735840C6"
+					title: "Build the LAV-25"
+					type: "custom"
+				}
+			]
+			title: "&fLAV-25"
+			x: 9.2d
+			y: 3.8d
+		}
+		{
+			dependencies: ["58A621B7FCCE1849"]
+			description: ["Build the &fLAV-AD AAV&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "50C2753F18289A72"
+			rewards: [
+				{
+					count: 24
+					id: "5B5352D9098FDFEB"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "55333059C113A1D1"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53FFD79614BC75AD"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "52CAFE0CB9BE36EA"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5274F717FE7DFE24"
+					title: "Build the LAV-AD AAV"
+					type: "custom"
+				}
+			]
+			title: "&fLAV-AD AAV"
+			x: 13.799999999999999d
+			y: 3.8d
+		}
+		{
+			dependencies: ["5D8EE9CEABF47F3F"]
+			description: ["Build the &fBMD-4M&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "549DC6AF8E7EB4DE"
+			rewards: [
+				{
+					count: 24
+					id: "59EA3D23698904A4"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5578105754B1EF59"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55FB915953F1BF71"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "54B320D83AA6C4C3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "54708683C7D809EA"
+					title: "Build the BMD-4M"
+					type: "custom"
+				}
+			]
+			title: "&fBMD-4M"
+			x: 18.4d
+			y: 3.8d
+		}
+		{
+			dependencies: ["5643F94E471D42A1"]
+			description: ["Build the &fZBL-08&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5256429B2577E8A1"
+			rewards: [
+				{
+					count: 24
+					id: "55182B39B9AD257E"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "526630EFC008E8D0"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "531AB86D6FD20549"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5C68270B1EBD3470"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5A07F8DC2E704B7A"
+					title: "Build the ZBL-08"
+					type: "custom"
+				}
+			]
+			title: "&fZBL-08"
+			x: 0.0d
+			y: 5.699999999999999d
+		}
+		{
+			dependencies: ["50D31635FE646DB4"]
+			description: ["Build the &fZLT-11&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "52DCC28244400181"
+			rewards: [
+				{
+					count: 24
+					id: "5246AC10DD728900"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5F4A1123CC37F6C6"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5063023E99FEA3F2"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "58A1688C7684AF2D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "50147C0BB711120E"
+					title: "Build the ZLT-11"
+					type: "custom"
+				}
+			]
+			title: "&fZLT-11"
+			x: 4.6d
+			y: 5.699999999999999d
+		}
+		{
+			dependencies: ["5E7569A6A68298FE"]
+			description: ["Build the &f625E&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C81C67C9224108C"
+			rewards: [
+				{
+					count: 24
+					id: "53A713681E0F4F9E"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5675EB748BA61561"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50EB233A6DB2EBBD"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "584794A023DA6437"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "56E61132B14B4916"
+					title: "Build the 625E"
+					type: "custom"
+				}
+			]
+			title: "&f625E"
+			x: 9.2d
+			y: 5.699999999999999d
+		}
+		{
+			dependencies: ["55B96DC8DCD4FD94"]
+			description: ["Build the &fCV90&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "52246D85624A5E90"
+			rewards: [
+				{
+					count: 24
+					id: "5CABFDE1EBDC3CBD"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5365AE5FC63880E3"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5101E01991DA8FB0"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "535F4148E4BDAF45"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "593AD43CB175863D"
+					title: "Build the CV90"
+					type: "custom"
+				}
+			]
+			title: "&fCV90"
+			x: 13.799999999999999d
+			y: 5.699999999999999d
+		}
+		{
+			dependencies: ["5EDAF62C074FAEDC"]
+			description: ["Build the &fCM-34&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "528BCC9A1E8A44EF"
+			rewards: [
+				{
+					count: 24
+					id: "583FE680BA7EBB21"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "548E77E736CA1CFF"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "557FD876C282A233"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "575E2915A47260E4"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5328F1A1044A7781"
+					title: "Build the CM-34"
+					type: "custom"
+				}
+			]
+			title: "&fCM-34"
+			x: 18.4d
+			y: 5.699999999999999d
+		}
+		{
+			dependencies: ["57C47D0F2CE74568"]
+			description: ["Build the &fM2 Bradley&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "53796E7935AEAF6F"
+			rewards: [
+				{
+					count: 32
+					id: "54F4DB3FD9AD2E55"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "54C7896AE492E014"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "575D7B9BEABCCC80"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5A9A5CD331CA388E"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5E96A8486CCC6E74"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "55733C0F2C5F7C9C"
+					title: "Build the M2 Bradley"
+					type: "custom"
+				}
+			]
+			title: "&fM2 Bradley"
+			x: 0.0d
+			y: 7.6d
+		}
+		{
+			dependencies: ["5870662923835B4F"]
+			description: ["Build the &fM4A2 Sherman&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5ECB523116DDB0C1"
+			rewards: [
+				{
+					count: 32
+					id: "58177890D3B0602D"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5E97BDEA2404137D"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B01FFD18F8C909B"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "54D828C7342EBD11"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "53BE6CD36F200538"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5853EB637B661611"
+					title: "Build the M4A2 Sherman"
+					type: "custom"
+				}
+			]
+			title: "&fM4A2 Sherman"
+			x: 4.6d
+			y: 7.6d
+		}
+		{
+			dependencies: ["52A47DC89590FDB6"]
+			description: ["Build the &fM1A2 MBT&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5243CC08F8146DDF"
+			rewards: [
+				{
+					count: 32
+					id: "5488842DD61D13BC"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "576A6B7254DF66F9"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53B6D19BC2D01F9D"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5CA24A90A0A31CFC"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5935924F99F91EB5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "591A090609CEB169"
+					title: "Build the M1A2 MBT"
+					type: "custom"
+				}
+			]
+			title: "&fM1A2 MBT"
+			x: 9.2d
+			y: 7.6d
+		}
+		{
+			dependencies: ["596B5F2A77700A93"]
+			description: ["Build the &fBMP-2&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5877DF5A517AB0EA"
+			rewards: [
+				{
+					count: 32
+					id: "5880A473A05A16E2"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "515950DB4E25E11E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5555A5D15D722DFE"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5353E0C38AC25E70"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5FA5123F34EDD68A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5CC1AD71D103F73A"
+					title: "Build the BMP-2"
+					type: "custom"
+				}
+			]
+			title: "&fBMP-2"
+			x: 13.799999999999999d
+			y: 7.6d
+		}
+		{
+			dependencies: ["54D3E9C7537DB7A7"]
+			description: ["Build the &fBMP-3&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5D61BC083C976601"
+			rewards: [
+				{
+					count: 32
+					id: "5AB533C27F24E550"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "59C743E76300F3A4"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E454728E31EE9C7"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "559F19EAAC6DF61B"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5E34340AF1E90DF7"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5CC324F1DFFD6A1C"
+					title: "Build the BMP-3"
+					type: "custom"
+				}
+			]
+			title: "&fBMP-3"
+			x: 18.4d
+			y: 7.6d
+		}
+		{
+			dependencies: ["52AA01F7DF03B57A"]
+			description: ["Build the &f2S38&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5EB97D95363AA497"
+			rewards: [
+				{
+					count: 32
+					id: "53E02DEAFCECDD5B"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5E1F1A9172E518A5"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C89431BB6B45C2D"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5C1F55B6DC909B19"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5899A122CDCF1980"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5D131E5C6D6EC65B"
+					title: "Build the 2S38"
+					type: "custom"
+				}
+			]
+			title: "&f2S38"
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5A20887DE9E64B57"]
+			description: ["Build the &fT-90A MBT&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5159FFDABDB4F7B2"
+			rewards: [
+				{
+					count: 32
+					id: "5FC7DE80DE042AF1"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5B7D3D84B33F6D90"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "51EA8440C9A3E631"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5493A39307C05F7A"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5B90E3D4ECC95C59"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5FA4DF67AD82D40C"
+					title: "Build the T-90A MBT"
+					type: "custom"
+				}
+			]
+			title: "&fT-90A MBT"
+			x: 4.6d
+			y: 9.5d
+		}
+		{
+			dependencies: ["526ACB516594047A"]
+			description: ["Build the &fZBD-04A&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "58E6F49A4B5BC6E5"
+			rewards: [
+				{
+					count: 32
+					id: "599F90E53534C632"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "556A76A26D09B5E8"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5DDCF2532D9C048C"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5CE95675C5E50086"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5352FAD3B10A52ED"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "54A3B91258260A23"
+					title: "Build the ZBD-04A"
+					type: "custom"
+				}
+			]
+			title: "&fZBD-04A"
+			x: 9.2d
+			y: 9.5d
+		}
+		{
+			dependencies: ["51E0D24BEEDF7BD5"]
+			description: ["Build the &fZTZ-59A&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "55D6D3D213182CBA"
+			rewards: [
+				{
+					count: 32
+					id: "5FD31B065ADB0006"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5280FFEACB2F244A"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5AB41FBF59764333"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5554FD5823898230"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "52C6832C293EAC0C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "501267ABB31D3B05"
+					title: "Build the ZTZ-59A"
+					type: "custom"
+				}
+			]
+			title: "&fZTZ-59A"
+			x: 13.799999999999999d
+			y: 9.5d
+		}
+		{
+			dependencies: ["526D6A0D795D5B18"]
+			description: ["Build the &fPanzer IV&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "58B0F4CD8E8589B4"
+			rewards: [
+				{
+					count: 32
+					id: "541E87646B4C4C85"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "565D570895CF7B7C"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "581A3D9B8847B1BC"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5371DE5F426B2217"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5AACA63C9F7CEAEB"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5807A595A0655AF7"
+					title: "Build the Panzer IV"
+					type: "custom"
+				}
+			]
+			title: "&fPanzer IV"
+			x: 18.4d
+			y: 9.5d
+		}
+		{
+			dependencies: ["56E179AD14A7BC39"]
+			description: ["Build the &fM10 Booker&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5D5769C8340F0B68"
+			rewards: [
+				{
+					count: 48
+					id: "5E801944F3643D6C"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "546370FF148897A0"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5631124905167427"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "508BB689190D3F74"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5CA0FD6930B47D83"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "502956F9750166DF"
+					title: "Build the M10 Booker"
+					type: "custom"
+				}
+			]
+			title: "&fM10 Booker"
+			x: 0.0d
+			y: 11.399999999999999d
+		}
+		{
+			dependencies: ["584BC3DE4B66B7F1"]
+			description: ["Build the &fIS-2&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "526D8DBA130CC0F7"
+			rewards: [
+				{
+					count: 48
+					id: "59B566A5CD1A7800"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "550F9E1DFD8FD1AE"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D2F00DFBA5F7037"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "56234AFE18B73E56"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "53E49263EDE16E82"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5ABA713A992FBA09"
+					title: "Build the IS-2"
+					type: "custom"
+				}
+			]
+			title: "&fIS-2"
+			x: 4.6d
+			y: 11.399999999999999d
+		}
+		{
+			dependencies: ["546A8E073DB02192"]
+			description: ["Build the &fT-80B&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "578B4A9A5ABCBC25"
+			rewards: [
+				{
+					count: 48
+					id: "51EB1A447DE3AD4E"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "595A66290F20AE2D"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "51112BB39920A252"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "51575E13444C79EC"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5B1DDBCFFA52F822"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "55D97B2ABF5FA64F"
+					title: "Build the T-80B"
+					type: "custom"
+				}
+			]
+			title: "&fT-80B"
+			x: 9.2d
+			y: 11.399999999999999d
+		}
+		{
+			dependencies: ["5717B98B04E8DA17"]
+			description: ["Build the &fT-80BVM&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5BB4DF1F5C84FD70"
+			rewards: [
+				{
+					count: 48
+					id: "57CE219DBD87D309"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "592BD348961450F8"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D5D55665E61293A"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "50FB11895EA0DB65"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5F79DA2D517D23CE"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "54DEC171B7A10731"
+					title: "Build the T-80BVM"
+					type: "custom"
+				}
+			]
+			title: "&fT-80BVM"
+			x: 13.799999999999999d
+			y: 11.399999999999999d
+		}
+		{
+			dependencies: ["5FF3A8ABCA652031"]
+			description: ["Build the &fZTZ-99A MBT&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "50727C4BC7A29412"
+			rewards: [
+				{
+					count: 48
+					id: "51B7CC1320215C83"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "524182512EF02CCA"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A93821F914E5AA1"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "50B5F4124FF92544"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5BBFEFD63F18CC2B"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "55744E495953F541"
+					title: "Build the ZTZ-99A MBT"
+					type: "custom"
+				}
+			]
+			title: "&fZTZ-99A MBT"
+			x: 18.4d
+			y: 11.399999999999999d
+		}
+		{
+			dependencies: ["597ECFBBFF423316"]
+			description: ["Build the &fZTQ-15&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "568A19F4E3792FCB"
+			rewards: [
+				{
+					count: 48
+					id: "5A903E9C51786BA7"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "510A608CE7347CA0"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "59DD9FC9889ACC70"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "521004F014F66B81"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5033E367DDFA2122"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "599D5E3E8EF69237"
+					title: "Build the ZTQ-15"
+					type: "custom"
+				}
+			]
+			title: "&fZTQ-15"
+			x: 0.0d
+			y: 13.3d
+		}
+		{
+			dependencies: ["5FF2FA747235F0D4"]
+			description: ["Build the &fPLZ-05 Self-Propelled Artillery&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "52F59E0E36105F2D"
+			rewards: [
+				{
+					count: 48
+					id: "5FBBF5E7FF703FC8"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "5A102F37868FF468"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A8B89D706109950"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5281469F89372CA4"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5EF343BD709965AD"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5A4EA16B0F4CA9FA"
+					title: "Build the PLZ-05 Self-Propelled Artillery"
+					type: "custom"
+				}
+			]
+			title: "&fPLZ-05 Self-Propelled Artillery"
+			x: 4.6d
+			y: 13.3d
+		}
+		{
+			dependencies: ["5A939800D1453D7D"]
+			description: ["Build the &fStrv 103&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "51BF9B79A346818E"
+			rewards: [
+				{
+					count: 48
+					id: "5C5B9F72A701EAB5"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "5B43E1919220811E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "524DE248012E7747"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5A3EC3DD6988B054"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "588227074E9330CA"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "581EF3F8F2000323"
+					title: "Build the Strv 103"
+					type: "custom"
+				}
+			]
+			title: "&fStrv 103"
+			x: 9.2d
+			y: 13.3d
+		}
+		{
+			dependencies: ["5F3EB043725D2AA1"]
+			description: ["Build the &fPrism Tank&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "556E3B5E37049D26"
+			rewards: [
+				{
+					count: 48
+					id: "5051C2A77EDD36F6"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "5A83D2590A710897"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "54811A8BEFDE93CF"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "569F9BC780D1AFB5"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5201EE2EF57F51EA"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "588BEFB29D9D3922"
+					title: "Build the Prism Tank"
+					type: "custom"
+				}
+			]
+			title: "&fPrism Tank"
+			x: 13.799999999999999d
+			y: 13.3d
+		}
+		{
+			dependencies: ["50DFBA3D72D65F53"]
+			description: ["Build the &fM1A2 SEPv2&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5855F785B624DAA2"
+			rewards: [
+				{
+					count: 64
+					id: "5F102E6E19F02E4F"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "52A73F698FB2AA47"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "57371E991E6394ED"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5BF938BEA8AAE08F"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5FA40BE9635979AD"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "577EBFB7E33E7354"
+					title: "Build the M1A2 SEPv2"
+					type: "custom"
+				}
+			]
+			title: "&fM1A2 SEPv2"
+			x: 18.4d
+			y: 13.3d
+		}
+		{
+			dependencies: ["54BCDDAAD091E6A3"]
+			description: ["Build the &fT-90M&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "56FAA46291E4CF1E"
+			rewards: [
+				{
+					count: 64
+					id: "502766FD2FC71CE5"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "53EA40A108133C8A"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "562ABC7EDB4F6160"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5CDC6328D0663BEA"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5361EB4AD8B0EA44"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5FAB7B4727BB1994"
+					title: "Build the T-90M"
+					type: "custom"
+				}
+			]
+			title: "&fT-90M"
+			x: 0.0d
+			y: 15.2d
+		}
+		{
+			dependencies: ["5F713F616E2BD10D"]
+			description: ["Build the &fType 100&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5A065491D02E1AFF"
+			rewards: [
+				{
+					count: 64
+					id: "5F22785E3FEB7E5B"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "535EFFD678593CF5"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "539C5CAC1300972F"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5CB2349A0523A0A2"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5AABBA3C0232308C"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "53A3ACB926350CBE"
+					title: "Build the Type 100"
+					type: "custom"
+				}
+			]
+			title: "&fType 100"
+			x: 4.6d
+			y: 15.2d
+		}
+		{
+			dependencies: ["5247BE9EFF9802CA"]
+			description: ["Build the &fZTZ-99A&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5CAD9C4435252EF6"
+			rewards: [
+				{
+					count: 64
+					id: "503C9139FB0F9FE0"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5AC8DF4AD4374F18"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F17DBBE3BA7C70B"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5CCAD091C796F47B"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5222F92A3C77D2CB"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5766A873C3D922A6"
+					title: "Build the ZTZ-99A"
+					type: "custom"
+				}
+			]
+			title: "&fZTZ-99A"
+			x: 9.2d
+			y: 15.2d
+		}
+		{
+			dependencies: ["540C33C4D1DAFBB1"]
+			description: ["Build the &fVT4A1&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5F9AAAF371CFD1F0"
+			rewards: [
+				{
+					count: 64
+					id: "59223FAED0827E55"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "59BD3B3F7C732951"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "560E7DD560C23178"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5A9D35B77AA18E58"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "55E1792B14DB4FAA"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "57C5F00F6F6E3EB6"
+					title: "Build the VT4A1"
+					type: "custom"
+				}
+			]
+			title: "&fVT4A1"
+			x: 13.799999999999999d
+			y: 15.2d
+		}
+		{
+			dependencies: ["578005795F675EAA"]
+			description: ["Build the &fVT4B&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "512C7C8EA1B4E33C"
+			rewards: [
+				{
+					count: 64
+					id: "5B4336ECB1BD94BE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5E6B271DB4203D51"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "570548B9408347BD"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5FEC8E25ABE03C10"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5D5C9F8C2BF25A2E"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "54C4986ECAB9CE6E"
+					title: "Build the VT4B"
+					type: "custom"
+				}
+			]
+			title: "&fVT4B"
+			x: 18.4d
+			y: 15.2d
+		}
+		{
+			dependencies: ["5F64770A3EA8E3C7"]
+			description: ["Build the &fAMX-56 Leclerc&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5ECB21C5119194A2"
+			rewards: [
+				{
+					count: 64
+					id: "57BCE67AC91E74CB"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "539FF5DE822C054E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F35F62F1B59D4D4"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5EDAAF41356F87B5"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "572D481D8753A119"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5F5C1A3861B50F30"
+					title: "Build the AMX-56 Leclerc"
+					type: "custom"
+				}
+			]
+			title: "&fAMX-56 Leclerc"
+			x: 0.0d
+			y: 17.099999999999998d
+		}
+		{
+			dependencies: ["57A4AB251EBA6B38"]
+			description: ["Build the &fChurchill VII&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5CC167C8AD50A1DB"
+			rewards: [
+				{
+					count: 64
+					id: "5381223A2967C5C1"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "546B059E7C0FB61E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "54B88486747F67EF"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5B42B9802AE76490"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "53CBD13AA91A52A3"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "565585ACB216A471"
+					title: "Build the Churchill VII"
+					type: "custom"
+				}
+			]
+			title: "&fChurchill VII"
+			x: 4.6d
+			y: 17.099999999999998d
+		}
+		{
+			dependencies: ["54F58584799520C7"]
+			description: ["Build the &fComet&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "516CA166471FA28D"
+			rewards: [
+				{
+					count: 64
+					id: "54EF929F96B7091B"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5491D46627B4FC11"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F897CA70510A3E5"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "514C924E7B6F771E"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "544E4B2C54696C18"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "52FC4AB93207A0CC"
+					title: "Build the Comet"
+					type: "custom"
+				}
+			]
+			title: "&fComet"
+			x: 9.2d
+			y: 17.099999999999998d
+		}
+		{
+			dependencies: ["51BB96E4B3457C03"]
+			description: ["Build the &fTiger I&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "564D95496905C605"
+			rewards: [
+				{
+					count: 64
+					id: "50577BEB4E9ED3AE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5DE86BCBF3CEA47E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "531A5B37F3492CC7"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "574DB432E0BCDDB2"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5D64A639A2249DB9"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "517E939FECDB1D96"
+					title: "Build the Tiger I"
+					type: "custom"
+				}
+			]
+			title: "&fTiger I"
+			x: 13.799999999999999d
+			y: 17.099999999999998d
+		}
+		{
+			dependencies: ["56AD5A5CB77A0272"]
+			description: ["Build the &fM26 Pershing&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C4ADDBC113466AF"
+			rewards: [
+				{
+					count: 64
+					id: "5DE8D5B8112212DA"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "539D043A2D22851D"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5AAD5D08428321F7"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5CFE1AE7C4CB8577"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5EDFA66AEE98E282"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "59D59FDEFD6EAB96"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5249874B85B2C2A6"
+					title: "Build the M26 Pershing"
+					type: "custom"
+				}
+			]
+			title: "&fM26 Pershing"
+			x: 18.4d
+			y: 17.099999999999998d
+		}
+		{
+			dependencies: ["5B3EC39042A87C5E"]
+			description: ["Build the &fT-34-85&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5E01D1A229865412"
+			rewards: [
+				{
+					count: 64
+					id: "5B4853F052F26E7E"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5D0402A6A7A44ED5"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5DD6D3797C3C37ED"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "56198F4724801570"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5BAC132CA5EE1179"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "50CC6A4EE7D053FD"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5A7851AF54674FF5"
+					title: "Build the T-34-85"
+					type: "custom"
+				}
+			]
+			title: "&fT-34-85"
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["5FA5DD288171DBFB"]
+			description: ["Build the &f2K22 Tunguska&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C6251342AC9CC49"
+			rewards: [
+				{
+					count: 64
+					id: "526C1B719F8D2F5A"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "59317F1D2339675E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5CE67068FFEB96BF"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "519C1CC498AFFD91"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5BA76A4C3FEC7AB9"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5B21114DCBB8040E"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5B03C50EF74772CD"
+					title: "Build the 2K22 Tunguska"
+					type: "custom"
+				}
+			]
+			title: "&f2K22 Tunguska"
+			x: 4.6d
+			y: 19.0d
+		}
+		{
+			dependencies: ["5A3EF05C9AF76A69"]
+			description: ["Build the &fObject 640&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5B097E1BABEAB8A3"
+			rewards: [
+				{
+					count: 64
+					id: "510E3B2C518898BD"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5958EC6EB53AFEA4"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "582EF801BE83579C"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "55B62740280572EF"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "563654BC2502DBC2"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "58AB4EA991555D21"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "51B98BD8EFFA31C8"
+					title: "Build the Object 640"
+					type: "custom"
+				}
+			]
+			title: "&fObject 640"
+			x: 9.2d
+			y: 19.0d
+		}
+		{
+			dependencies: ["5C1E77F68EB48853"]
+			description: ["Build the &fBMPT-72&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5F38FBDEFBCE9C5F"
+			rewards: [
+				{
+					count: 64
+					id: "59EC1F4E627A2FCA"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "51FEDC124879157F"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5BD822E0FFFFCABB"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5D8A1CB65377DD13"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5099B659FD41A39C"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5FE8B163185095DC"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5AA0C740291E976A"
+					title: "Build the BMPT-72"
+					type: "custom"
+				}
+			]
+			title: "&fBMPT-72"
+			x: 13.799999999999999d
+			y: 19.0d
+		}
+		{
+			dependencies: ["54FD00D86CD81D35"]
+			description: ["Build the &fZTZ-99B&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5AADED619CBE3236"
+			rewards: [
+				{
+					count: 64
+					id: "5639B225E83E9DAE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5091456A714BAB7B"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5252AF01C9FC77ED"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "57473A4024332534"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5A868CC28E6D8AF3"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5A7BDBC9EA111E8B"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "520EC9FA8D4ACBAD"
+					title: "Build the ZTZ-99B"
+					type: "custom"
+				}
+			]
+			title: "&fZTZ-99B"
+			x: 18.4d
+			y: 19.0d
+		}
+		{
+			dependencies: ["5EAF81A428A37576"]
+			description: ["Build the &fMaus&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C5C19AFF2835E8C"
+			rewards: [
+				{
+					count: 64
+					id: "5C4C3AB456A695FD"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "51568644060F81D7"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55F296F071A703FF"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "55B576EBB0493B58"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "523151B4A60B494B"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "52DC540B3171337C"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "509A63896FD0714A"
+					title: "Build the Maus"
+					type: "custom"
+				}
+			]
+			title: "&fMaus"
+			x: 0.0d
+			y: 20.9d
+		}
+		{
+			dependencies: ["54BFBDD42A4AFA58"]
+			description: ["Build the &fAnnihilation Tank&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "594D5E6B163452D4"
+			rewards: [
+				{
+					count: 64
+					id: "5AE18FF71069ECCD"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "51F73BAB901AF48E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5EAF7A11200E8E50"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5A7DAA523DD11934"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "53E939113C538CD9"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5DCB32548550CF12"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5BE2C9867122830F"
+					title: "Build the Annihilation Tank"
+					type: "custom"
+				}
+			]
+			title: "&fAnnihilation Tank"
+			x: 4.6d
+			y: 20.9d
+		}
+		{
+			dependencies: ["5E6304B658EA64C6"]
+			description: ["Build the &fYX-100 MBT&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5B1555DACA9B7C81"
+			rewards: [
+				{
+					count: 64
+					id: "56F3623B5E796402"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "530342030826FE6C"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "57A9EFC9CAFC6516"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "563B6587AFCAF387"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5CF45A5E304D330B"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5B8D310C7494DA88"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5284B056E89FAFE7"
+					title: "Build the YX-100 MBT"
+					type: "custom"
+				}
+			]
+			title: "&fYX-100 MBT"
+			x: 9.2d
+			y: 20.9d
+		}
+		{
+			dependencies: ["56B1ADA773B194B4"]
+			description: ["Build the &fTom F6F&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5BAF9328C9ABC3F3"
+			rewards: [
+				{
+					count: 24
+					id: "57D6E124BFEEA39A"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5F734C3AA6D52D27"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55413AD00E757DB8"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5EC7DE37F78E01BB"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5339AD3305D7567B"
+					title: "Build the Tom F6F"
+					type: "custom"
+				}
+			]
+			title: "&fTom F6F"
+			x: 0.0d
+			y: 25.4d
+		}
+		{
+			dependencies: ["503B087EB53BCC13"]
+			description: ["Build the &fAV-8B Harrier II&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "51FD48F352AC9BF8"
+			rewards: [
+				{
+					count: 24
+					id: "5AA41A835495B288"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5F144BD11AFEFBA8"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E9F8ECB09373100"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5C09A03A25600FC0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "52685F45ECD2D20E"
+					title: "Build the AV-8B Harrier II"
+					type: "custom"
+				}
+			]
+			title: "&fAV-8B Harrier II"
+			x: 4.6d
+			y: 25.4d
+		}
+		{
+			dependencies: ["58AC2E6A62388057"]
+			description: ["Build the &fQ-5&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "51B446DEA61CF86B"
+			rewards: [
+				{
+					count: 24
+					id: "577CEC95FFE95EB1"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5A773F1AA4B99391"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "54BE91D94407A4DB"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5484D9BFEDDA91E5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "557AEBBC9F94BE04"
+					title: "Build the Q-5"
+					type: "custom"
+				}
+			]
+			title: "&fQ-5"
+			x: 9.2d
+			y: 25.4d
+		}
+		{
+			dependencies: ["54630706DF96DF84"]
+			description: ["Build the &fJu-87 Stuka Bomber&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5F00B9316A77EE84"
+			rewards: [
+				{
+					count: 24
+					id: "5AE7676D1081F69D"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "50DC26D62A91AD31"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5EB36D8035F40B5F"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "51BE6F48CD5430E2"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5717EDCEBBB606D7"
+					title: "Build the Ju-87 Stuka Bomber"
+					type: "custom"
+				}
+			]
+			title: "&fJu-87 Stuka Bomber"
+			x: 13.799999999999999d
+			y: 25.4d
+		}
+		{
+			dependencies: ["50ED5E52390168E8"]
+			description: ["Build the &fKV-16 Ghost Fighter&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "51F24A66606F1D2B"
+			rewards: [
+				{
+					count: 24
+					id: "5FAB2DCDCA316D16"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "53EF1D96349F5F28"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5CB64106161304F2"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5BE4D9665B6991B1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5AF885857DE4FC1D"
+					title: "Build the KV-16 Ghost Fighter"
+					type: "custom"
+				}
+			]
+			title: "&fKV-16 Ghost Fighter"
+			x: 18.4d
+			y: 25.4d
+		}
+		{
+			dependencies: ["51760C6D388F2F9A"]
+			description: ["Build the &fJ-8B&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C97A4A2398E5CEB"
+			rewards: [
+				{
+					count: 32
+					id: "52206432781841DF"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5061CA36B7A71359"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B55FFEE17CEA0F8"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "506A0EF823D6A481"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "50A4A5508D033FF2"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "55E34DB017C546E8"
+					title: "Build the J-8B"
+					type: "custom"
+				}
+			]
+			title: "&fJ-8B"
+			x: 0.0d
+			y: 27.299999999999997d
+		}
+		{
+			dependencies: ["5BA73C4BC95373E3"]
+			description: ["Build the &fJF-17 Thunder&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "502969383F67618A"
+			rewards: [
+				{
+					count: 32
+					id: "5CFAB16EDC6B3810"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5FE92986B36CB871"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "51FC1375357BB62D"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5681B6985EA28479"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5BE6CB1570C05693"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "530A44518353F5F9"
+					title: "Build the JF-17 Thunder"
+					type: "custom"
+				}
+			]
+			title: "&fJF-17 Thunder"
+			x: 4.6d
+			y: 27.299999999999997d
+		}
+		{
+			dependencies: ["5EEAC04D77A7AE64"]
+			description: ["Build the &fJ-10&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "58A0A8206F7B89EE"
+			rewards: [
+				{
+					count: 32
+					id: "5055542818246FB5"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "58F2D593D380AE5D"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56CDFE8EE7D67928"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "52F5EB8101C8920A"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5AE2601200C05E0F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5EB9F0CF2F194717"
+					title: "Build the J-10"
+					type: "custom"
+				}
+			]
+			title: "&fJ-10"
+			x: 9.2d
+			y: 27.299999999999997d
+		}
+		{
+			dependencies: ["5F06D554473E616E"]
+			description: ["Build the &fJAS 39E Gripen&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5427E5170222EC39"
+			rewards: [
+				{
+					count: 32
+					id: "58C7EF1B1267DA20"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5CE17247BC1F87FA"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5856E2F22FFC0677"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5F99351BB88C0BE8"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5766B44E9C4AACBD"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "54E267E8B96E5889"
+					title: "Build the JAS 39E Gripen"
+					type: "custom"
+				}
+			]
+			title: "&fJAS 39E Gripen"
+			x: 13.799999999999999d
+			y: 27.299999999999997d
+		}
+		{
+			dependencies: ["593335AF006D054A"]
+			description: ["Build the &fJ-15T&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "582E7D0081851CF2"
+			rewards: [
+				{
+					count: 48
+					id: "5CA96309677B0068"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "56B194CD9E4344A3"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "57E8D7B49D833611"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "52CA2A2110FEC96F"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "54AF4866D38C682E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "52E46868D5746F6F"
+					title: "Build the J-15T"
+					type: "custom"
+				}
+			]
+			title: "&fJ-15T"
+			x: 18.4d
+			y: 27.299999999999997d
+		}
+		{
+			dependencies: ["5D3BA667BC93C939"]
+			description: ["Build the &fJ-11B&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "565A3B75BA5E7FD8"
+			rewards: [
+				{
+					count: 48
+					id: "5A8DE2FD095A3CB9"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "53B7502877A8AAF1"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "54FA18AA25FD1337"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "52EE6A63F4B169DB"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "506C1C9DE65A99FE"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5722CB8F222C16AD"
+					title: "Build the J-11B"
+					type: "custom"
+				}
+			]
+			title: "&fJ-11B"
+			x: 0.0d
+			y: 29.2d
+		}
+		{
+			dependencies: ["55C1EC2EEC35BDCB"]
+			description: ["Build the &fJ-10C&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C53B0E490675E5B"
+			rewards: [
+				{
+					count: 48
+					id: "5A8EF871EE3198D2"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "53C643C7E1524331"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "515E47ACF6FFA644"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "50358D66BBBA84FF"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "571363C09AFD6195"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5B6DF351F8C042F9"
+					title: "Build the J-10C"
+					type: "custom"
+				}
+			]
+			title: "&fJ-10C"
+			x: 4.6d
+			y: 29.2d
+		}
+		{
+			dependencies: ["58DEE3A7952A3765"]
+			description: ["Build the &fSYY-651&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "57EAE2B5B3CEA642"
+			rewards: [
+				{
+					count: 48
+					id: "576CF66B0E7E75A1"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "59A24BADE386393F"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53A40617B29830DA"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5A71CE396E1194B1"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "55284A924501C73F"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "59ABFFA7ADF4DEED"
+					title: "Build the SYY-651"
+					type: "custom"
+				}
+			]
+			title: "&fSYY-651"
+			x: 9.2d
+			y: 29.2d
+		}
+		{
+			dependencies: ["5961BB190CCA69B9"]
+			description: ["Build the &fF-14 Tomcat&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C928ACECACCEB85"
+			rewards: [
+				{
+					count: 64
+					id: "5682A17318759E0C"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "57139D4DC777DA4A"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "568C8D1BF7E5A7B5"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "536946E40343F91A"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5662FA34F72981D6"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "56818B6F5A45B27B"
+					title: "Build the F-14 Tomcat"
+					type: "custom"
+				}
+			]
+			title: "&fF-14 Tomcat"
+			x: 13.799999999999999d
+			y: 29.2d
+		}
+		{
+			dependencies: ["5BEAF65C98AC3B79"]
+			description: ["Build the &fA-10 Thunderbolt II&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5D16239C340B23D7"
+			rewards: [
+				{
+					count: 64
+					id: "59D46D3951311F43"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "54408901206BC5EE"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5FE06469466AC40F"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5B39597833B82B51"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "57E4A0B0004051E3"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5B629FD41A1F7527"
+					title: "Build the A-10 Thunderbolt II"
+					type: "custom"
+				}
+			]
+			title: "&fA-10 Thunderbolt II"
+			x: 18.4d
+			y: 29.2d
+		}
+		{
+			dependencies: ["572F9B26AAFE431D"]
+			description: ["Build the &fRafale&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C3F89B92A97482B"
+			rewards: [
+				{
+					count: 64
+					id: "5FD020AD228CEEE8"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5A7AF6BD3760BD15"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5717489E1C274055"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5888E8A496EA4947"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5966E5D6925588BD"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5E4A7D641800BD9C"
+					title: "Build the Rafale"
+					type: "custom"
+				}
+			]
+			title: "&fRafale"
+			x: 0.0d
+			y: 31.099999999999998d
+		}
+		{
+			dependencies: ["5BBF94A31BCD71AB"]
+			description: ["Build the &fRafale (Naval)&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5EBB35A2F32896DD"
+			rewards: [
+				{
+					count: 64
+					id: "577D15D1BEF19359"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5C71407634C1D788"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C018687AA55F7B5"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "54574126300514D0"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "559D49D842A69013"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5F922710CD133B60"
+					title: "Build the Rafale (Naval)"
+					type: "custom"
+				}
+			]
+			title: "&fRafale (Naval)"
+			x: 4.6d
+			y: 31.099999999999998d
+		}
+		{
+			dependencies: ["53867EEE1E22EF16"]
+			description: ["Build the &fJ-16&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5E9CC83C4A9095B2"
+			rewards: [
+				{
+					count: 64
+					id: "548704ACAD41B498"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "54AB63628C31D4B9"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55685DF91D889F96"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "572E2FD2F66C8844"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "538C657B10DB68F2"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "567E604F66349BE2"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5D001D0ABC71C3AA"
+					title: "Build the J-16"
+					type: "custom"
+				}
+			]
+			title: "&fJ-16"
+			x: 9.2d
+			y: 31.099999999999998d
+		}
+		{
+			dependencies: ["54E2E89492A8C0B2"]
+			description: ["Build the &fJ-35&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5546FB522422E69F"
+			rewards: [
+				{
+					count: 64
+					id: "58403DBD113516E5"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5B9DCE90063B987D"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50BD307B19944C3B"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "522EDEA59CDE971A"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "554890CCE7D6AC28"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5AD3D0B6F286AA1A"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5C323C35DF270E4B"
+					title: "Build the J-35"
+					type: "custom"
+				}
+			]
+			title: "&fJ-35"
+			x: 13.799999999999999d
+			y: 31.099999999999998d
+		}
+		{
+			dependencies: ["5451BACAF64C9396"]
+			description: ["Build the &fJ-20&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5616141F7362C577"
+			rewards: [
+				{
+					count: 64
+					id: "5522273CCB264010"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "528805A74F81F85C"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B5C8AEAFE4CE8AE"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5F1EC147C5691929"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5BA0083C0CC936F3"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5D2DFEB0E93660D7"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5C92FFCA419F49A7"
+					title: "Build the J-20"
+					type: "custom"
+				}
+			]
+			title: "&fJ-20"
+			x: 18.4d
+			y: 31.099999999999998d
+		}
+		{
+			dependencies: ["54172316645E0756"]
+			description: ["Build the &fJ-20C (VTOL)&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "548798786BBFB3B8"
+			rewards: [
+				{
+					count: 64
+					id: "508810C30C9FF5E7"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5009EDEB86B2A6CA"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5327E76115DDA4E7"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5CB4260F88D76325"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "50DC69D366065E95"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "54A50D528F4D55D8"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5FF1ED525E6C4596"
+					title: "Build the J-20C (VTOL)"
+					type: "custom"
+				}
+			]
+			title: "&fJ-20C (VTOL)"
+			x: 0.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["56B584B248BD66B2"]
+			description: ["Build the &fUH-60 Black Hawk&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "589DF6F30CDCE38C"
+			rewards: [
+				{
+					count: 24
+					id: "580195D2C9E49A01"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "543220A2F88FF2FA"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "52C38FBE48CACF0D"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "553A4A0249229719"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5F4AD1ACAFFD5EC5"
+					title: "Build the UH-60 Black Hawk"
+					type: "custom"
+				}
+			]
+			title: "&fUH-60 Black Hawk"
+			x: 0.0d
+			y: 37.49999999999999d
+		}
+		{
+			dependencies: ["59AD0A33C9DB784A"]
+			description: ["Build the &fZ-9&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "572069EDCEC478F8"
+			rewards: [
+				{
+					count: 24
+					id: "5DF7D8ADFCDB4D97"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5AE3913E7E0DB1B0"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B2BE53D1DCD25A2"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5E63ED3F62CE7290"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "584AEDC4D93828F6"
+					title: "Build the Z-9"
+					type: "custom"
+				}
+			]
+			title: "&fZ-9"
+			x: 4.6d
+			y: 37.49999999999999d
+		}
+		{
+			dependencies: ["50C65622F1546EF3"]
+			description: ["Build the &fAH-6 Little Bird&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5639D9B6B9B44CFD"
+			rewards: [
+				{
+					count: 32
+					id: "56746EB1BB66B9C2"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "514D5A27F3B1A481"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5EED19480ACEC883"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5957403B9B3B7D2B"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "588F5857A725C68B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "58A799B133CEF8F1"
+					title: "Build the AH-6 Little Bird"
+					type: "custom"
+				}
+			]
+			title: "&fAH-6 Little Bird"
+			x: 9.2d
+			y: 37.49999999999999d
+		}
+		{
+			dependencies: ["526EF886C4F5CCFE"]
+			description: ["Build the &fMi-28 Attack helicopter&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5B641F4EAFA8014C"
+			rewards: [
+				{
+					count: 32
+					id: "548FFAEF0B7F5F3D"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5C806E9E73933974"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5FCD003A82E84E88"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5DA8E157D19DFA7E"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5A2846FA9F04107C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5C2B3A8B5A99A469"
+					title: "Build the Mi-28 Attack helicopter"
+					type: "custom"
+				}
+			]
+			title: "&fMi-28 Attack helicopter"
+			x: 13.799999999999999d
+			y: 37.49999999999999d
+		}
+		{
+			dependencies: ["5549CDBA7F8D8DB5"]
+			description: ["Build the &fAH-64 Apache&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5484A328608DC5BD"
+			rewards: [
+				{
+					count: 48
+					id: "5FC0FAC6A8709CA9"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "5546602649782FEE"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5DF604CFAFA433B7"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "550A69925A7B384A"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5A4CD16200313C81"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5D7D4D7885A35C32"
+					title: "Build the AH-64 Apache"
+					type: "custom"
+				}
+			]
+			title: "&fAH-64 Apache"
+			x: 18.4d
+			y: 37.49999999999999d
+		}
+		{
+			dependencies: ["5488FD7DB8DE7ABC"]
+			description: ["Build the &fZ-10A&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "52F8D62F416AC026"
+			rewards: [
+				{
+					count: 48
+					id: "51D73B6E9E93A02C"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "5F562155BCDD78CD"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56F39CA78E0CD6E3"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5ABAFD8BFCFF60A9"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5A066F8CD4FC6C09"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5D70245B7ECB9960"
+					title: "Build the Z-10A"
+					type: "custom"
+				}
+			]
+			title: "&fZ-10A"
+			x: 0.0d
+			y: 39.39999999999999d
+		}
+		{
+			dependencies: ["525FAF8E9ADB065C"]
+			description: ["Build the &fZ-10ME&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5B891D2CD346C343"
+			rewards: [
+				{
+					count: 64
+					id: "5E2AA3FC3B490032"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5CE1CA1B0052EF62"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E33D79093B1CB8A"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5DF359CE4549E877"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5983141681236B85"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "58E71F439B6C449E"
+					title: "Build the Z-10ME"
+					type: "custom"
+				}
+			]
+			title: "&fZ-10ME"
+			x: 4.6d
+			y: 39.39999999999999d
+		}
+		{
+			dependencies: ["5B9F772CCA4053B9"]
+			description: ["Build the &fEC665 Tiger&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "51698018A3B97DC7"
+			rewards: [
+				{
+					count: 64
+					id: "567220628F2745D6"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "55AA0D9077714194"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5271DB088BECDC76"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "56B4F07033288946"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5D8A3BACD1D38A70"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5EA301C8FAAB9153"
+					title: "Build the EC665 Tiger"
+					type: "custom"
+				}
+			]
+			title: "&fEC665 Tiger"
+			x: 9.2d
+			y: 39.39999999999999d
+		}
+		{
+			dependencies: ["5AD341A8A174B9FD"]
+			description: ["Build the &fKa-50 Hokum&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5DF62D5EC3FDCC71"
+			rewards: [
+				{
+					count: 64
+					id: "5E17C2D716305458"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "565881DF5EA7C7A4"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D48B91B8EE9A606"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "573DE4FDF86B4898"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5A2D3F7E171AB508"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5223474E8143A470"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5ECB65478EDF8817"
+					title: "Build the Ka-50 Hokum"
+					type: "custom"
+				}
+			]
+			title: "&fKa-50 Hokum"
+			x: 13.799999999999999d
+			y: 39.39999999999999d
+		}
+		{
+			description: ["Build the &fMotorcycle with Sidecar&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C1E1DF697157E35"
+			rewards: [
+				{
+					count: 16
+					id: "57774F24AA6C55F8"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5FF561ACE0BDDB06"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5BE4A51172D40B64"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "568386EFB651C727"
+					title: "Build the Motorcycle with Sidecar"
+					type: "custom"
+				}
+			]
+			title: "&fMotorcycle with Sidecar"
+			x: 0.0d
+			y: 43.89999999999999d
+		}
+		{
+			description: ["Build the &fWheelChair&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "542298B3E511F915"
+			rewards: [
+				{
+					count: 16
+					id: "5EFD90A6D748E8FF"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5BC69E4C37B42906"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "540B9EA13E02E1DA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "51EC8DC687DF1AB1"
+					title: "Build the WheelChair"
+					type: "custom"
+				}
+			]
+			title: "&fWheelChair"
+			x: 4.6d
+			y: 43.89999999999999d
+		}
+		{
+			description: ["Build the &fSodayo TenEven9 Pickup&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "59193F50D266F6C4"
+			rewards: [
+				{
+					count: 16
+					id: "50FD621EF1ABE9DE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5AD50730C656A93E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E3DC71AE9CBAC7D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5EEA5D0382D0BCC5"
+					title: "Build the Sodayo TenEven9 Pickup"
+					type: "custom"
+				}
+			]
+			title: "&fSodayo TenEven9 Pickup"
+			x: 9.2d
+			y: 43.89999999999999d
+		}
+		{
+			description: ["Build the &fTruck&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "53DCABEBC1190F00"
+			rewards: [
+				{
+					count: 16
+					id: "59A528564312375F"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "56EBC7174C239040"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "523F512653E187E6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "575E895A2DB5134A"
+					title: "Build the Truck"
+					type: "custom"
+				}
+			]
+			title: "&fTruck"
+			x: 13.799999999999999d
+			y: 43.89999999999999d
+		}
+		{
+			description: ["Build the &fToyota Century&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5BA0A899E796605C"
+			rewards: [
+				{
+					count: 16
+					id: "5308A63903691698"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "54AE06C9CA6F5446"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "553997972D7E5754"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5F70672C9CEC783E"
+					title: "Build the Toyota Century"
+					type: "custom"
+				}
+			]
+			title: "&fToyota Century"
+			x: 18.4d
+			y: 43.89999999999999d
+		}
+		{
+			description: ["Build the &fWuling Hongguang&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5EE4787F2C38B4CA"
+			rewards: [
+				{
+					count: 16
+					id: "523DE7B6277EEF73"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "51F88C6E6AF9D0B8"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5EFEBE2CA2CCE0E7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5C6EF0AFD97F7CDF"
+					title: "Build the Wuling Hongguang"
+					type: "custom"
+				}
+			]
+			title: "&fWuling Hongguang"
+			x: 0.0d
+			y: 45.79999999999999d
+		}
+		{
+			description: ["Build the &fTiny Speedboat&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "52119201A0D76E4C"
+			rewards: [
+				{
+					count: 16
+					id: "5A1C888E94DD1217"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5A36C40F02D7C607"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D75BF149AA4934A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "56A91DB34E252CC2"
+					title: "Build the Tiny Speedboat"
+					type: "custom"
+				}
+			]
+			title: "&fTiny Speedboat"
+			x: 4.6d
+			y: 45.79999999999999d
+		}
+		{
+			dependencies: ["546F36431D5F910B"]
+			description: ["Build the &fDShK&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5575ECAEB2ABD0AE"
+			rewards: [
+				{
+					count: 24
+					id: "5AE55125295E9A15"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "52A32AA22BC3018B"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "58EAC45144EE1754"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "544E5ED35CDD9A71"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "503CCD6C9F14C1CD"
+					title: "Build the DShK"
+					type: "custom"
+				}
+			]
+			title: "&fDShK"
+			x: 9.2d
+			y: 45.79999999999999d
+		}
+		{
+			dependencies: ["5B04E8013CB77A74"]
+			description: ["Build the &fM2HB&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "59D490FEFD759DFF"
+			rewards: [
+				{
+					count: 24
+					id: "536D3BF7EEF3B2E4"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5EA2940266F3E8CF"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "533D9D4602BB398F"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "588ED5E446D0A56A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "54025ED39BA0AC6F"
+					title: "Build the M2HB"
+					type: "custom"
+				}
+			]
+			title: "&fM2HB"
+			x: 13.799999999999999d
+			y: 45.79999999999999d
+		}
+		{
+			dependencies: ["59552E0E38A44A49"]
+			description: ["Build the &fMK-19&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C96201B0228E2E2"
+			rewards: [
+				{
+					count: 24
+					id: "5BB4F113F9D36748"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "515936E3B0464995"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E4363788DA8B32D"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5A851E438F927E39"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "526B7FC0ABE031F3"
+					title: "Build the MK-19"
+					type: "custom"
+				}
+			]
+			title: "&fMK-19"
+			x: 18.4d
+			y: 45.79999999999999d
+		}
+		{
+			dependencies: ["54406852525D8AAE"]
+			description: ["Build the &fQJZ-89&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5AC1B669AA01AB35"
+			rewards: [
+				{
+					count: 24
+					id: "506D10D43DA00EC5"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5CBDEFA1728FB047"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55513E867CD00907"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5BFE1EF9EDDA35A4"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "53735425D02BBE5B"
+					title: "Build the QJZ-89"
+					type: "custom"
+				}
+			]
+			title: "&fQJZ-89"
+			x: 0.0d
+			y: 47.69999999999999d
+		}
+		{
+			dependencies: ["50F427890FE3B5B9"]
+			description: ["Build the &fLaser Defense Tower&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5614A60609AF9A68"
+			rewards: [
+				{
+					count: 24
+					id: "5CC9A6FCC065BC9D"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "593027A0F0ABA7A4"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56BC06792EC19474"
+					item: "superbwarfare:motor"
+					type: "item"
+				}
+				{
+					id: "5266B42B8131540C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank I"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5FFD4672159FEDC6"
+					title: "Build the Laser Defense Tower"
+					type: "custom"
+				}
+			]
+			title: "&fLaser Defense Tower"
+			x: 4.6d
+			y: 47.69999999999999d
+		}
+		{
+			dependencies: ["52D433F9BDD5F81C"]
+			description: ["Build the &fFAV-A&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5009F69317B3D5C7"
+			rewards: [
+				{
+					count: 32
+					id: "53F3F68A55467041"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5810AF0CD9423B13"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "51AE5B11BBE34211"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "550A5B6F1490B7B7"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5F84BFFE6DD761E1"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5CF61BF9FED00DE0"
+					title: "Build the FAV-A"
+					type: "custom"
+				}
+			]
+			title: "&fFAV-A"
+			x: 9.2d
+			y: 47.69999999999999d
+		}
+		{
+			dependencies: ["52E2BD2E71A46BD3"]
+			description: ["Build the &fSX-1&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5AC3BB9FC42567A9"
+			rewards: [
+				{
+					count: 32
+					id: "5E392B9CB7FC5D74"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5F347337BD728056"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F6E1C4DFA346E68"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "566D5CB30722E7B3"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "529515D4EDE97A68"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5CDA377F4C7DC630"
+					title: "Build the SX-1"
+					type: "custom"
+				}
+			]
+			title: "&fSX-1"
+			x: 13.799999999999999d
+			y: 47.69999999999999d
+		}
+		{
+			dependencies: ["5B0EECDADA61ABAD"]
+			description: ["Build the &fZU-23&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5122F0FC67AED68D"
+			rewards: [
+				{
+					count: 32
+					id: "5FFABEB9F15B42B3"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5032C9AF2E05060E"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56B6C0B195F0B9FA"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5BDC751AA0DD60D5"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5FE7D82F19F1ACDC"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5286D073FA8FD0A0"
+					title: "Build the ZU-23"
+					type: "custom"
+				}
+			]
+			title: "&fZU-23"
+			x: 18.4d
+			y: 47.69999999999999d
+		}
+		{
+			dependencies: ["546EBB43B4E13589"]
+			description: ["Build the &f5''/54 Mk42&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "535911533C81F6FE"
+			rewards: [
+				{
+					count: 32
+					id: "54C00AF8E6D3A2FB"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5F4B6673DD95ACCE"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56BF44946A8EC93E"
+					item: "superbwarfare:medium_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5E85E76EFF315BBA"
+					item: "superbwarfare:light_armament_module"
+					type: "item"
+				}
+				{
+					id: "5C54F2B37C510601"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank II"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5F24BE0578D8116C"
+					title: "Build the 5''/54 Mk42"
+					type: "custom"
+				}
+			]
+			title: "&f5''/54 Mk42"
+			x: 0.0d
+			y: 49.599999999999994d
+		}
+		{
+			dependencies: ["56CE76C78983B451"]
+			description: ["Build the &fWuling Hongguang ZU-23&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C3B3A38D719DD67"
+			rewards: [
+				{
+					count: 48
+					id: "53917ACE68394F59"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "59EFDD4FEBDB731C"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5CDA6567FEAF5022"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "53A6565ED618CECB"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "54B6CC02BDC57D1A"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5380ECDCBB1C34DD"
+					title: "Build the Wuling Hongguang ZU-23"
+					type: "custom"
+				}
+			]
+			title: "&fWuling Hongguang ZU-23"
+			x: 4.6d
+			y: 49.599999999999994d
+		}
+		{
+			dependencies: ["58260E9DAC212A7A"]
+			description: ["Build the &fCSK-181&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5D5075D48951D008"
+			rewards: [
+				{
+					count: 48
+					id: "589E115C58228F1C"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "529214A4EEAEFEEA"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5EDAF28236BAD016"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5D14DF60F3CF154F"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5B9553304A9066D7"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "57C93118A6FB5A3F"
+					title: "Build the CSK-181"
+					type: "custom"
+				}
+			]
+			title: "&fCSK-181"
+			x: 9.2d
+			y: 49.599999999999994d
+		}
+		{
+			dependencies: ["563728AF421D8E8A"]
+			description: ["Build the &fSodayo TenEven9 Pickup(HMG)&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "56A11A5BD9C5CE68"
+			rewards: [
+				{
+					count: 48
+					id: "5C74D99E0B8AE5ED"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "522321A7ED9320CD"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55327959E9BEE7FA"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5600EB286E5C38D1"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "568EFD359B684049"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5124414019CB8717"
+					title: "Build the Sodayo TenEven9 Pickup(HMG)"
+					type: "custom"
+				}
+			]
+			title: "&fSodayo TenEven9 Pickup(HMG)"
+			x: 13.799999999999999d
+			y: 49.599999999999994d
+		}
+		{
+			dependencies: ["54BE1943E061D7F9"]
+			description: ["Build the &fSodayo TenEven9 Pickup(Tow)&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5850A5C8CD56B135"
+			rewards: [
+				{
+					count: 48
+					id: "5FD4C3A4A1DB8116"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "5FD22BBB17464B12"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "515F187EDDC594CB"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "56028822DC091AC9"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "5857145F2E0CD3A5"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "56D1F23ECBC9C8BC"
+					title: "Build the Sodayo TenEven9 Pickup(Tow)"
+					type: "custom"
+				}
+			]
+			title: "&fSodayo TenEven9 Pickup(Tow)"
+			x: 18.4d
+			y: 49.599999999999994d
+		}
+		{
+			dependencies: ["50C86F2FC7C32FC4"]
+			description: ["Build the &f138.6mm50 Mle1934 R1938&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5F0F0D0A81DD8A8F"
+			rewards: [
+				{
+					count: 48
+					id: "579CD1FA510A6038"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 96
+					id: "516F46BE8D9B3D44"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:556x45"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "54985049DDC91BA1"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "507EC561C6707775"
+					item: "superbwarfare:medium_armament_module"
+					type: "item"
+				}
+				{
+					id: "509D2333D56610D3"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank III"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5B935DF336BB8955"
+					title: "Build the 138.6mm50 Mle1934 R1938"
+					type: "custom"
+				}
+			]
+			title: "&f138.6mm50 Mle1934 R1938"
+			x: 0.0d
+			y: 51.49999999999999d
+		}
+		{
+			dependencies: ["5B672A804EFDB533"]
+			description: ["Build the &fSpeedboat&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "51A93EED2596FFD4"
+			rewards: [
+				{
+					count: 64
+					id: "531EAF9D1CCE62C2"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "56BBB2A9590F37E4"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56EEF0990DDF5A80"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "536EDF27C67FACBC"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "583A4F0D74C70F45"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "592B13AE89532BDF"
+					title: "Build the Speedboat"
+					type: "custom"
+				}
+			]
+			title: "&fSpeedboat"
+			x: 4.6d
+			y: 51.49999999999999d
+		}
+		{
+			dependencies: ["5BCEC40BDC5284FC"]
+			description: ["Build the &fType-63 107mm MLRS&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5D282649AC6ED62F"
+			rewards: [
+				{
+					count: 64
+					id: "5A80D9CF357D958F"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5F9D5CAAE6DCCFA0"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "507A5E4825037A7C"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5F03D9E23CC6954C"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5D23A87D3AF5874D"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5A2E362963D1DF1B"
+					title: "Build the Type-63 107mm MLRS"
+					type: "custom"
+				}
+			]
+			title: "&fType-63 107mm MLRS"
+			x: 9.2d
+			y: 51.49999999999999d
+		}
+		{
+			dependencies: ["5ABD60AE17A854B2"]
+			description: ["Build the &fH/PJ-11 CIWS&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5C3C6CA793B9A356"
+			rewards: [
+				{
+					count: 64
+					id: "5C8A528E63C0C154"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5103490A9993469B"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F38DE45165930F8"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5B1C06F1734023A5"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "5676599E6390ABE1"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "565D0F6CE03A9C9A"
+					title: "Build the H/PJ-11 CIWS"
+					type: "custom"
+				}
+			]
+			title: "&fH/PJ-11 CIWS"
+			x: 13.799999999999999d
+			y: 51.49999999999999d
+		}
+		{
+			dependencies: ["582BC117CA0BBDCA"]
+			description: ["Build the &f130mm/58 BL-132&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "573C499BAD62B04C"
+			rewards: [
+				{
+					count: 64
+					id: "5A34325A0A91480F"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5C6584DEC0076863"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "536BB1C699E1F94A"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5CADC2FEC830240A"
+					item: "superbwarfare:heavy_armament_module"
+					type: "item"
+				}
+				{
+					id: "52079FE4EE727F2A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank IV"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "52C573C86C160753"
+					title: "Build the 130mm/58 BL-132"
+					type: "custom"
+				}
+			]
+			title: "&f130mm/58 BL-132"
+			x: 18.4d
+			y: 51.49999999999999d
+		}
+		{
+			dependencies: ["59E85E17E902F73C"]
+			description: ["Build the &fSodayo TenEven9 Pickup(Rocket)&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "596E9F95B150FC2F"
+			rewards: [
+				{
+					count: 64
+					id: "5C64879C1501C6EE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5B0455167E081503"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5874D6AF3B1FC307"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "5596E258029EA445"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "57C05C45E47362DB"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5FCE3D08E0B8487E"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "58A95CBC39FB76C3"
+					title: "Build the Sodayo TenEven9 Pickup(Rocket)"
+					type: "custom"
+				}
+			]
+			title: "&fSodayo TenEven9 Pickup(Rocket)"
+			x: 0.0d
+			y: 53.39999999999999d
+		}
+		{
+			dependencies: ["5EF137A4C50B9241"]
+			description: ["Build the &fHYR0&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "52C306CF0AA27A8A"
+			rewards: [
+				{
+					count: 64
+					id: "59E1ED45E56429D4"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5B9CE4776AC68111"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "598C60B83B0DF795"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "57EEB25D6509F022"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5922E4DB4D6F2936"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5DF1C34914162065"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5670FD4C81DDD51F"
+					title: "Build the HYR0"
+					type: "custom"
+				}
+			]
+			title: "&fHYR0"
+			x: 4.6d
+			y: 53.39999999999999d
+		}
+		{
+			dependencies: ["5EA5AE1D999BF439"]
+			description: ["Build the &fWave-Force Tower&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "561FFFF4BF9A7A58"
+			rewards: [
+				{
+					count: 64
+					id: "5A715820AE030999"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "596D297C223207AD"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C2561A7D39D69AE"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "58D9ED1E1C6AF4E1"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "5DC4AE9B59D22520"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5ED47E323BD1445F"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "58B013568F0DAAF9"
+					title: "Build the Wave-Force Tower"
+					type: "custom"
+				}
+			]
+			title: "&fWave-Force Tower"
+			x: 9.2d
+			y: 53.39999999999999d
+		}
+		{
+			dependencies: ["55EDA46ABB3E9124"]
+			description: ["Build the &fAnnihilator Energy Cannon&r at the &bVehicle Assembling Table&r and have it in your inventory."]
+			hide_dependency_lines: true
+			icon: "superbwarfare:container"
+			id: "5955ABB6C10FF8F9"
+			rewards: [
+				{
+					count: 64
+					id: "57CC835FF392DD36"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "575091D188311314"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "505D6967CCF85B7E"
+					item: "superbwarfare:large_motor"
+					type: "item"
+				}
+				{
+					id: "58B106F510F2EA19"
+					item: "superbwarfare:large_battery_pack"
+					type: "item"
+				}
+				{
+					id: "59C1B6655BD683C6"
+					item: "superbwarfare:cannon_core"
+					type: "item"
+				}
+				{
+					id: "5139B9D25DDEADCA"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "circle"
+			size: 0.9d
+			subtitle: "&7Rank V"
+			tasks: [
+				{
+					icon: "superbwarfare:container"
+					id: "5072BD3048706E41"
+					title: "Build the Annihilator Energy Cannon"
+					type: "custom"
+				}
+			]
+			title: "&fAnnihilator Energy Cannon"
+			x: 13.799999999999999d
+			y: 53.39999999999999d
+		}
+	]
+	title: "&6&lVehicle Collection&r"
+}

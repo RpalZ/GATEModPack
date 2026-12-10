@@ -1,0 +1,4 @@
+Vehicle icons in this folder are mirrored copies of the icons shipped in these mods:
+  dragonrise_reforge_*  Dragonrise Reforge (Superb Warfare addon), MIT License
+  superbwarfare_*       Superb Warfare by Atsuishio and contributors, GNU General Public License v3.0
+They are used only to show each vehicle in the GATE vehicle research quests.

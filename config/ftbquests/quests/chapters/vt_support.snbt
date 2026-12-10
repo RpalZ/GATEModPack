@@ -1,0 +1,2015 @@
+{
+	autofocus_id: "5362FABBE81FEFD2"
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "vt_support"
+	group: "512657B907DC593B"
+	icon: "superbwarfare:vehicle_assembling_table"
+	id: "5E4CBFE611CC3B0B"
+	images: [
+		{
+			alpha: 255
+			height: 4.0d
+			image: "gate:textures/quests/vt_support_banner.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.0d
+			x: 12.5d
+			y: -1.2d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_support_rank0.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 7.45d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 2.35d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_support_rank1.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 16.55d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 13.15d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_support_rank2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 22.25d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 20.549999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_support_rank3.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 27.95d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 24.549999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_support_rank4.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 34.5d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 31.949999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.6d
+			image: "gate:textures/quests/vt_support_rank5.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.2d
+			x: -3.6d
+			y: 39.35d
+		}
+		{
+			alpha: 160
+			height: 0.08d
+			image: "gate:textures/quests/vt_rule.png"
+			order: -3
+			rotation: 0.0d
+			width: 32.0d
+			x: 12.5d
+			y: 37.65d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_support_col0.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 2.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_motuo.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 4.9d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_wheel_chair.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 4.680000000000001d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_wheel_chair.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 5.32d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 6.6d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 6.38d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 7.02d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 8.3d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_truck.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 8.08d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_truck.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 8.72d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 10.0d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_toyota_seiki.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 10.0d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 11.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_wlsc.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 11.479999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_wlsc.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 12.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 21.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_fav_a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 21.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_fav_a.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 21.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 23.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_sx1.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 22.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_sx1.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 23.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_wlhgzu23.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 27.099999999999998d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_csk181.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 26.88d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_csk181.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 27.52d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 28.799999999999997d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_hmg.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 28.58d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_hmg.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 29.22d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 30.5d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_tow.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 30.28d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_tow.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 30.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 2.25d
+			y: 38.5d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_sodayo_pick_up_rocket.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 38.28d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_sodayo_pick_up_rocket.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 2.55d
+			y: 38.92d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_support_col1.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 9.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 3.2d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_tiny_speedboat.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 2.98d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_tiny_speedboat.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 3.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 9.25d
+			y: 32.8d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_speedboat.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 32.58d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_speedboat.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 9.55d
+			y: 33.22d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_support_col2.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 16.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 14.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_dshk.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 13.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_dshk.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 14.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 15.7d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_m2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 15.479999999999999d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_m2.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 16.12d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 17.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_mk19.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 17.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_mk19.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 17.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 19.1d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_qjz89.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 18.880000000000003d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_qjz89.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 19.520000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 21.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_zu23.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 21.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_zu23.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 21.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 16.25d
+			y: 38.5d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/dragonrise_reforge_hyr0.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 38.28d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_dragonrise_reforge_hyr0.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 16.55d
+			y: 38.92d
+		}
+		{
+			alpha: 255
+			height: 1.0d
+			image: "gate:textures/quests/vt_support_col3.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.4d
+			x: 23.0d
+			y: 1.8000000000000003d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 14.0d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_laser_tower.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 13.78d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_laser_tower.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 14.42d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 21.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_mk_42.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 21.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_mk_42.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 21.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 25.4d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_mle_1934.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 25.18d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_mle_1934.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 25.82d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 32.8d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_type_63.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 32.8d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 34.5d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_hpj_11.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 34.28d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_hpj_11.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 34.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 36.199999999999996d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_bl_132.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 35.98d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_bl_132.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 36.62d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 38.5d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_waveforce_tower.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 38.28d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_waveforce_tower.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 38.92d
+		}
+		{
+			alpha: 255
+			height: 1.35d
+			image: "gate:textures/quests/vt_card.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.3d
+			x: 23.25d
+			y: 40.2d
+		}
+		{
+			alpha: 255
+			height: 0.78d
+			image: "gate:textures/quests/vt_icons/superbwarfare_annihilator.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 39.980000000000004d
+		}
+		{
+			alpha: 255
+			height: 0.5d
+			image: "gate:textures/quests/vt_name_superbwarfare_annihilator.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.4d
+			x: 23.55d
+			y: 40.620000000000005d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Already unlocked: build it at the &bVehicle Assembling Table&r.", "", "&7Build cost: 1 Steel Block, 3 Wheel, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:vehicle_assembling_table"
+			id: "5362FABBE81FEFD2"
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					id: "5C754E0B4B59C26D"
+					title: "Unlocked"
+					type: "checkmark"
+				}
+			]
+			title: "&fMotorcycle with Sidecar"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["5362FABBE81FEFD2"]
+			description: ["Already unlocked: build it at the &bVehicle Assembling Table&r.", "", "&7Build cost: 2 Wheel, 1 Cell, 1 Motor, 1 Minecart", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:vehicle_assembling_table"
+			id: "5A65A46693B55B80"
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					id: "567B9BA1A1A8F101"
+					title: "Unlocked"
+					type: "checkmark"
+				}
+			]
+			title: "&fWheelChair"
+			x: 0.0d
+			y: 4.9d
+		}
+		{
+			dependencies: ["5A65A46693B55B80"]
+			description: ["Already unlocked: build it at the &bVehicle Assembling Table&r.", "", "&7Build cost: 2 Steel Block, 1 Chest, 1 Medium Battery Pack, 4 Wheel, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:vehicle_assembling_table"
+			id: "57E1BEF4411F2A85"
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					id: "53C57A0E9272077E"
+					title: "Unlocked"
+					type: "checkmark"
+				}
+			]
+			title: "&fSodayo TenEven9 Pickup"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["57E1BEF4411F2A85"]
+			description: ["Already unlocked: build it at the &bVehicle Assembling Table&r.", "", "&7Build cost: 8 Steel Block, 4 Chest, 1 Medium Battery Pack, 6 Wheel, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:vehicle_assembling_table"
+			id: "5FD99040BF116620"
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					id: "54CA5EDAB507DED4"
+					title: "Unlocked"
+					type: "checkmark"
+				}
+			]
+			title: "&fTruck"
+			x: 0.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["5FD99040BF116620"]
+			description: ["Already unlocked: build it at the &bVehicle Assembling Table&r.", "", "&7Build cost: 11 Steel Block, 45 Wheel, 14 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:vehicle_assembling_table"
+			id: "543AFA15AF2E21E0"
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					id: "56560B2D1B218DFF"
+					title: "Unlocked"
+					type: "checkmark"
+				}
+			]
+			title: "&fToyota Century"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["543AFA15AF2E21E0"]
+			description: ["Already unlocked: build it at the &bVehicle Assembling Table&r.", "", "&7Build cost: 11 Steel Block, 45 Wheel, 14 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:vehicle_assembling_table"
+			id: "53EF5E550F25D860"
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					id: "52409E23FB5D404F"
+					title: "Unlocked"
+					type: "checkmark"
+				}
+			]
+			title: "&fWuling Hongguang"
+			x: 0.0d
+			y: 11.7d
+		}
+		{
+			dependencies: ["53EF5E550F25D860"]
+			description: ["Research this to unlock the &fFAV-A&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 5 Steel Block, 1 Light Armament Module, 4 Wheel, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "52D433F9BDD5F81C"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5611D2AA756A860B"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_fav_a"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Utility"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "53A0BA1A95D44FB8"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "507CF84DBE1D3B6A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fFAV-A"
+			x: 0.0d
+			y: 21.4d
+		}
+		{
+			dependencies: ["52D433F9BDD5F81C"]
+			description: ["Research this to unlock the &fSX-1&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 5 Steel Block, 1 Light Armament Module, 4 Wheel, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "52E2BD2E71A46BD3"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "554BE99E06F16710"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_sx1"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Utility"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5EE9E1068FE7145E"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5EDD64E38B10530C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fSX-1"
+			x: 0.0d
+			y: 23.099999999999998d
+		}
+		{
+			dependencies: ["52E2BD2E71A46BD3"]
+			description: ["Research this to unlock the &fWuling Hongguang ZU-23&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 1 Light Armament Module, 4 Wheel, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "56CE76C78983B451"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "512982832DC59B60"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_wlhgzu23"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Utility"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "528C11BBF0D00ABE"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "52CD7D537E2DCA79"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fWuling Hongguang ZU-23"
+			x: 0.0d
+			y: 25.4d
+		}
+		{
+			dependencies: ["56CE76C78983B451"]
+			description: ["Research this to unlock the &fCSK-181&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 1 Light Armament Module, 4 Wheel, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "58260E9DAC212A7A"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "58FF42CDAB190CE2"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_csk181"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Utility"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "56C42F3D4BC603D4"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "540168BA9B521C5A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fCSK-181"
+			x: 0.0d
+			y: 27.099999999999998d
+		}
+		{
+			dependencies: ["58260E9DAC212A7A"]
+			description: ["Research this to unlock the &fSodayo TenEven9 Pickup(HMG)&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 2 Steel Block, 1 Medium Battery Pack, 4 Wheel, 1 Large Motor, 1 Light Armament Module", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "563728AF421D8E8A"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5FCBEACD646E5E9C"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_sodayo_pick_up_hmg"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Utility"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "514C5A65CFA034E4"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5A1F15831CDDB7C7"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fSodayo TenEven9 Pickup(HMG)"
+			x: 0.0d
+			y: 28.799999999999997d
+		}
+		{
+			dependencies: ["563728AF421D8E8A"]
+			description: ["Research this to unlock the &fSodayo TenEven9 Pickup(Tow)&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 3 Steel Block, 1 Medium Battery Pack, 4 Wheel, 1 Large Motor, 1 Tow Deployer", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "54BE1943E061D7F9"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "52635086DCCDE531"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_sodayo_pick_up_tow"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Utility"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5A44B7F691AF9820"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "59F425C9063FE24C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fSodayo TenEven9 Pickup(Tow)"
+			x: 0.0d
+			y: 30.5d
+		}
+		{
+			dependencies: ["54BE1943E061D7F9"]
+			description: ["Research this to unlock the &fSodayo TenEven9 Pickup(Rocket)&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 3 Steel Block, 1 Medium Battery Pack, 4 Wheel, 1 Large Motor, 12 Mortar Barrel", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "59E85E17E902F73C"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5683AB7061C5E0B8"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_sodayo_pick_up_rocket"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Utility"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "57CD785084CAF2ED"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5A22E9DE1C0BF94B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "51B3E5D2ED29E2CE"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fSodayo TenEven9 Pickup(Rocket)"
+			x: 0.0d
+			y: 38.5d
+		}
+		{
+			description: ["Already unlocked: build it at the &bVehicle Assembling Table&r.", "", "&7Build cost: 5 Iron Ingot, 1 Boats, 1 Battery, 1 Propeller, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:vehicle_assembling_table"
+			id: "5AF877E12CEF02BD"
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&7Free"
+			tasks: [
+				{
+					id: "52D965634F5CA2B5"
+					title: "Unlocked"
+					type: "checkmark"
+				}
+			]
+			title: "&fTiny Speedboat"
+			x: 7.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["5AF877E12CEF02BD"]
+			description: ["Research this to unlock the &fSpeedboat&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 2 Steel Block, 1 Boats, 1 Light Armament Module, 1 Small Battery Pack, 1 Large Propeller, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5B672A804EFDB533"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "556FC795B93A8CB0"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_speedboat"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Naval"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5B7DC1A9A23A7E03"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5F748FA706821D6A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "5DDBF18DD64F5B5B"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fSpeedboat"
+			x: 7.0d
+			y: 32.8d
+		}
+		{
+			description: ["Research this to unlock the &fDShK&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 1 Steel Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "546F36431D5F910B"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5B4D47D2948DECDB"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_dshk"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Mounted Guns"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5B49CCE317E1C825"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5BB299C23D652F1C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fDShK"
+			x: 14.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["546F36431D5F910B"]
+			description: ["Research this to unlock the &fM2HB&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 1 Steel Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5B04E8013CB77A74"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5AF8845AF825F30D"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_m2"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Mounted Guns"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "55F20C1B293C8301"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5930DA3B6FC2D096"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fM2HB"
+			x: 14.0d
+			y: 15.7d
+		}
+		{
+			dependencies: ["5B04E8013CB77A74"]
+			description: ["Research this to unlock the &fMK-19&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 1 Steel Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "59552E0E38A44A49"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5FF70598B45BAB62"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_mk19"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Mounted Guns"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5BF04D15436DE15B"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "52324694EF863E94"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fMK-19"
+			x: 14.0d
+			y: 17.4d
+		}
+		{
+			dependencies: ["59552E0E38A44A49"]
+			description: ["Research this to unlock the &fQJZ-89&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 1 Steel Block", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "54406852525D8AAE"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "550A55B0899F962E"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_qjz89"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Mounted Guns"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "510324B0DE91C66D"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5746D90C83C27617"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fQJZ-89"
+			x: 14.0d
+			y: 19.1d
+		}
+		{
+			dependencies: ["54406852525D8AAE"]
+			description: ["Research this to unlock the &fZU-23&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 3 Steel Block, 1 Cannon Core", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5B0EECDADA61ABAD"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5A4B6C733AC08F49"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_zu23"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Mounted Guns"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "595DA34D781DE31B"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5CD29BA173AE053F"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fZU-23"
+			x: 14.0d
+			y: 21.4d
+		}
+		{
+			dependencies: ["5B0EECDADA61ABAD"]
+			description: ["Research this to unlock the &fHYR0&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 250 Steel Block, 1 Cannon Core", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5EF137A4C50B9241"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5522C01F543B47DB"
+					ignore_reward_blocking: true
+					stage: "veh_dragonrise_reforge_hyr0"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Mounted Guns"
+			tasks: [
+				{
+					consume_items: true
+					count: 84L
+					id: "525CC79FDD079BDD"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "589DE14FD4261128"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5D4CEECDBE3F566E"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fHYR0"
+			x: 14.0d
+			y: 38.5d
+		}
+		{
+			description: ["Research this to unlock the &fLaser Defense Tower&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 1 Steel Block, 1 Laser Unit, 1 Small Battery Pack, 1 Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "50F427890FE3B5B9"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "534BD2222550FF2C"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_laser_tower"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank I &7· Artillery \\& Towers"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5A94610ACCCAC00F"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "5C3C3A4F877F52B5"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&fLaser Defense Tower"
+			x: 21.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50F427890FE3B5B9"]
+			description: ["Research this to unlock the &f5''/54 Mk42&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 6 Steel Block, 1 Mk 42 Blueprint, 1 Cannon Core", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "546EBB43B4E13589"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5F41E8D6D011BB7D"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_mk_42"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank II &7· Artillery \\& Towers"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5EFBE2A8B6CCE1DD"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5BF6F6A1F24BD16E"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&f5''/54 Mk42"
+			x: 21.0d
+			y: 21.4d
+		}
+		{
+			dependencies: ["546EBB43B4E13589"]
+			description: ["Research this to unlock the &f138.6mm50 Mle1934 R1938&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 8 Steel Block, 1 Mle 1934 Blueprint, 2 Cannon Core", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "50C86F2FC7C32FC4"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "52DB94EB81FFEB38"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_mle_1934"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank III &7· Artillery \\& Towers"
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "58D7FA423605C860"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5AC13852F1F7DDF3"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "&f138.6mm50 Mle1934 R1938"
+			x: 21.0d
+			y: 25.4d
+		}
+		{
+			dependencies: ["50C86F2FC7C32FC4"]
+			description: ["Research this to unlock the &fType-63 107mm MLRS&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 1 Steel Block, 12 Mortar Barrel, 2 Wheel", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5BCEC40BDC5284FC"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "516DD881307E6B9A"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_type_63"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Artillery \\& Towers"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5F30D16BED436F47"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5097A7F4537FD43B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "5B83B207E9EE4380"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fType-63 107mm MLRS"
+			x: 21.0d
+			y: 32.8d
+		}
+		{
+			dependencies: ["5BCEC40BDC5284FC"]
+			description: ["Research this to unlock the &fH/PJ-11 CIWS&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 5 Steel Block, 1 Hpj 11 Blueprint, 1 Cannon Core, 1 Medium Battery Pack, 1 Large Motor, 1 Observer", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5ABD60AE17A854B2"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "50B35F5A7B5865C9"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_hpj_11"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Artillery \\& Towers"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "59DC2D4F1664721E"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "5E4D6663B6AD3AFD"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "5381A07651A839DF"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fH/PJ-11 CIWS"
+			x: 21.0d
+			y: 34.5d
+		}
+		{
+			dependencies: ["5ABD60AE17A854B2"]
+			description: ["Research this to unlock the &f130mm/58 BL-132&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 1 Bl 132 Blueprint, 4 Cannon Core", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "582BC117CA0BBDCA"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "533CB244C81BD9E4"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_bl_132"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank IV &7· Artillery \\& Towers"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "505B64FFEC5E2A05"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "505E1F71E6F42A52"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "57E11298DEB347FE"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&f130mm/58 BL-132"
+			x: 21.0d
+			y: 36.199999999999996d
+		}
+		{
+			dependencies: ["582BC117CA0BBDCA"]
+			description: ["Research this to unlock the &fWave-Force Tower&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 10 Steel Block, 2 Cemented Carbide Block, 8 Redstone Block, 9 Laser Unit, 2 Medium Battery Pack, 1 Large Motor", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "5EA5AE1D999BF439"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "596F35DF7D24F8F7"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_waveforce_tower"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Artillery \\& Towers"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "565BD8FF2FC341DE"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5BAB3BABAFDDCA22"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5C38CF1B3353A067"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fWave-Force Tower"
+			x: 21.0d
+			y: 38.5d
+		}
+		{
+			dependencies: ["5EA5AE1D999BF439"]
+			description: ["Research this to unlock the &fAnnihilator Energy Cannon&r at the &bVehicle Assembling Table&r. Researching it opens the next vehicle in this line.", "", "&7Build cost: 24 Steel Block, 3 Netherite Block, 32 Laser Unit, 1 Large Battery Pack, 1 Annihilator Blueprint", "&7Built one? Check the &fCollection&7 page for your reward."]
+			icon: "superbwarfare:container"
+			id: "55EDA46ABB3E9124"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5089DEC78B4AC4A3"
+					ignore_reward_blocking: true
+					stage: "veh_superbwarfare_annihilator"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&6Rank V &7· Artillery \\& Towers"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "5E694BF25C5DAC45"
+					item: "superbwarfare:steel_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5C7DE54D57B83B8E"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5A09B12C96BC8C8A"
+					item: "superbwarfare:cemented_carbide_block"
+					type: "item"
+				}
+			]
+			title: "&fAnnihilator Energy Cannon"
+			x: 21.0d
+			y: 40.2d
+		}
+	]
+	title: "&6&lSupport \\& Naval&r"
+}

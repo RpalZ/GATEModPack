@@ -1,0 +1,47 @@
+{
+  "id": "gate_cultists",
+  "mobs": [
+    {
+      "mob_id": "irons_spellbooks:cultist",
+      "weight": 300
+    },
+    {
+      "mob_id": "irons_spellbooks:necromancer",
+      "weight": 150
+    },
+    {
+      "mob_id": "irons_spellbooks:pyromancer",
+      "weight": 80
+    },
+    {
+      "mob_id": "irons_spellbooks:cryomancer",
+      "weight": 80
+    },
+    {
+      "mob_id": "irons_spellbooks:apothecarist",
+      "weight": 80
+    },
+    {
+      "mob_id": "irons_spellbooks:magehunter_vindicator",
+      "weight": 60
+    },
+    {
+      "mob_id": "minecraft:pillager",
+      "weight": 200
+    },
+    {
+      "mob_id": "minecraft:vindicator",
+      "weight": 120
+    },
+    {
+      "mob_id": "minecraft:evoker",
+      "weight": 25
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}

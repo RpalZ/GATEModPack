@@ -30,20 +30,8 @@ ItemEvents.rightClicked((event) => {
   }
 });
 
-PlayerEvents.spellPreCast((event) => {
-  const player = event.getPlayer();
-
-  if (!player) return;
-  const isMagic = player.persistentData.getBoolean("isMagic");
-
-  if (!isMagic) {
-    player.setStatusMessage(
-      Text.of("You need to unlock magic to cast spells...").yellow().italic(),
-    );
-
-    event.cancel();
-  }
-});
+// Spell casting is gated on the server (server_scripts/magic/magicTechEnsurer.js); PlayerEvents.spellPreCast
+// cannot be registered in a client script, so it is not repeated here.
 
 TimelessGunEvents.gunFire((event) => {
   const player = event.getShooter();

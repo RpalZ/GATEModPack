@@ -1,0 +1,35 @@
+{
+  "id": "gate_hollows",
+  "mobs": [
+    {
+      "mob_id": "alexscaves:underzealot",
+      "weight": 200
+    },
+    {
+      "mob_id": "alexscaves:watcher",
+      "weight": 80
+    },
+    {
+      "mob_id": "alexscaves:corrodent",
+      "weight": 150
+    },
+    {
+      "mob_id": "alexscaves:vesper",
+      "weight": 80
+    },
+    {
+      "mob_id": "minecraft:skeleton",
+      "weight": 150
+    },
+    {
+      "mob_id": "minecraft:creeper",
+      "weight": 100
+    }
+  ],
+  "tags": {
+    "tags": [
+      "map"
+    ]
+  },
+  "weight": 1000
+}
