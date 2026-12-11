@@ -14,3 +14,10 @@ StartupEvents.registry("item", (event) => {
     event.create(id).displayName(name).texture("kubejs:item/" + id).maxStackSize(16);
   });
 });
+
+// Gun Scrap: broken gun parts from bandits, pillagers and chests. Gun dealers in every village take it for ammo and
+// guns (Raya, 11 Dec 2026). Icon drawn for GATE (projects/gate/onboarding/icons.py in Automata).
+StartupEvents.registry("item", (event) => {
+  event.create("gun_scrap").displayName("Gun Scrap").texture("kubejs:item/gun_scrap").maxStackSize(64)
+    .tooltip(Text.gray("Trade it to a village Gun Dealer for ammo and guns."));
+});

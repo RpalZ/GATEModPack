@@ -1163,9 +1163,11 @@
 		}
 		{
 			description: [
-				"&6Before the Council sends you out, you must prove you can fight. A band of pillagers has betrayed the Pact. Hunt them down and take the first key.&r"
+				"&6Before the Council sends you out, you must prove you can fight. Bandits have taken the roads between the villages. Clear them out and take the first key.&r"
 				""
-				"&4&o\"If fifteen traitors can stop you, the Warden will not even notice you.\"&r&r"
+				"&4&o\"If ten bandits can stop you, the Warden will not even notice you.\"&r&r"
+				""
+				"&7Your Village Compass points to the nearest village (right-click it to search again). Walk the roads out of it: bandits wait there, and while this quest is open they find you sooner.&r"
 			]
 			dependencies: ["46B96E1D0D8B7BCA"]
 			entity_vis_size: 1.0f
@@ -1186,17 +1188,6 @@
 			}]
 			subtitle: "Prove Yourself."
 			tasks: [{
-				entity: "minecraft:pillager"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
 				icon: {
 					Count: 1
 					id: "minecraft:stone_sword"
@@ -1205,9 +1196,8 @@
 					}
 				}
 				id: "6083DDE285B4E762"
-				title: "Kill Pillagers"
-				type: "kill"
-				value: 15L
+				title: "Kill 10 Bandits"
+				type: "custom"
 			}]
 			title: "First Quest"
 			x: 6.5d
