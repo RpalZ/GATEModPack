@@ -34,8 +34,11 @@ notes = open(f"{dist}/notes.md").read() if os.path.exists(f"{dist}/notes.md") el
 meta = {"changelog": notes, "changelogType": "markdown", "displayName": f"GATE Beta {ver}", "releaseType": "beta",
         "gameVersions": mc[:1] + forge[:1]}
 client = f"{dist}/{P['exportName']}{ver}.zip"
-fid = upload(client, meta)
-print(f"Uploaded {os.path.basename(client)}: CurseForge file {fid}")
+if os.environ.get("CF_PARENT_FILE_ID"):   # the pack is already up: only attach the server pack
+    fid = int(os.environ["CF_PARENT_FILE_ID"])
+else:
+    fid = upload(client, meta)
+    print(f"Uploaded {os.path.basename(client)}: CurseForge file {fid}")
 server = f"{dist}/GATEServer{ver}.zip"
 if os.path.exists(server):
     sid = upload(server, {"changelog": f"Server pack for GATE Beta {ver}", "changelogType": "markdown",

@@ -38,6 +38,7 @@ rm -rf "$S/kubejs/client_scripts" "$S/kubejs/probe"
 echo "eula=true" > "$S/eula.txt"
 cat > "$S/server.properties" <<EOF
 online-mode=false
+server-port=${BOOT_PORT:-25599}
 level-seed=gate-ci
 view-distance=4
 simulation-distance=4

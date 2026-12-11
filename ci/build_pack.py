@@ -2,11 +2,13 @@
 """Build the GATE release files from the repository.
 usage: ci/build_pack.py VERSION OUT_DIR [PACK_DIR]
 Writes OUT_DIR/GATEBeta<VERSION>.zip (CurseForge modpack: manifest.json + overrides) and
-OUT_DIR/GATEServer<VERSION>.zip (dedicated server: mods without client-only ones, Forge installer, start scripts).
+OUT_DIR/GATEServer<VERSION>.zip (dedicated server: Forge installer, start scripts, and mods.txt, the download list of
+every server mod; start.sh/start.bat download them on the first start. CurseForge's upload API refuses files over
+about 500 MB, so the jars are not inside; a jar with no download source is shipped in mods/).
 Mods come from mods/.index (packwiz files, made by Prism); Modrinth-only ones use the CurseForge ids in ci/cf-ids/.
 A jar with no CurseForge id, or whose hash differs from its index file, is shipped inside the zip.
 Pack content (config, defaultconfigs, kubejs, resourcepacks, shaderpacks, tacz) is what git tracks, minus ci/packignore."""
-import hashlib, html, json, os, subprocess, sys, tomllib, urllib.request, zipfile
+import hashlib, html, json, os, subprocess, sys, tomllib, urllib.parse, urllib.request, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ver, out = sys.argv[1].removeprefix("v"), os.path.abspath(sys.argv[2])
@@ -79,18 +81,33 @@ if not os.path.exists(inst):
     req = urllib.request.Request(f"https://maven.minecraftforge.net/net/minecraftforge/forge/{F}/forge-{F}-installer.jar",
                                  headers={"User-Agent": "Mozilla/5.0 (pack build)"})  # Forge's maven refuses Python's default agent
     with urllib.request.urlopen(req, timeout=120) as r, open(inst, "wb") as f: f.write(r.read())
+def source(j):
+    """(url, hash type, hash) to download this exact jar, or None."""
+    t = idx.get(j) or cf.get(j)
+    p = f"{ROOT}/mods/{j}"
+    if t and not bad(t, p):
+        d = t["download"]
+        if d.get("url"): return d["url"], d["hash-format"], d["hash"]
+        if "curseforge" in t.get("update", {}):
+            fid = t["update"]["curseforge"]["file-id"]
+            return f"https://mediafilez.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(j)}", "sha1", digest(p, "sha1")
+    return None
 server = f"{out}/GATEServer{ver}.zip"
-n = 0
+n = 0; listed = []; bundled = []
 with zipfile.ZipFile(server + ".part", "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
     for j in alljars:
-        if j.endswith(".jar") and j not in skip and not ignored("mods/" + j): z.write(f"{ROOT}/mods/{j}", "mods/" + j); n += 1
+        if not j.endswith(".jar") or j in skip or ignored("mods/" + j): continue
+        src = source(j); n += 1
+        if src: listed.append("\t".join((*src, j)))
+        else: z.write(f"{ROOT}/mods/{j}", "mods/" + j); bundled.append(j)
+    z.writestr("mods.txt", "\n".join(listed) + "\n")
     for p in content:
         if p.startswith(("kubejs/client_scripts/", "resourcepacks/", "shaderpacks/")): continue
         z.write(f"{ROOT}/{p}", p)
-    for f in ("start.sh", "start.bat", "README-SERVER.txt", "user_jvm_args.txt"):
+    for f in ("start.sh", "start.bat", "install-mods.sh", "install-mods.ps1", "README-SERVER.txt", "user_jvm_args.txt"):
         info = zipfile.ZipInfo.from_file(f"{HERE}/server/{f}", f)
-        if f.endswith(".sh"): info.external_attr = 0o100755 << 16
+        info.external_attr = (0o100755 if f.endswith(".sh") else 0o100644) << 16
         z.writestr(info, open(f"{HERE}/server/{f}", "rb").read(), zipfile.ZIP_DEFLATED)
     z.write(inst, os.path.basename(inst))
 os.replace(server + ".part", server); os.remove(inst)
-print(f"{server}: {n} mods, {os.path.getsize(server) >> 20} MB")
+print(f"{server}: {n} mods ({len(listed)} downloaded on first start, bundled: {bundled}), {os.path.getsize(server) >> 20} MB")

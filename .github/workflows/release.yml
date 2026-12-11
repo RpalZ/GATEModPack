@@ -11,6 +11,9 @@ on:
       version:
         description: "Version, for example 0.4.0"
         required: true
+      parent_file_id:
+        description: "Only attach the server pack to this existing CurseForge file id (leave empty for a full upload)"
+        required: false
 
 permissions:
   contents: write
@@ -64,6 +67,7 @@ jobs:
       - name: Test the server pack
         run: |
           unzip -q dist/GATEServer*.zip -d "$RUNNER_TEMP/serverpack"
+          sh "$RUNNER_TEMP/serverpack/install-mods.sh"   # the first start downloads every mod, as on a player's server
           ci/server_boot.sh "$RUNNER_TEMP/serverpack" "$RUNNER_TEMP/boot" --link
         env:
           BOOT_RAM: 10G
@@ -97,4 +101,5 @@ jobs:
       - name: Upload
         env:
           CF_UPLOAD_TOKEN: ${{ secrets.CF_UPLOAD_TOKEN }}
+          CF_PARENT_FILE_ID: ${{ github.event.inputs.parent_file_id }}
         run: python3 ci/upload_curseforge.py "${{ needs.build.outputs.version }}" dist
