@@ -239,7 +239,9 @@
       "gate:spellcooldownreduction": true,
       "gate:aquaticbuffs": true,
       "gate:size_1_2": true,
-      "gate:size_1_1": true
+      "gate:size_1_1": true,
+      "gate:poseidon": true,
+      "gate:riptide": true
     },
     "gate:yeti": {
       "enabled": true,
@@ -253,7 +255,8 @@
       "gate:yetirage": true,
       "gate:yetihp": true,
       "gate:size_2": true,
-      "gate:size_1_3": true
+      "gate:size_1_3": true,
+      "gate:freezeimmune": true
     },
     "gate:dragonborne": {
       "enabled": true,
@@ -286,7 +289,9 @@
       "gate:spellcooldownreduction": true,
       "gate:aquaticbuffs": true,
       "gate:size_1_2": true,
-      "gate:size_1_1": true
+      "gate:size_1_1": true,
+      "gate:poseidon": true,
+      "gate:riptide": true
     },
     "origin:yeti": {
       "enabled": true,
@@ -300,7 +305,8 @@
       "gate:yetirage": true,
       "gate:yetihp": true,
       "gate:size_2": true,
-      "gate:size_1_3": true
+      "gate:size_1_3": true,
+      "gate:freezeimmune": true
     },
     "origin:dragonborne": {
       "enabled": true,
