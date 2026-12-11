@@ -1,0 +1,7 @@
+{
+  "name": "beans.gun.deagle_12g.name",
+  "display": "beans:deagle_12g_display",
+  "data": "beans:deagle_12g_data",
+  "tooltip": "beans.gun.deagle_12g.desc",
+  "type": "pistol"
+}

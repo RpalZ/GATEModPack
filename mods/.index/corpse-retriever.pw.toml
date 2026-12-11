@@ -1,0 +1,21 @@
+filename = 'corpsecommand-1.0.0-forge-1.20.1.jar'
+name = 'Corpse Retriever'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'corpsecommand-1.0.0-forge-1.20.1.jar'
+
+[download]
+hash = '67ef7b5ae2ef734bcef34695ba33bef87c7663e7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7453470
+project-id = 1427764
+
+[[x-prismlauncher-dependencies]]
+addonId = '316582'
+type = 'REQUIRED'

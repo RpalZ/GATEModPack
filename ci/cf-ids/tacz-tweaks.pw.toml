@@ -1,0 +1,13 @@
+name = "TaCZ Tweaks"
+filename = "tacz-tweaks-3.0.0-alpha.10+1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a565ea84174e140e6928d29de58fe305c3bf220a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8318383
+project-id = 1193263

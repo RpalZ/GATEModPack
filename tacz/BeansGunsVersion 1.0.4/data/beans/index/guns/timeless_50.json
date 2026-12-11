@@ -1,0 +1,7 @@
+{
+  "name": "beans.gun.timeless_50.name",
+  "display": "beans:timeless_50_display",
+  "data": "beans:timeless_50_data",
+  "tooltip": "beans.gun.timeless_50.desc",
+  "type": "pistol"
+}

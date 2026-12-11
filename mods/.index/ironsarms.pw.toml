@@ -1,0 +1,17 @@
+filename = 'IronsArms-1.20.1-3.0.6.jar'
+name = "[TaCZ] IronsArms - Iron's Spells 'n Spellbooks & Timeless and Classics Zero"
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'IronsArms-1.20.1-3.0.6.jar'
+
+[download]
+hash = 'a28d82c9bebcfd56f897ec1066c1455c42d54630'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7949129
+project-id = 1342532

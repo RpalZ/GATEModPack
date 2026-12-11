@@ -13,3 +13,10 @@
 !shaderpacks/**
 
 config/spark/**
+# CI/CD (11 Dec 2026): the workflows and their scripts, the packwiz index the release build reads
+# (CurseForge/Modrinth ids of every mod), the TaCZ gun packs that ship in the pack, and patch notes.
+!.github/**
+!ci/**
+!mods/.index/**
+!tacz/**
+!release-notes/**

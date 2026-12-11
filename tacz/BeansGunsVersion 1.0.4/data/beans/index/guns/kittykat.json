@@ -1,0 +1,8 @@
+{
+  "name": "beans.gun.kittykat.name",
+  "display": "beans:kittykat_display",
+  "data": "beans:kittykat_data",
+  "type": "rifle",
+  "tooltip": "beans.gun.kittykat.desc",
+  "sort": 3
+}

@@ -1,0 +1,7 @@
+{
+  "name": "maple.gun.deagled.name",
+  "display": "maple:deagle_diamond_display",
+  "data": "maple:deagle_diamond_data",
+  "tooltip": "maple.gun.deagled.desc",
+  "type": "pistol"
+ } 

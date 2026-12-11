@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "burnt:burnt_cave_vines",
+    "burnt:burnt_cave_vines_plant",
+    "burnt:smoldering_cave_vines",
+    "burnt:smoldering_cave_vines_plant",
+    "burnt:smoldering_azalea",
+    "burnt:burnt_azalea",
+    "burnt:burning_cave_vines_plant",
+    "undergarden:droopvine",
+    "undergarden:droopvine_plant",
+    "undergarden:mushroom_veil",
+    "undergarden:smogstem_leaves",
+    "undergarden:wigglewood_leaves",
+    "undergarden:grongle_leaves",
+    "undergarden:hanging_grongle_leaves",
+    "alexscaves:archaic_vine",
+    "alexscaves:archaic_vine_plant",
+    "burnt:smoldering_hay",
+    "burnt:burnt_hay",
+    "mowziesmobs:thatch_block",
+    "farmersdelight:straw_bale",
+    "alexscaves:fern_thatch"
+  ]
+}

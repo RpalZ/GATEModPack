@@ -1,0 +1,29 @@
+filename = 'tacz-tweaks-3.0.0-alpha.10+1.20.1-forge.jar'
+name = 'TaCZ Tweaks'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '3.0.0-alpha.10+1.20.1-forge'
+
+[download]
+hash = '2afdfc0c60464d4d86660386ef318146a157ffcbe4c7aacdaa361538be8c88450c0788e0286673f23ebbb31dfe70aae2ff802a2fbfe901eff31d812fb279a4f6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/H8peNuJG/versions/arow8rck/tacz-tweaks-3.0.0-alpha.10%2B1.20.1-forge.jar'
+
+[update.modrinth]
+mod-id = 'H8peNuJG'
+version = 'arow8rck'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'SzzJttH8'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'REQUIRED'

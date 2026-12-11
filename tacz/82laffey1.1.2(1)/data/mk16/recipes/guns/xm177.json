@@ -1,0 +1,27 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 29
+    },
+    {
+      "item": {
+        "tag": "forge:gems/lapis"
+      },
+      "count": 7
+    },
+    {
+      "item": {
+        "tag": "minecraft:logs"
+      },
+      "count": 7
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "mk16:xm177"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

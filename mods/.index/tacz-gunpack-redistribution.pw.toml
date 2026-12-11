@@ -1,0 +1,21 @@
+filename = 'tacz_gunpack_redistribution-1.0.0+mc1.20.1+tacz1.1.4-all.jar'
+name = 'TaCZ Gunpack Redistribution'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'tacz_gunpack_redistribution-1.0.0+mc1.20.1+tacz1.1.4-all.jar'
+
+[download]
+hash = '9c4db2e21d49bc42c22fce8b02b4f3f61b8a91ea'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6443194
+project-id = 1247309
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'

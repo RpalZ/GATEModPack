@@ -1,0 +1,48 @@
+{
+  "type": "block",
+  "blocks": [
+    "#tacztweaks:wood",
+    "#immersive_ballistic:wood",
+    "#tacztweaks:woods/wooden_door",
+    "#immersive_ballistic:woods/wooden_door"
+  ],
+  "block_break": {
+    "type": "dynamic_damage",
+    "multiplier": 0.12,
+    "drop": false,
+    "render_bullet_hole": true
+  },
+  "pierce": {
+    "render_bullet_hole": true,
+    "type": "damage",
+    "damage_multiplier": 0.55
+  },
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:9mm",
+      "tacz:45acp",
+      "tacz:357mag",
+      "tacz:50ae",
+      "tacz:57x28",
+      "tacz:46x30",
+      "ea:27kolibri",
+      "ea:17hmr",
+      "ea:22lr",
+      "ea:22hornet",
+      "ea:32acp",
+      "ea:380auto",
+      "ea:9x18",
+      "ea:9x21",
+      "ea:58x21",
+      "ea:357sig",
+      "ea:40sw",
+      "ea:10mm",
+      "ea:75fk",
+      "ea:44special",
+      "ea:44magnum",
+      "ea:454casull",
+      "ea:50gi"
+    ]
+  }
+}

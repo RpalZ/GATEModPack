@@ -1,0 +1,13 @@
+name = "HideHUD"
+filename = "hidehud-1.1-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ec3825681eb18f022db6529d3e8752b050aadc37"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6431079
+project-id = 1227414

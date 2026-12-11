@@ -1,0 +1,17 @@
+filename = 'emixx-forge-1.4.0.jar'
+name = 'EMI++ Backport'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'EMI++ Forge - 1.4.0'
+
+[download]
+hash = '23361abccf76787056a32cfb8c6f8424b81cfb34'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7937655
+project-id = 1411826

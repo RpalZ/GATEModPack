@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "burnt:sooty_mud_bricks",
+    "burnt:sooty_mud_brick_stairs",
+    "burnt:sooty_mud_brick_slab",
+    "burnt:sooty_mud_brick_wall",
+    "ars_elemental:everfull_urn"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "type": "whizz",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:556x45",
+      "tacz:58x42",
+      "tacz:762x54",
+      "tacz:762x39",
+      "tacz:545x39",
+      "tacz:308",
+      "beans:300_blk",
+      "mk16:545x39",
+      "mk16:602x41",
+      "ronmc:300blk",
+      "suffuse:12.7x55",
+      "suffuse:6x35mm",
+      "suffuse:boomstickshot",
+      "suffuse:545x39",
+      "ronmc:65x48",
+      "ea:300blk",
+      "ea:3030win",
+      "ea:338arc",
+      "ea:366tkm",
+      "ea:458hamr",
+      "ea:458socom",
+      "ea:50beowulf",
+      "ea:556x30",
+      "ea:602x41",
+      "ea:6arc",
+      "ea:792x33",
+      "ea:86blk",
+      "ea:9x39",
+      "ea:127x55",
+      "maxstuff:nails"
+    ]
+  },
+  "sounds": [
+    {
+      "threshold": 4.5,
+      "sound": {
+        "sound": "tacztweaks:bullets.flyby.rifle",
+        "volume": 0.6
+      }
+    }
+  ]
+}

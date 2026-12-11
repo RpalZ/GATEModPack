@@ -1,0 +1,35 @@
+{
+  "pack.beans.beansguns.name": "BeansGuns",
+  "pack.beans.beansguns.desc": "A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.",
+  
+  
+  "beans.gun.bca_bc15.name": "BCA BC-15",
+  "beans.gun.bca_bc10.name": "BCA BC-10",
+  "beans.gun.kittykat.name": "DPMS KittyKat",
+  "beans.gun.tti_2011.name": "Taran Tactical 2011",
+  "beans.gun.mdxu.name": "Maxim Defense | MDX Custom AR",
+  "beans.gun.deagle_12g.name": "12 Gauge Deagle",
+  "beans.gun.g19s.name": "Glock wit da switch",
+  "beans.gun.timeless_50.name": "Timeless 1911 .50",
+  "beans.gun.timeless_50_long.name": "Timeless 1911 .50 Long Barrel",
+  "beans.gun.ak_50.name": "The AK-50",
+  "beans.gun.ak47_ins.name": "Insurgent AK-47",
+  
+  "beans.ammo.300_blk.name": "§e.300 ACC Blackout",
+  "beans.ammo.12g_short.name": "§e 12 Gauge Short",
+  
+  
+  "beans.gun.tti_2011.desc": "John Wick's handgun of choice",
+  "beans.gun.mdxu.desc": "Tacticool.",
+  "beans.gun.kittykat.desc": "meow :3",
+  "beans.gun.bca_bc10.desc": "Side-charging AR-10 that packs a punch",
+  "beans.gun.g19s.desc": "The ATF hates this one simple trick",
+  "beans.gun.deagle_12g.desc": "Did you know that 12 gauge fits in a .50 cal? Well, now you do.",
+  "beans.gun.timeless_50.desc": "Two World Wars!!",
+  "beans.gun.timeless_50_long.desc": "Twice the barrel, twice the fun.",
+  "beans.gun.ak_50.desc": "Built from scratch by Brandon Herrera.",
+
+  
+  "beans.attachment.sight_rcr_dot.name": "RCR Mini Red Dot",
+  "beans.attachment.scope_lpvo.name" : "1-6 LPVO W/ Vortex red dot"
+}

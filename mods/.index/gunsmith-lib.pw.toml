@@ -1,0 +1,25 @@
+filename = 'gunsmithlib-forge-1.20.1-tacz1.1.8-6.1.0.jar'
+name = 'GunsmithLib'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'gunsmithlib-forge-1.20.1-tacz1.1.8-6.1.0.jar'
+
+[download]
+hash = '910d5a4e1be17c54cba1d26be85581ae301b744b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8241492
+project-id = 1264058
+
+[[x-prismlauncher-dependencies]]
+addonId = '979809'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'

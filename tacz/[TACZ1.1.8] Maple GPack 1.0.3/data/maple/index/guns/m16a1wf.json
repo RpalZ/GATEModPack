@@ -1,0 +1,8 @@
+{
+  "name": "maple.gun.m16a1wf.name",
+  "display": "maple:m16a1wf_display",
+  "data": "maple:m16a1wf_data",
+  "type": "rifle",
+  "tooltip": "maple.gun.m16a1wf.desc",
+  "sort": 2
+}

@@ -1,0 +1,21 @@
+filename = 'Dungeon-Realm-1.20.1-1.1.7.jar'
+name = 'Dungeon Realm'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Dungeon-Realm-1.20.1-1.1.7.jar'
+
+[download]
+hash = 'b8587edca6b12ceaf1d3b8d61e9f9143d98c83c8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7190357
+project-id = 1200770
+
+[[x-prismlauncher-dependencies]]
+addonId = '398780'
+type = 'REQUIRED'

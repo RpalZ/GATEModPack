@@ -1,0 +1,57 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:338",
+      "tacz:45_70",
+      "tacz:30_06",
+      "suffuse:.408ct",
+      "suffuse:6.8tvcm",
+      "ea:65creedmoor",
+      "ea:68tvcm",
+      "ea:300winmag",
+      "ea:338norma",
+      "ea:408cheytac",
+      "ea:416barrett",
+      "ea:458winmag",
+      "ea:792x57"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:log",
+    "#immersive_ballistic:log"
+  ],
+  "hit": [
+    {
+      "sound": "tacztweaks:blocks.wood_log.debris",
+      "volume": 2
+    },
+    {
+      "sound": "tacztweaks:bullets.impact.sniper",
+      "volume": 2,
+      "range": 88
+    },
+    {
+      "sound": "tacztweaks:bullets.ricochet.sniper",
+      "volume": 1,
+      "range": 5
+    }
+  ],
+  "pierce": [
+    {
+      "sound": "tacztweaks:blocks.wood_log.debris",
+      "volume": 2
+    },
+    {
+      "sound": "tacztweaks:bullets.impact.sniper",
+      "volume": 2,
+      "range": 88
+    },
+    {
+      "sound": "tacztweaks:bullets.ricochet.sniper",
+      "volume": 1,
+      "range": 5
+    }
+  ]
+}

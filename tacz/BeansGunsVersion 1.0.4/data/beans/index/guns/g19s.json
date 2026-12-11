@@ -1,0 +1,7 @@
+{
+  "name": "beans.gun.g19s.name",
+  "display": "beans:g19s_display",
+  "data": "beans:g19s_data",
+  "tooltip": "beans.gun.g19s.desc",
+  "type": "pistol"
+}

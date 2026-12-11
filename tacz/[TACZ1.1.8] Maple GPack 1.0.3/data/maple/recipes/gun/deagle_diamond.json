@@ -1,0 +1,29 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/gold"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "tag": "forge:gems/diamond"
+      },
+      "count": 36
+    },
+    {
+      "item": {
+        "tag": "forge:gems/emerald"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "maple:deagle_diamond",
+    "attachments": {
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

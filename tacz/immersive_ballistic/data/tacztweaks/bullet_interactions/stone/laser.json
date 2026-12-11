@@ -1,0 +1,27 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "maxstuff:laser"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:stone",
+    "#immersive_ballistic:stone",
+    "#tacztweaks:concrete",
+    "#immersive_ballistic:concrete"
+  ],
+  "block_break": {
+    "type": "fixed_damage",
+    "damage": 0.45,
+    "render_bullet_hole": true,
+    "drop": false
+  },
+  "pierce": {
+    "render_bullet_hole": true,
+    "type": "damage",
+    "damage_multiplier": 0.22,
+    "damage_falloff": 0.5
+  }
+}

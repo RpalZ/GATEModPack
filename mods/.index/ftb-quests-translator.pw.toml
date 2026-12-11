@@ -1,0 +1,25 @@
+filename = 'ftbquesttransl-1.20.1-forge-1.4.0.jar'
+name = 'FTB Quests Translator'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'FTB Quests Translator 1.4.0-1.20.1 (Forge)'
+
+[download]
+hash = 'a440ddfe3dba283a7d885dc09a28bc9416b725a3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7977172
+project-id = 1504552
+
+[[x-prismlauncher-dependencies]]
+addonId = '289412'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '404465'
+type = 'REQUIRED'
