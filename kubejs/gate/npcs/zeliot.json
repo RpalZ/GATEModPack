@@ -1,0 +1,206 @@
+{
+  "id": "zeliot",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Zeliot"
+  },
+  "name": "Zeliot",
+  "title": "The Thunderstruck",
+  "race": "stormkin",
+  "color": "5B6B8C",
+  "blip": {
+    "sound": "gate:dialogue.sharp",
+    "pitch": 1.05,
+    "vary": 0.04
+  },
+  "trade": "zeliot",
+  "tradeLine": "My powers? Only one worthy to wield the clouds can obtain...",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "Speak, mortal! I am @npc, the Thunderstruck, Lord of the High Storms!",
+        "...You may lower your hands. I only smite the cowardly, and you came here on purpose."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "The sky is loud again! Thunder everywhere! I may have caused some of it. I was celebrating."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "The final storm awaits you. Ride it, @player. Do not let it ride you."
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "The storms will not form near the Miasma. Nothing sparks there. Nothing at all. I do not like a quiet sky."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "Stormkin! Your hair stands up when you walk in. Excellent. What do you need?"
+        },
+        {
+          "say": "Speak, @player... I do not smite the brave, for I am @npc."
+        }
+      ],
+      "choices": [
+        {
+          "text": "I need your powers.",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "stormkin",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "Teach me to transform.",
+          "go": "become",
+          "if": {
+            "notRace": "stormkin"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "Storms do not sign treaties, yet here I stand. The humans caught our lightning and locked it in copper wire. An insult! Also clever. Mostly an insult.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "No spark of mana. The quietest race. I said it could not be them, because they cannot cast.",
+            "He could. That was the whole problem, wasn't it? He was the one human who could."
+          ]
+        },
+        {
+          "say": "Everything that lives gives off a spark of mana. The Warden gives none. I know only one race so quiet. But they cannot cast, so it cannot be them. Can it?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "stormkin"
+      },
+      "say": "That letter! He asked for one spark, to prove magic and machines could share a wire. We sent a lightning bolt instead. It missed by a hair.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You crackle nicely. Keep away from water."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "Humans catch lightning in little copper cages and make it carry messages. I hate it. I also read my messages."
+        },
+        {
+          "say": "A @race with a storm in their eyes. Or that is just the weather. Either way, I approve."
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "Becoming an elemental requires great grit. Hand me the lightning orb and 3 Nether Stars.",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "irons_spellbooks:lightning_upgrade_orb",
+              "race": "stormkin"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "Go! Strike true!"
+        },
+        {
+          "say": "Farewell! Mind the lightning. It is mine."
+        }
+      ]
+    }
+  }
+}

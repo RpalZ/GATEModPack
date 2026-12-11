@@ -1,0 +1,122 @@
+{
+  "id": "kaska",
+  "stockPer": "player",
+  "discount": {
+    "race": "angel",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 5,
+          "nbt": "{SchoolId:\"irons_spellbooks:holy\"}"
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_the_sands",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:scourge_of_the_sands",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:0b,data:[{index:0,id:\"traveloptics:stele_cascade\",locked:1b,level:6}],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "villager_spell_book",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:villager_spell_book",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:10,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "priest_helmet",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:priest_helmet",
+          "count": 1,
+          "nbt": "{Damage:0}"
+        }
+      ]
+    },
+    {
+      "id": "priest_chestplate",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:priest_chestplate",
+          "count": 1,
+          "nbt": "{Damage:0,\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "priest_leggings",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:priest_leggings",
+          "count": 1,
+          "nbt": "{Damage:0}"
+        }
+      ]
+    },
+    {
+      "id": "priest_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:priest_boots",
+          "count": 1,
+          "nbt": "{Damage:0}"
+        }
+      ]
+    }
+  ]
+}

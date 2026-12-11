@@ -1,0 +1,103 @@
+{
+  "id": "endronuscalia",
+  "stockPer": "player",
+  "discount": {
+    "race": "enderian",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 7,
+          "nbt": "{SchoolId:\"irons_spellbooks:ender\"}"
+        }
+      ]
+    },
+    {
+      "id": "abyssal_hide_armor_hat",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:abyssal_hide_armor_hat",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "abyssal_hide_armor_robe",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:abyssal_hide_armor_robe",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "abyssal_hide_armor_leggings",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:abyssal_hide_armor_leggings",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "abyssal_hide_armor_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:abyssal_hide_armor_boots",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "archive_of_abyssal_secrets",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:archive_of_abyssal_secrets",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:affinity_data\":{bonuses:{\"traveloptics:cursed_minefield\":1}},\"irons_spellbooks:spell_container\":{maxSpells:12,mustEquip:1b,data:[{index:0,id:\"traveloptics:shadowed_miasma\",locked:1b,level:3},{index:1,id:\"traveloptics:orbital_void\",locked:1b,level:5}],spellWheel:1b}}"
+        }
+      ]
+    }
+  ]
+}

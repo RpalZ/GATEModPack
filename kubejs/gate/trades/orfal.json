@@ -1,0 +1,106 @@
+{
+  "id": "orfal",
+  "stockPer": "player",
+  "discount": {
+    "race": "orc",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 6,
+          "nbt": "{SchoolId:\"irons_spellbooks:evocation\"}"
+        }
+      ]
+    },
+    {
+      "id": "evoker_spell_book",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:evoker_spell_book",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:10,mustEquip:1b,data:[{index:0,id:\"irons_spellbooks:fang_strike\",locked:1b,level:6},{index:1,id:\"irons_spellbooks:fang_ward\",locked:1b,level:4},{index:2,id:\"irons_spellbooks:summon_vex\",locked:1b,level:4}],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "archevoker_helmet",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:archevoker_helmet",
+          "count": 1,
+          "nbt": "{Damage:0}"
+        }
+      ]
+    },
+    {
+      "id": "archevoker_chestplate",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:archevoker_chestplate",
+          "count": 1,
+          "nbt": "{Damage:0,\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "archevoker_leggings",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:archevoker_leggings",
+          "count": 1,
+          "nbt": "{Damage:0}"
+        }
+      ]
+    },
+    {
+      "id": "archevoker_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:archevoker_boots",
+          "count": 1,
+          "nbt": "{Damage:0}"
+        }
+      ]
+    }
+  ]
+}
