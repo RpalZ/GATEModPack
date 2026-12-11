@@ -21,6 +21,42 @@
         }
       ],
       "stock": 4
+    },
+    {
+      "id": "powder_sticks",
+      "give": [
+        {
+          "item": "minecraft:stick",
+          "count": 16
+        },
+        {
+          "item": "minecraft:flint",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "minecraft:gunpowder",
+          "count": 3
+        }
+      ],
+      "stock": 4
+    },
+    {
+      "id": "powder_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        }
+      ],
+      "stock": 6
     }
   ]
 }
