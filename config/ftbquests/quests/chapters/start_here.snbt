@@ -97,7 +97,7 @@
 			description: [
 				"Time to start the story. In &6Main > Chapter I&r, read The Great War."
 				""
-				"You get a &6Village Compass&r. Roads lead out of villages, and bandits wait on the roads."
+				"You get a &6Village Compass&r that points to the next village. Follow the road there: bandits wait on the way."
 				"[ \"\", { \"text\": \"Open The Great War\", \"underlined\": \"true\", \"color\": \"gold\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"46B96E1D0D8B7BCA\" } } ]"
 			]
 			icon: "iceandfire:dread_portal"
@@ -112,7 +112,7 @@
 		{
 			dependencies: ["5A7A06006D1C9E40"]
 			description: [
-				"Kill 10 bandits. Walk the roads: while the quest is open, bandits find you sooner. They drop Gun Scrap, emeralds and sometimes their gun."
+				"Kill 10 bandits. Walk the roads: while the quest is open, bandits find you sooner. They drop their gun, their vest and Gun Scrap."
 				""
 				"[ \"\", { \"text\": \"Open the bandit quest\", \"underlined\": \"true\", \"color\": \"gold\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"79F4974E23BC93AA\" } } ]"
 			]

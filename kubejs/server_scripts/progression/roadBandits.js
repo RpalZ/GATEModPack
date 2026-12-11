@@ -24,7 +24,7 @@
   let WEAK = { "minecraft:gravel": 1, "minecraft:coarse_dirt": 1, "minecraft:rooted_dirt": 1, "minecraft:packed_mud": 1 };
 
   // Bandit weapons by rarity (Raya, 11 Dec 2026: "give them a variety of rare level weapons"): [weight, id, fire mode, magazine].
-  // A killed bandit drops its gun now and then (GUN_DROP_CHANCE), so the rare ones are worth hunting.
+  // A killed bandit drops its gun (empty) and its vest (Raya, 12 Dec 2026: "drop their vest and guns").
   let BANDIT_GUNS = [
     [14, "tacz:glock_17", "SEMI", 17], [12, "tacz:m1911", "SEMI", 7], [10, "tacz:cz75", "AUTO", 16], [10, "tacz:p320", "SEMI", 12],
     [10, "tacz:db_short", "SEMI", 2],
@@ -33,7 +33,6 @@
     [3, "tacz:ak47", "AUTO", 30], [2, "tacz:m4a1", "AUTO", 30], [2, "tacz:deagle", "SEMI", 7], [2, "tacz:spas_12", "SEMI", 5],
     [1, "tacz:hk416d", "AUTO", 30],
   ];
-  let GUN_DROP_CHANCE = 0.06;
 
   function pickGun() {
     let total = 0;
@@ -225,7 +224,7 @@
     });
   });
 
-  // Loot: bandits always drop scrap (and often emeralds and ammo), other pillagers and vindicators sometimes drop scrap.
+  // Loot: bandits always drop scrap, their gun and their vest (and often emeralds and ammo), other pillagers and vindicators sometimes drop scrap.
   EntityEvents.death((event) => {
     let mob = event.entity;
     let type = String(mob.type);
@@ -242,10 +241,12 @@
       let ammo = global.gateAmmoDropFor(killer);
       if (ammo) mob.block.popItem(ammo);
     }
-    if (bandit && Math.random() < GUN_DROP_CHANCE && mob.mainHandItem.id == "tacz:modern_kinetic_gun") {
+    if (bandit && mob.mainHandItem.id == "tacz:modern_kinetic_gun") {
       let gun = mob.mainHandItem.copy();
       gun.getOrCreateTag().putInt("GunCurrentAmmoCount", 0);
+      gun.getOrCreateTag().putBoolean("HasBulletInBarrel", false);
       mob.block.popItem(gun);
     }
+    if (bandit && !mob.chestArmorItem.isEmpty()) mob.block.popItem(mob.chestArmorItem.copy());
   });
 })();
