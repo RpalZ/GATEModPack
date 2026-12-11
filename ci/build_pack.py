@@ -76,7 +76,9 @@ skip = set(lines(f"{HERE}/client-only.txt"))
 F = f"{P['minecraft']}-{P['forge']}"
 inst = f"{out}/forge-{F}-installer.jar"
 if not os.path.exists(inst):
-    urllib.request.urlretrieve(f"https://maven.minecraftforge.net/net/minecraftforge/forge/{F}/forge-{F}-installer.jar", inst)
+    req = urllib.request.Request(f"https://maven.minecraftforge.net/net/minecraftforge/forge/{F}/forge-{F}-installer.jar",
+                                 headers={"User-Agent": "Mozilla/5.0 (pack build)"})  # Forge's maven refuses Python's default agent
+    with urllib.request.urlopen(req, timeout=120) as r, open(inst, "wb") as f: f.write(r.read())
 server = f"{out}/GATEServer{ver}.zip"
 n = 0
 with zipfile.ZipFile(server + ".part", "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
