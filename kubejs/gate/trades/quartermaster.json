@@ -24,6 +24,23 @@
       "stock": 4
     },
     {
+      "id": "9mm_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 5
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 48,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "stock": 4
+    },
+    {
       "id": "45acp",
       "give": [
         {
@@ -45,6 +62,23 @@
       "stock": 3
     },
     {
+      "id": "45acp_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 6
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 40,
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
       "id": "12g",
       "give": [
         {
@@ -54,6 +88,23 @@
         {
           "item": "minecraft:gunpowder",
           "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 24,
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
+      "id": "12g_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 6
         }
       ],
       "get": [
@@ -91,6 +142,23 @@
       "stock": 3
     },
     {
+      "id": "556_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 8
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 40,
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
       "id": "762",
       "give": [
         {
@@ -116,6 +184,23 @@
       "stock": 3
     },
     {
+      "id": "762_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 8
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 40,
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
       "id": "308",
       "give": [
         {
@@ -129,6 +214,27 @@
         {
           "item": "minecraft:iron_ingot",
           "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 24,
+          "nbt": "{AmmoId:\"tacz:308\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "308_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 10
         }
       ],
       "get": [
@@ -174,6 +280,27 @@
       "lock": "After Umvuthi"
     },
     {
+      "id": "3006_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 10
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 24,
+          "nbt": "{AmmoId:\"tacz:30_06\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
       "id": "40mm",
       "give": [
         {
@@ -187,6 +314,27 @@
         {
           "item": "minecraft:gold_ingot",
           "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 6,
+          "nbt": "{AmmoId:\"tacz:40mm\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "wither"
+      },
+      "lock": "After the Wither"
+    },
+    {
+      "id": "40mm_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 12
         }
       ],
       "get": [

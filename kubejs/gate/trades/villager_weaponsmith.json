@@ -24,6 +24,44 @@
       "stock": 6
     },
     {
+      "id": "9mm_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 24,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "stock": 6
+    },
+    {
+      "id": "9mm_coal",
+      "give": [
+        {
+          "item": "minecraft:coal",
+          "count": 8
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 16,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "stock": 4
+    },
+    {
       "id": "9mm_raw",
       "give": [
         {
@@ -66,6 +104,23 @@
       "stock": 4
     },
     {
+      "id": "45acp_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 20,
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        }
+      ],
+      "stock": 4
+    },
+    {
       "id": "12g",
       "give": [
         {
@@ -87,6 +142,44 @@
       "stock": 4
     },
     {
+      "id": "12g_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 12,
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ],
+      "stock": 4
+    },
+    {
+      "id": "12g_coal",
+      "give": [
+        {
+          "item": "minecraft:coal",
+          "count": 8
+        },
+        {
+          "item": "minecraft:flint",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 8,
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
       "id": "556",
       "give": [
         {
@@ -100,6 +193,27 @@
         {
           "item": "minecraft:iron_ingot",
           "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        }
+      ],
+      "stock": 3,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "556_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 6
         }
       ],
       "get": [
@@ -145,6 +259,27 @@
       "lock": "After Umvuthi"
     },
     {
+      "id": "762_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 6
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        }
+      ],
+      "stock": 3,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
       "id": "308",
       "give": [
         {
@@ -174,6 +309,27 @@
       "lock": "After the Wither"
     },
     {
+      "id": "308_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 8
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 16,
+          "nbt": "{AmmoId:\"tacz:308\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "wither"
+      },
+      "lock": "After the Wither"
+    },
+    {
       "id": "3006",
       "give": [
         {
@@ -187,6 +343,27 @@
         {
           "item": "minecraft:iron_ingot",
           "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 16,
+          "nbt": "{AmmoId:\"tacz:30_06\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "wither"
+      },
+      "lock": "After the Wither"
+    },
+    {
+      "id": "3006_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 8
         }
       ],
       "get": [
