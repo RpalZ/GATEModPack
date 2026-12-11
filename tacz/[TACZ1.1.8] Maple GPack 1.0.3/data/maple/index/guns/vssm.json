@@ -1,0 +1,8 @@
+{
+  "name": "maple.gun.vssm.name",
+  "display": "maple:vssm_display",
+  "data": "maple:vssm_data",
+  "type": "sniper",
+  "tooltip": "maple.gun.vss.desc",
+  "sort": 1
+}

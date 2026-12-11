@@ -1,0 +1,6 @@
+{
+  "name": "beans.attachment.scope_lpvo.name",
+  "display": "beans:scope_lpvo_display",
+  "data": "beans:scope_lpvo_data",
+  "type": "scope"
+}

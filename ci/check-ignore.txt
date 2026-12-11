@@ -1,0 +1,2 @@
+# Files the JSON/TOML check skips: valid for their mod, but not JSON (for example SNBT saved as .json).
+kubejs/config/superbwarfare/important.json

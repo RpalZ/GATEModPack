@@ -1,0 +1,85 @@
+# Release: push a tag like v0.4.0 on main (or run this by hand with a version).
+# Builds the CurseForge pack zip and the server pack, makes a GitHub Release, and then waits for Raya's
+# approval (the "curseforge" environment) before uploading the pack to CurseForge as a beta.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, for example 0.4.0"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build pack
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 0
+      - id: v
+        run: |
+          v="${{ github.event.inputs.version || github.ref_name }}"
+          echo "version=${v#v}" >> "$GITHUB_OUTPUT"
+      - name: Only from main
+        run: |
+          git fetch origin main
+          git merge-base --is-ancestor HEAD origin/main || { echo "::error::Releases are made from main; this commit is not on main."; exit 1; }
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: python3 ci/check.py
+      - name: List LFS files
+        run: git lfs ls-files --long | cut -d' ' -f1 | sort > .lfs-ids
+      - uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-ids') }}
+          restore-keys: lfs-
+      - run: git lfs pull
+      - name: Build zips
+        run: python3 ci/build_pack.py "${{ steps.v.outputs.version }}" dist
+      - name: Release notes
+        run: python3 ci/changelog.py "${{ steps.v.outputs.version }}" > dist/notes.md && cat dist/notes.md >> "$GITHUB_STEP_SUMMARY"
+      - name: GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="${{ steps.v.outputs.version }}"
+          gh release view "v$v" >/dev/null 2>&1 || gh release create "v$v" --target "$GITHUB_SHA" --title "GATE Beta $v" --notes-file dist/notes.md --prerelease
+          gh release upload "v$v" dist/*.zip --clobber
+
+  curseforge:
+    name: Upload to CurseForge
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: curseforge   # Settings > Environments > curseforge > Required reviewers: Raya. Nothing uploads before that click.
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Get the release files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="${{ needs.build.outputs.version }}"
+          gh release download "v$v" --pattern "*.zip" --dir dist
+          gh release view "v$v" --json body --jq .body > dist/notes.md
+      - name: Upload
+        env:
+          CF_UPLOAD_TOKEN: ${{ secrets.CF_UPLOAD_TOKEN }}
+        run: python3 ci/upload_curseforge.py "${{ needs.build.outputs.version }}" dist

@@ -1,0 +1,17 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:40mm",
+      "maxstuff:bannana",
+      "maxstuff:can_blanks"
+    ]
+  },
+  "block_break": {
+    "type": "never"
+  },
+  "pierce": {
+    "type": "never"
+  }
+}

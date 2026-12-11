@@ -1,0 +1,25 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "maxstuff:laser"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:metals/metal",
+    "#immersive_ballistic:metals/metal"
+  ],
+  "block_break": {
+    "type": "dynamic_damage",
+    "multiplier": 0.8,
+    "drop": false
+  },
+  "pierce": {
+    "render_bullet_hole": true,
+    "type": "damage",
+    "damage_multiplier": 1.15,
+    "conditional": false,
+    "damage_falloff": 0.5
+  }
+}

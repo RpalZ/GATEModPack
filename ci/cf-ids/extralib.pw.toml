@@ -1,0 +1,13 @@
+name = "ExtraLib"
+filename = "ExtraLib-3.0.3-1.20.1-Forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "86b208fcdcb8e8826b75fa3a7611d0246745fc55"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8026036
+project-id = 1083780

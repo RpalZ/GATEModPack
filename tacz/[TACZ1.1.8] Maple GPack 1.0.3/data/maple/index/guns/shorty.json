@@ -1,0 +1,8 @@
+{
+  "name": "maple.gun.shorty.name",
+  "display": "maple:shorty_display",
+  "data": "maple:shorty_data",
+  "type": "shotgun",
+  "tooltip": "maple.gun.shorty.desc",
+  "sort": 6
+}

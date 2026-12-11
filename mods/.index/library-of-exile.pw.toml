@@ -1,0 +1,18 @@
+filename = 'Library_of_Exile-1.20.1-2.1.5.jar'
+name = 'Library of Exile'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Library_of_Exile-1.20.1-2.1.5.jar'
+
+[download]
+hash = 'fd33c0e3c016f9c4e4db3ff7c626db314de9a3ad'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7167023
+project-id = 398780

@@ -1,0 +1,25 @@
+filename = 'maxstuff-1.8.2_ammofix.jar'
+name = '[Tacz]Maxstuff'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'maxstuff-1.8.2_ammofix.jar'
+
+[download]
+hash = '1c07484877d7a77b712da03a9a6e495d82665351'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8286279
+project-id = 1199923
+
+[[x-prismlauncher-dependencies]]
+addonId = '1166149'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'

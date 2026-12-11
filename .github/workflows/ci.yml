@@ -1,0 +1,73 @@
+# Checks every push and pull request: fast file checks, then a real Forge server boot with the pack.
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+    paths-ignore: ["**.md", "release-notes/**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: File checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: python3 ci/check.py
+
+  server-boot:
+    name: Server boot
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      # The mod jars live in Git LFS, which has a monthly download allowance: keep them in the Actions cache
+      # and only download the ones that changed.
+      - name: List LFS files
+        run: git lfs ls-files --long | cut -d' ' -f1 | sort > .lfs-ids
+      - uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-ids') }}
+          restore-keys: lfs-
+      - run: git lfs pull
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/boot/server/libraries
+          key: forge-${{ hashFiles('ci/pack.json') }}
+      - name: Boot the server
+        run: ci/server_boot.sh . "$RUNNER_TEMP/boot"
+        env:
+          BOOT_RAM: 10G
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: server-logs
+          path: |
+            ${{ runner.temp }}/boot/console.log
+            ${{ runner.temp }}/boot/server/logs/
+            ${{ runner.temp }}/boot/server/crash-reports/
+          if-no-files-found: ignore
+          retention-days: 14

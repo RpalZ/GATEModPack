@@ -1,0 +1,22 @@
+{
+  "type": "whizz",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:50bmg",
+      "ea:127x108",
+      "ea:145x114",
+      "ea:20x102",
+      "ea:950jdj"
+    ]
+  },
+  "sounds": [
+    {
+      "threshold": 10,
+      "sound": {
+        "sound": "tacztweaks:bullets.flyby.50bmg",
+        "volume": 2.0
+      }
+    }
+  ]
+}

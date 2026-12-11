@@ -1,0 +1,8 @@
+{
+  "name": "maple.gun.lr300.name",
+  "display": "maple:lr300_display",
+  "data": "maple:lr300_data",
+  "type": "rifle",
+  "tooltip": "maple.gun.lr300.desc",
+  "sort": 3
+}

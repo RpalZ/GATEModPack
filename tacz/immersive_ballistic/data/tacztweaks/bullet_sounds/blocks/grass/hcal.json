@@ -1,0 +1,64 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:50bmg",
+      "ea:127x108",
+      "ea:145x114",
+      "ea:20x102",
+      "ea:950jdj"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:grass",
+    "#immersive_ballistic:grass"
+  ],
+  "hit": [
+    {
+      "sound": "tacztweaks:blocks.grass.hit",
+      "volume": 0.55
+    },
+    {
+      "sound": "tacztweaks:bullets.impact.sniper",
+      "volume": 0.75,
+      "range": 88
+    },
+    {
+      "sound": "tacztweaks:bullets.ricochet.50bmg",
+      "volume": 2,
+      "range": 5
+    }
+  ],
+  "pierce": [
+    {
+      "sound": "tacztweaks:blocks.grass.hit",
+      "volume": 0.55
+    },
+    {
+      "sound": "tacztweaks:bullets.impact.sniper",
+      "volume": 0.75,
+      "range": 88
+    },
+    {
+      "sound": "tacztweaks:bullets.ricochet.50bmg",
+      "volume": 2,
+      "range": 5
+    }
+  ],
+  "break": [
+    {
+      "sound": "tacztweaks:blocks.grass.hit",
+      "volume": 0.55
+    },
+    {
+      "sound": "tacztweaks:bullets.impact.sniper",
+      "volume": 0.75,
+      "range": 88
+    },
+    {
+      "sound": "tacztweaks:blocks.grass.debris",
+      "volume": 0.8
+    }
+  ]
+}

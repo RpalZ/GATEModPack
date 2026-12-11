@@ -1,0 +1,8 @@
+{
+  "name": "maple.gun.ptr32.name",
+  "display": "maple:ptr32_display",
+  "data": "maple:ptr32_data",
+  "type": "rifle",
+  "tooltip": "maple.gun.ptr32.desc",
+  "sort": 1
+}

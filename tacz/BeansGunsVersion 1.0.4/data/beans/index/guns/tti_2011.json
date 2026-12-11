@@ -1,0 +1,7 @@
+{
+  "name": "beans.gun.tti_2011.name",
+  "display": "beans:tti_2011_display",
+  "data": "beans:tti_2011_data",
+  "tooltip": "beans.gun.tti_2011.desc",
+  "type": "pistol"
+}

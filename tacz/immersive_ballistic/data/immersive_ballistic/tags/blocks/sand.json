@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "undergarden:sediment",
+    "mowziesmobs:raked_sand",
+    "mowziesmobs:red_raked_sand",
+    "mekanism:block_salt",
+    "alexsmobs:sand_circle",
+    "alexsmobs:red_sand_circle",
+    "iceandfire:ash",
+    "superbwarfare:sandbag"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "maple.gun.ots23.name",
+  "display": "maple:ots23_display",
+  "data": "maple:ots23_data",
+  "tooltip": "maple.gun.ots23.desc",
+  "type": "pistol",
+  "sort": 7
+}
