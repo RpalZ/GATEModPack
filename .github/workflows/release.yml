@@ -52,6 +52,21 @@ jobs:
       - run: git lfs pull
       - name: Build zips
         run: python3 ci/build_pack.py "${{ steps.v.outputs.version }}" dist
+      # Test the server pack exactly as players download it: unzip it and boot it.
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/boot/server/libraries
+          key: forge-${{ hashFiles('ci/pack.json') }}
+      - name: Test the server pack
+        run: |
+          unzip -q dist/GATEServer*.zip -d "$RUNNER_TEMP/serverpack"
+          ci/server_boot.sh "$RUNNER_TEMP/serverpack" "$RUNNER_TEMP/boot" --link
+        env:
+          BOOT_RAM: 10G
       - name: Release notes
         run: python3 ci/changelog.py "${{ steps.v.outputs.version }}" > dist/notes.md && cat dist/notes.md >> "$GITHUB_STEP_SUMMARY"
       - name: GitHub Release
