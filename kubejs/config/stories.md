@@ -156,7 +156,7 @@ Every leader has two buttons for any player. Prometheus also has "I found a list
 | --- | --- |
 | Quest text, goals, rewards | In the game's quest editor, or `config/ftbquests/quests/chapters/` |
 | Trial kinds and kill counts, bonuses | `kubejs/server_scripts/ftbQuests/raceStories.js` (change the number in the quest text too) |
-| Leader dialogue | `kubejs/data/gate/structures/story/main/leaders_hallway.nbt`, then raise `$GameVersion` |
+| Leader and villager dialogue, trades | `kubejs/gate/npcs/` and `kubejs/gate/trades/` (see `kubejs/gate/README.md`); needs GATE Core 0.2.0. Leader positions and skins stay in `kubejs/data/gate/structures/story/main/leaders_hallway.nbt`, then raise `$GameVersion` |
 | `$GameVersion` | `kubejs/server_scripts/globals/main.js` |
 | Miasma numbers | Top of `kubejs/server_scripts/miasma/Corrupted.js` |
 | Questbook colors | `kubejs/assets/ftbquests/ftb_quests_theme.txt` |

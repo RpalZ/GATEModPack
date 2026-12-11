@@ -1,0 +1,85 @@
+{
+  "id": "prometheus",
+  "match": { "type": "easy_npc:humanoid", "name": "Prometheus" },
+  "name": "Prometheus",
+  "title": "The Human Ambassador",
+  "race": "human",
+  "color": "835432",
+  "blip": { "sound": "gate:dialogue.plain", "pitch": 0.82, "vary": 0.04 },
+  "trade": "prometheus",
+  "tradeLine": "Trade? Sure. Pick freely.",
+  "start": [
+    { "if": { "notSeen": "first" }, "go": "first" },
+    { "go": "hub" }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "So the Pact's envoy finally walks the Hall. I am @npc, ambassador of the human cities.",
+        "Nine leaders in this room have magic. I have a rifle and a seat at their table. Both took some fighting for."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        { "if": { "wardenDead": true }, "say": "The Miasma is gone and the Council is busy taking the credit. You and I know who paid for it, @player." },
+        { "if": { "chapter": "end" }, "say": "One door left, @player. Whatever waits behind it, the human cities stand with you." },
+        { "if": { "chapter": "three" }, "say": "My scouts say the Miasma thickens toward the End. The mages say the same thing, with more words." },
+        { "if": { "ownRace": true }, "say": "@player. Good to see a human face among all these wings and scales. What do you need?" },
+        { "say": "Greetings @player, I am @npc. What brings you here?" }
+      ],
+      "choices": [
+        { "text": "I come here to trade with you.", "do": { "trade": true } },
+        { "text": "The Great War?", "go": "war" },
+        { "text": "What is the Warden?", "go": "warden" },
+        { "text": "I found a list.", "go": "list", "if": { "raceQuest": ["human", 3] } },
+        { "text": "What do you make of me?", "go": "opinion" },
+        { "text": "I wish to be human.", "go": "become", "if": { "notRace": "human" } },
+        { "text": "Farewell.", "go": "farewell", "leave": true }
+      ]
+    },
+    "war": {
+      "say": "Nine races had magic. We had graves. So we burned our spellbooks and built guns. The Council calls that courage. I have read the list of scholars who refused to burn theirs. It was not a short list.",
+      "choices": [
+        { "text": "What is the Warden?", "go": "warden" },
+        { "text": "Back.", "go": "hub" }
+      ]
+    },
+    "warden": {
+      "variants": [
+        { "if": { "wardenDead": true }, "say": ["He was one of ours. A scholar from that list, the name we scratched out.", "We made him, @player, and you ended him. I will carry both."] },
+        { "say": "The mages say nothing living could fight without mana. @player, I fight without mana every day. I haven't told the Council that. I would rather be wrong." }
+      ],
+      "choices": [
+        { "text": "The Great War?", "go": "war" },
+        { "text": "Back.", "go": "hub" }
+      ]
+    },
+    "list": {
+      "do": { "met": "human" },
+      "say": "So you found it. My grandfather signed those orders. One name we scratched out ourselves, because he got away. I never asked where he ran to. I should have.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        { "if": { "ownRace": true }, "say": "You fight like the rest of us: tired, outnumbered and still standing. That is the human way, and I am proud of it." },
+        { "say": "A @race marching beside rifles. Ten years ago that would have started a riot. Today it gives me hope." }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "You would give up your magic for a rifle? Then bring me the legendary material pack and 3 Nether Stars, and the cities will call you one of their own.",
+      "choices": [
+        { "text": "Hand in the goods.", "do": { "raceChange": { "stars": 3, "item": "superbwarfare:legendary_material_pack", "race": "human" } } },
+        { "text": "Not yet.", "go": "hub" }
+      ]
+    },
+    "farewell": {
+      "random": [
+        { "say": "Keep your powder dry, @player." },
+        { "say": "Go well. Come back in one piece." },
+        { "if": { "time": "night" }, "say": "Mind the dark out there. It has more teeth than it used to." }
+      ]
+    }
+  }
+}

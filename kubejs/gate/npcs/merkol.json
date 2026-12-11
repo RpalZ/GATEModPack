@@ -1,0 +1,206 @@
+{
+  "id": "merkol",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Mer'Kol"
+  },
+  "name": "Mer'Kol",
+  "title": "The Seastriker",
+  "race": "merfolk",
+  "color": "3C44AA",
+  "blip": {
+    "sound": "gate:dialogue.bubbly",
+    "pitch": 1.0,
+    "vary": 0.04
+  },
+  "trade": "merkol",
+  "tradeLine": "Strength? With the power of Poseidon, I assure your growth.",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "Fish... I mean, welcome! Welcome to my little corner of the Hall. I am @npc, Seastriker of the Deep Courts.",
+        "Sorry. Old habit. Down below, 'fish' means hello. Up here it just means fish."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "The whales are singing again! New songs. Happy ones, mostly. One of them is about you."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "The last tide is going out, @player. Come back on the next one, alright?"
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "The whales are quiet again, @player. Quieter than before. The deep is waiting for something."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "Fish, friend! I mean... you know what I mean. Good to see fins up here."
+        },
+        {
+          "say": "Fish... I mean welcome, @player. My name is @npc. What can I get you today?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I seek more strength.",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "merfolk",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "I want to grow fins like you.",
+          "go": "become",
+          "if": {
+            "notRace": "merfolk"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "Fish... I mean, war is terrible. Human ships leaked oil for years. Sailors told stories too, of a mage with no country, paying for passage to anywhere. No port let that mage ashore.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "'Fading.' The whales sang it because he sang it first. A human on a raft, talking to the only ones who would listen.",
+            "I put him back on that raft. The tide was going out. I knew it was."
+          ]
+        },
+        {
+          "say": "When the Miasma reached the deep, our whales went silent. Then they sang one word, over and over. We had to ask a human what it meant. It means 'fading'."
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "merfolk"
+      },
+      "say": "My harbor log! Fish... forgive me. He paid with his last coin and no port would take him. So I put him back on the raft. The tide was going out.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You swim like a Deep Court guard. That is a compliment! Mostly."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "Humans leaked oil in our seas for years. Then one of them pulled my cousin out of a net. The sea is complicated."
+        },
+        {
+          "say": "A @race! You would make a terrible fish. I mean that kindly."
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "To grow fins you must be one with the water. Hand me the aqua orb and 3 Nether Stars.",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "traveloptics:aqua_upgrade_orb",
+              "race": "merfolk"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "Fish! I mean... goodbye!"
+        },
+        {
+          "say": "Swim safe, @player."
+        }
+      ]
+    }
+  }
+}

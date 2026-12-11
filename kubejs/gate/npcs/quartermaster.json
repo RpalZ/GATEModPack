@@ -1,0 +1,261 @@
+{
+  "id": "quartermaster",
+  "match": {
+    "type": "minecraft:wandering_trader"
+  },
+  "name": "Pact Quartermaster",
+  "title": "Supplies for the envoy",
+  "color": "4A6A8A",
+  "blip": {
+    "sound": "gate:dialogue.plain",
+    "pitch": 1.08,
+    "vary": 0.05
+  },
+  "trade": "quartermaster",
+  "tradeLine": "Copper's as good as coin. Powder's better.",
+  "start": [
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "hub": {
+      "random": [
+        {
+          "say": "Pact supplies, envoy. Rounds, powder, the odd grenade. Copper's as good as coin with me."
+        },
+        {
+          "say": "Quartermaster of the Pact, at your service. I go where the fighting is. Lately that's everywhere."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "I've got rounds for every barrel the Pact issues. Bring metal and powder."
+        },
+        {
+          "if": {
+            "race": [
+              "elf",
+              "vampire",
+              "orc",
+              "merfolk",
+              "dragonborne",
+              "angel",
+              "stormkin",
+              "yeti",
+              "enderian"
+            ]
+          },
+          "say": "Even mages run out of mana. Rounds never ask how you feel."
+        },
+        {
+          "if": {
+            "stage": "wither",
+            "chapter": "two"
+          },
+          "say": "Heard you took down the Wither. The grenade crates are open to you now."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "The End, eh? I'll sell you everything I've got. Pay me when you come back."
+        },
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "The war's over and I've still got a cart full of grenades. Want a discount?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Show me your supplies.",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "Your usual wares.",
+          "do": {
+            "vanilla": true
+          },
+          "if": {
+            "hasVanilla": true
+          }
+        },
+        {
+          "text": "Any news?",
+          "go": "news"
+        },
+        {
+          "text": "Goodbye.",
+          "go": "bye",
+          "leave": true
+        }
+      ]
+    },
+    "news": {
+      "random": [
+        {
+          "if": {
+            "nextStep": "umvuthi"
+          },
+          "say": "A trader swore he saw a masked king dancing in the savanna, with spear-folk all around him. He did not stay to watch."
+        },
+        {
+          "if": {
+            "nextStep": "umvuthi"
+          },
+          "say": "Pillagers came through with a strange green eye and torn journal pages. Whatever they were carrying, someone wanted it badly."
+        },
+        {
+          "if": {
+            "nextStep": "elder_guardian"
+          },
+          "say": "The fishermen won't leave the harbour. Something with one great eye has woken out in the deep water."
+        },
+        {
+          "if": {
+            "nextStep": "sandworm"
+          },
+          "say": "Caravans keep vanishing in the desert. The sand moves even when there's no wind. They call the thing the Sirok."
+        },
+        {
+          "if": {
+            "nextStep": "frostmaw"
+          },
+          "say": "Up in the snow, something huge sleeps in the ice. The hunters walk wide around it. The yeti say it's no relation."
+        },
+        {
+          "if": {
+            "nextStep": "catacombs"
+          },
+          "say": "There's a bounty on the Ashlord. He rules a ruined castle with an army of the dead. Used to be a Dragonborne general, they say."
+        },
+        {
+          "if": {
+            "nextStep": "forgotten_guardian"
+          },
+          "say": "Miners talk about a cave so deep it has its own sky. Something old guards the way down. Something forgotten."
+        },
+        {
+          "if": {
+            "nextStep": "wither"
+          },
+          "say": "My grandmother told me never to put three black skulls together. She never said why. I think you're about to find out."
+        },
+        {
+          "if": {
+            "nextStep": "ancient_remnant"
+          },
+          "say": "The mages say the Warden has lieutenants. One sleeps under the desert, in a pyramid nobody walks out of."
+        },
+        {
+          "if": {
+            "nextStep": "scylla"
+          },
+          "say": "There's an old acropolis above the sea. Sailors say a woman of the deep walks its halls now."
+        },
+        {
+          "if": {
+            "nextStep": "the_harbinger"
+          },
+          "say": "Have you heard of the Harbinger? It warns you before it comes. Somehow that's worse."
+        },
+        {
+          "if": {
+            "nextStep": "maledictus"
+          },
+          "say": "There are cursed ruins where the snow never melts. The elves laugh at the spells they find there. I don't laugh."
+        },
+        {
+          "if": {
+            "nextStep": "enraged_dead_king"
+          },
+          "say": "They buried a king with his crown and his name. The gravediggers say he's sitting up again."
+        },
+        {
+          "if": {
+            "nextStep": "fire_boss"
+          },
+          "say": "The Nether glows brighter at night lately. Something is gathering in the flames down there."
+        },
+        {
+          "if": {
+            "nextStep": "underworld_knight"
+          },
+          "say": "Helvar, the Underworld Knight. My father wouldn't even say the name. I just did. Don't tell him."
+        },
+        {
+          "if": {
+            "nextStep": "netherite_monstrosity"
+          },
+          "say": "A furnace with armour, walking the Nether. Someone built it. Who builds a thing like that?"
+        },
+        {
+          "if": {
+            "nextStep": "ignis"
+          },
+          "say": "They say a burning warrior guards the last eye, deep in the Nether. After that the trail goes quiet."
+        },
+        {
+          "if": {
+            "nextStep": "ender_dragon"
+          },
+          "say": "The Gate. Everyone talks about the Gate now. Nobody talks about what's past it."
+        },
+        {
+          "if": {
+            "nextStep": "ender_guardian"
+          },
+          "say": "Even with the dragon gone, the End still has teeth. A fortress that walks, they say."
+        },
+        {
+          "if": {
+            "nextStep": "dark_doppelganger"
+          },
+          "say": "A traveller came back from the End raving about a shadow wearing a face he knew. Said it moved too smoothly."
+        },
+        {
+          "if": {
+            "stage": "dark_doppelganger",
+            "wardenDead": false
+          },
+          "say": "There's talk of a temple at the very edge of everything, lined with books. Odd place for a monster to live."
+        },
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "The air smells clean again. My crops came up green this year. I hear we have you to thank."
+        },
+        {
+          "say": "Bread costs twice what it did before the Miasma. Everything does."
+        },
+        {
+          "say": "The guards doubled the night watch. Nobody sleeps well anymore."
+        },
+        {
+          "say": "My cousin joined the Pact's supply lines. She writes that the soldiers eat better than we do."
+        }
+      ],
+      "backTo": "hub",
+      "backText": "Thanks."
+    },
+    "bye": {
+      "random": [
+        {
+          "say": "Keep your powder dry, envoy."
+        },
+        {
+          "say": "Pact's counting on you."
+        },
+        {
+          "say": "I'll be on the road. Find me."
+        }
+      ]
+    }
+  }
+}

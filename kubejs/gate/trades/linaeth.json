@@ -1,0 +1,103 @@
+{
+  "id": "linaeth",
+  "stockPer": "player",
+  "discount": {
+    "race": "elf",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 6,
+          "nbt": "{SchoolId:\"irons_spellbooks:nature\"}"
+        }
+      ]
+    },
+    {
+      "id": "tome_of_abyssal_flora",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tome_of_abyssal_flora",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:12,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "tectonic_crest_armor_helmet",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tectonic_crest_armor_helmet",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "tectonic_crest_armor_chestplate",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tectonic_crest_armor_chestplate",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "tectonic_crest_armor_leggings",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tectonic_crest_armor_leggings",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "tectonic_crest_armor_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tectonic_crest_armor_boots",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

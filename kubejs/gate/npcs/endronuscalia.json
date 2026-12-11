@@ -1,0 +1,206 @@
+{
+  "id": "endronuscalia",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Endronuscalia"
+  },
+  "name": "Endronuscalia",
+  "title": "The End Loyalist",
+  "race": "enderian",
+  "color": "8932B8",
+  "blip": {
+    "sound": "gate:dialogue.hollow",
+    "pitch": 0.85,
+    "vary": 0.04
+  },
+  "trade": "endronuscalia",
+  "tradeLine": "Exchange for my powers? You are either brave or... special. In a different way, of course.",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "Welcome, Visitor. We heard you coming. We hear most things.",
+        "I am @npc. The Void sends its regards. It sends them to everyone, but most do not listen."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "The counting has stopped. For the first time in a hundred years, the Void is silent. It is... strange to miss it."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "The door you seek leads to us, Visitor. Do not fear the quiet. Fear what fills it."
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "The counting in the dark is louder now. It is close to a number it has been waiting for."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "Ah. A Listener. You hear it too, don't you, @player? Speak."
+        },
+        {
+          "say": "Welcome, Visitor. What do you need of me?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Let's exchange.",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "enderian",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "I want to join the Void.",
+          "go": "become",
+          "if": {
+            "notRace": "enderian"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "The Void took no side. We listened. Thousands fell screaming into the dark, and none of them lasted. Well... one did. That one did not scream. It asked questions.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "The one who asked questions, the one who did not scream. He was a human mage, and he counted so he would not forget who he was.",
+            "In the end he forgot anyway. We only listened."
+          ]
+        },
+        {
+          "say": "We heard your Warden long before it had a name. It counts, you know. In the dark, over and over, as if afraid to lose its place. Gods do not count, @player."
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "enderian"
+      },
+      "say": "A Listener's notes. A hundred years it asked us the way out. We knew the way. We only wished to hear what it would ask next.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You stand very still, Listener. Good. The Void respects stillness."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "Humans are loud. Even their silence is loud. We find them very easy to listen to."
+        },
+        {
+          "say": "A @race. You smell of sunlight. It will wear off."
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "One with the Void you desire? Very well, @player. Hand me the ender orb and 3 Nether Stars.",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "irons_spellbooks:ender_upgrade_orb",
+              "race": "enderian"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "Go. We will be listening."
+        },
+        {
+          "say": "Until the dark speaks again, Visitor."
+        }
+      ]
+    }
+  }
+}

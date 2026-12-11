@@ -1,0 +1,206 @@
+{
+  "id": "linaeth",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Linaeth"
+  },
+  "name": "Linaeth",
+  "title": "The Forest Guardian",
+  "race": "elf",
+  "color": "5E7C16",
+  "blip": {
+    "sound": "gate:dialogue.airy",
+    "pitch": 1.15,
+    "vary": 0.04
+  },
+  "trade": "linaeth",
+  "tradeLine": "How flattering... It seems you are quite interesting...",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "Oh, my... the Pact's envoy, in my own hall. I am @npc, guardian of the elder forests.",
+        "Walk softly while you are here. The roots under this floor are older than the Pact, and they listen."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "The forests are breathing again. I owe you more than a song, @player, though a song is what I have."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "The forests are holding their breath. Whatever you face next, they are waiting for you to come home."
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "The leaves are falling out of season, @player. The forests feel the Miasma before we do."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "Child of the forest. The trees have spoken of you, @player. What do you need?"
+        },
+        {
+          "say": "My my... What called you here, @player? I am @npc. What is it you need?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I need to learn your arts.",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "elf",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "Let me walk with nature.",
+          "go": "become",
+          "if": {
+            "notRace": "elf"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "We sang for peace for a hundred years. The humans answered with gunfire. Once, a hooded stranger begged us to teach them. A human, wanting magic! We laughed. They thanked us anyway. I still remember that.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "A human. Of course it was a human: the hooded stranger who sang one verse, badly, and made a flower open.",
+            "We laughed, and he never forgot it. Neither will I."
+          ]
+        },
+        {
+          "say": "Its spells are ugly things, forced together like gears. Real magic grows. This was built. I cannot imagine what sort of creature would even try."
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "elf"
+      },
+      "say": "The songbook... I wrote that page. He sang us one verse of his own, quite badly, and a flower opened. I told everyone it was the wind.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You move like the old hunters did. Quiet, patient, and a little too proud. I approve."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "A human who listens before shooting. I have met three in my life. You are the fourth."
+        },
+        {
+          "say": "A @race with forest earth on their boots. You are learning, @player."
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "Oh my... You wish to walk with nature? Then hand me the nature orb and 3 Nether Stars.",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "irons_spellbooks:nature_upgrade_orb",
+              "race": "elf"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "May the roots keep you, @player."
+        },
+        {
+          "say": "Go gently. The forest will know if you don't."
+        }
+      ]
+    }
+  }
+}

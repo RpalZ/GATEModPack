@@ -1,0 +1,26 @@
+{
+  "id": "villager_fletcher",
+  "stockPer": "entity",
+  "offers": [
+    {
+      "id": "powder_flint",
+      "give": [
+        {
+          "item": "minecraft:flint",
+          "count": 4
+        },
+        {
+          "item": "minecraft:coal",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "minecraft:gunpowder",
+          "count": 3
+        }
+      ],
+      "stock": 4
+    }
+  ]
+}
