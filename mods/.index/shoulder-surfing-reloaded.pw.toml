@@ -1,0 +1,17 @@
+filename = 'ShoulderSurfing-Forge-1.20.1-4.22.3.jar'
+name = 'Shoulder Surfing Reloaded'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20', '1.20.1', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.20.1-4.22.3+forge'
+
+[download]
+hash = 'f1ca1b9339246348fa1cc329329f4737d173416fffcc469734133300502a3d619b6c07b845b32ac3aea2f4375873e6f8210016bc52fb5f6f5b555233aaa8dfad'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kepjj2sy/versions/HWJNv2Cx/ShoulderSurfing-Forge-1.20.1-4.22.3.jar'
+
+[update.modrinth]
+mod-id = 'kepjj2sy'
+version = 'HWJNv2Cx'

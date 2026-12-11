@@ -1,0 +1,40 @@
+{
+  "type": "block",
+  "blocks": [
+    "#tacztweaks:concrete",
+    "#immersive_ballistic:concrete"
+  ],
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:9mm",
+      "tacz:45acp",
+      "tacz:357mag",
+      "tacz:50ae",
+      "tacz:57x28",
+      "tacz:46x30",
+      "ea:27kolibri",
+      "ea:17hmr",
+      "ea:22lr",
+      "ea:22hornet",
+      "ea:32acp",
+      "ea:380auto",
+      "ea:9x18",
+      "ea:9x21",
+      "ea:58x21",
+      "ea:357sig",
+      "ea:40sw",
+      "ea:10mm",
+      "ea:75fk",
+      "ea:44special",
+      "ea:44magnum",
+      "ea:454casull",
+      "ea:50gi"
+    ]
+  },
+  "block_break": {
+    "type": "dynamic_damage",
+    "multiplier": 0.003,
+    "drop": false
+  }
+}

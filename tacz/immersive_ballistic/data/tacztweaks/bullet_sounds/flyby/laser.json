@@ -1,0 +1,18 @@
+{
+  "type": "whizz",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "maxstuff:laser"
+    ]
+  },
+  "sounds": [
+    {
+      "threshold": 10,
+      "sound": {
+        "sound": "tacztweaks:bullets.flyby.50bmg",
+        "volume": 2
+      }
+    }
+  ]
+}

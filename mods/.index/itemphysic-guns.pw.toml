@@ -1,0 +1,17 @@
+filename = 'itemphysicguns-1.0.3-7686b43.jar'
+name = 'ItemPhysic Guns'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'itemphysicguns-1.0.3-7686b43.jar'
+
+[download]
+hash = '109c8d57603fe4e1a464c3e4a876eb41ea56d5fd'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7853450
+project-id = 1451825

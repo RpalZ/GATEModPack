@@ -1,0 +1,13 @@
+name = "Structurify - Structure Control"
+filename = "structurify-forge-2.0.19+mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1b5b1bfbde958acaa8429d340e9dbd04870d4d58"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7714836
+project-id = 1087551

@@ -1,0 +1,17 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:40mm",
+      "maxstuff:bannana",
+      "maxstuff:can_blanks"
+    ]
+  },
+  "hit": {
+    "particle": "minecraft:block %s",
+    "count": 1,
+    "speed": 5,
+    "force": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "slot": "mk16:attachment/slot/6x5",
+  "model": "mk16:attachment/6x5_geo",
+  "texture": "mk16:attachment/uv/6x5",
+  "show_muzzle": true,
+  "sounds": {
+    "install": "tacz:attachments/bayonet_install",
+    "uninstall": "tacz:attachments/bayonet_uninstall"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "beans:ammo/12g_short",
+  "texture": "beans:ammo/uv/12g_short",
+  "slot": "beans:ammo/slot/12g_short",
+  "shell": {
+    "model": "beans:shell/12g_short_shell",
+    "texture": "beans:shell/12g_short_shell"
+  },
+  "tracer_color": "#FF3030",
+  "transform": {
+    "scale": {
+      "thirdperson": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "ground": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "fixed": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    }
+  }
+}

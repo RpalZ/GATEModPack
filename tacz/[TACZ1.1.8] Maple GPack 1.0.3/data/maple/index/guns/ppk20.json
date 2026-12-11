@@ -1,0 +1,8 @@
+{
+  "name": "maple.gun.ppk20.name",
+  "display": "maple:ppk20_display",
+  "data": "maple:ppk20_data",
+  "type": "smg",
+  "tooltip": "maple.gun.ppk20.desc",
+  "sort": 2
+}

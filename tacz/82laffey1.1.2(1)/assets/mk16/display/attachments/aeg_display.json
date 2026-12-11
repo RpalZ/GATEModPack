@@ -1,0 +1,9 @@
+{
+  "slot": "mk16:attachment/slot/aeg",
+  "model": "mk16:attachment/aeg_geo",
+  "texture": "mk16:attachment/uv/aeg",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

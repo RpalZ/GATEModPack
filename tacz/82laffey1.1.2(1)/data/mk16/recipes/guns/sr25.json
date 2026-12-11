@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:gems/diamond"
+      },
+      "count": 12
+    },
+    {
+      "item": {
+        "tag": "forge:ingots/gold"
+      },
+      "count": 58
+    },
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 200
+    },
+    {
+      "item": {
+        "tag": "forge:rods/blaze"
+      },
+      "count": 6
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "mk16:sr25"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

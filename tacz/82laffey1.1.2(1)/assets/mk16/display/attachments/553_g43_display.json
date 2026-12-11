@@ -1,0 +1,19 @@
+{
+  "slot": "mk16:attachment/slot/553_g43",
+  "model": "mk16:attachment/553_g43_geo",
+  "texture": "mk16:attachment/uv/553_g43",
+  "lod": {
+    "model": "mk16:attachment/lod/m2",
+    "texture": "mk16:attachment/lod/m2"
+  },
+  "zoom": [
+    3.25
+  ],
+  "scope": true,
+  "sight": false,
+  "fov": 35.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

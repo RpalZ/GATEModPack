@@ -1,0 +1,21 @@
+filename = 'taczaddon.jar'
+name = 'TACZ-addon'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'taczaddon-1.20.1-1.1.8-hotfix2-for-old-soph.jar'
+
+[download]
+hash = '9da63fb941e3fe720b778c1ded2dd78ff74d51fe'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8241181
+project-id = 1238419
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'

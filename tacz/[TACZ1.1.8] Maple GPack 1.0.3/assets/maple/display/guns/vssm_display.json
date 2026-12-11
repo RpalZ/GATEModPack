@@ -1,0 +1,59 @@
+{
+  "model": "maple:gun/vssm_geo",
+  "texture": "maple:gun/uv/vssm_texture",
+  "lod": {
+    "model": "maple:gun/lod/lod_vss",
+    "texture": "maple:gun/lod/lod_vss"
+  },
+  "hud": "maple:gun/hud/vssm_hud",
+  "slot": "maple:gun/slot/vssm_icon",
+  "animation": "maple:vss",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "maple:vss_state_machine",
+  "transform": {
+    "scale": {
+      "thirdperson": [0.6, 0.6, 0.6],
+      "ground": [0.6, 0.6, 0.6],
+      "fixed": [1.2, 1.2, 1.2]
+    }
+  },
+  "muzzle_flash": {
+    "texture": "tacz:flash/common_muzzle_flash",
+    "scale": 0
+  },
+  "iron_zoom": 1.33,
+  "zoom_model_fov": 60,
+  "shell": {
+    "initial_velocity": [5, 2, 1],
+    "random_velocity": [1, 1, 0.25],
+    "acceleration": [0.0, -10, 0.0],
+    "angular_velocity": [360, -1200, 90],
+    "living_time": 1.0
+  },
+  "sounds": {
+    "shoot": "maple:ksv/ksv_silence",
+    "shoot_3p": "maple:ksv/ksv_silence_3p",
+    "draw": "maple:ksv/ksv_draw",
+    "put_away": "maple:ksv/ksv_put_away",
+    "dry_fire": "tacz:dry_fire",
+    "fire_select": "tacz:fire_select",
+    "head_hit": "tacz:head_hit",
+    "flesh_hit": "tacz:flesh_hit",
+    "kill": "tacz:kill",
+    "melee_push": "tacz:melee_stock/melee_stock_01",
+    "melee_stock": "tacz:melee_stock/melee_stock_03"
+  },
+  "offhand_show": {
+    "pos": [0, 19, 4],
+    "rotate": [0, 0, 60],
+    "scale": [0.5, 0.5, 0.5]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [0, 19, 3],
+      "rotate": [-180, 0, 120],
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

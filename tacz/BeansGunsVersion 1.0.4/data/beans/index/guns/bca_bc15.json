@@ -1,0 +1,7 @@
+{
+  "name": "beans.gun.bca_bc15.name",
+  "display": "beans:bca_bc15_display",
+  "data": "beans:bca_bc15_data",
+  "tooltip": "beans.gun.bca_bc15.desc",
+  "type": "rifle"
+}

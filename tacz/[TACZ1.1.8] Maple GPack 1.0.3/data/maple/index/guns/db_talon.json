@@ -1,0 +1,8 @@
+{
+  "name": "maple.gun.dbtalon.name",
+  "display": "maple:db_talon_display",
+  "data": "maple:db_talon_data",
+  "type": "shotgun",
+  "tooltip": "maple.gun.dbtalon.desc",
+  "sort": 1
+}

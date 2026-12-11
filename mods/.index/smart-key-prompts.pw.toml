@@ -1,0 +1,21 @@
+filename = 'smartkeyprompts-forge-1.20.1-1.1.3-hotfix-all.jar'
+name = 'Smart Key Prompts'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'smartkeyprompts-forge-1.20.1-1.1.3-hotfix-all.jar'
+
+[download]
+hash = 'fb320b43a89b80deb38c1f9e9fb47b778ead43c5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7862414
+project-id = 1300195
+
+[[x-prismlauncher-dependencies]]
+addonId = '1319210'
+type = 'REQUIRED'

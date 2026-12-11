@@ -1,0 +1,26 @@
+{
+  "pack.beans.beansguns.name": "林本的枪",
+  "pack.beans.beansguns.desc": "紀律良好的民兵隊伍，對於一個自由國家的安全實屬必要；人民持有和攜帶武器的權利，不得予以侵犯。",
+  
+  "beans.gun.bca_bc15.name": "BCA BC-15",
+  "beans.gun.bca_bc10.name": "BCA BC-10",
+  "beans.gun.kittykat.name": "DPMS KittyKat",
+  "beans.gun.tti_2011.name": "Taran Tactical Pit Viper",
+  "beans.gun.mdxu.name": "Maxim Defense | MDX Custom AR",
+  "beans.gun.deagle_12g.name": "12 Gauge Deagle",
+  "beans.gun.g19s.name": "Glock wit da switch",
+  "beans.gun.timeless_50.name": "Timeless 1911 .50",
+  
+  "beans.ammo.300_blk.name": "§e.300 ACC Blackout",
+  "beans.ammo.12g_short.name": "§e 12 Gauge Short",
+  
+  
+  "beans.gun.tti_2011.desc": "John Wick's handgun of choice",
+  "beans.gun.mdxu.desc": "Tacticool.",
+  "beans.gun.kittykat.desc": "meow :3",
+  "beans.gun.bca_bc10.desc": "Side-charging AR-10 that packs a punch",
+  "beans.gun.g19s.desc": "The ATF hates this one simple trick",
+  
+  "beans.attachment.sight_rcr_dot.name": "RCR Mini Red Dot",
+  "beans.attachment.sight_lpvo.name" : "1-6 LPVO W/ Vortex red dot"
+}

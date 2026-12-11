@@ -1,0 +1,30 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:50bmg",
+      "ea:127x108",
+      "ea:145x114",
+      "ea:20x102",
+      "ea:950jdj"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:stone",
+    "#immersive_ballistic:stone",
+    "#tacztweaks:concrete",
+    "#immersive_ballistic:concrete"
+  ],
+  "block_break": {
+    "type": "fixed_damage",
+    "damage": 0.3,
+    "render_bullet_hole": true,
+    "drop": false
+  },
+  "pierce": {
+    "render_bullet_hole": true,
+    "type": "damage",
+    "damage_multiplier": 0.14
+  }
+}

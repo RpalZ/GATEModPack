@@ -1,0 +1,17 @@
+filename = 'ExtraLib-3.0.3-1.20.1-Forge.jar'
+name = 'ExtraLib'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.0.3'
+
+[download]
+hash = '30f2b6104c7e29c276bdf1091720b03ab2def732815282cd6591a6d3265cc5bdfb938a97a4af21682ccc26ea349eab5b1a4516988a9a3e6ad28d543edb95f147'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/2GNqVOLH/versions/RkqcKOlm/ExtraLib-3.0.3-1.20.1-Forge.jar'
+
+[update.modrinth]
+mod-id = '2GNqVOLH'
+version = 'RkqcKOlm'

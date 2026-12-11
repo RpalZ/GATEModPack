@@ -1,0 +1,17 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:40mm",
+      "maxstuff:bannana",
+      "maxstuff:can_blanks"
+    ]
+  },
+  "hit": [
+    {
+      "sound": "tacztweaks:silence",
+      "volume": 0.1
+    }
+  ]
+}
