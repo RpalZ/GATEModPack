@@ -35,8 +35,8 @@ JAVA=~/.jabba/jdk/temurin@17.0.19/bin/java BOOT_RAM=5G ci/server_boot.sh PACK_DI
    ```
 
    You can also run "Release" by hand in the Actions tab.
-3. GitHub builds `GATEBeta<version>.zip` (CurseForge format) and `GATEServer<version>.zip`, and makes a GitHub pre-release with both, plus the notes and the commits since the last tag.
-4. The "Upload to CurseForge" job waits for approval: open the run and click **Review deployments > Approve**. Only then is the pack uploaded to CurseForge as a beta, with the server pack as its additional file.
+3. GitHub builds `GATEBeta<version>.zip` (CurseForge format) and `GATEServer<version>.zip`, and makes a GitHub release with both, plus the notes and the commits since the last tag.
+4. The "Upload to CurseForge" job waits for approval: open the run and click **Review deployments > Approve**. Only then is the pack uploaded to CurseForge as a release, with the server pack as its additional file.
 
 ## Files
 

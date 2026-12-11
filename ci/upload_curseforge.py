@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Upload a built pack to CurseForge as a beta, then the server pack as its additional file.
+"""Upload a built pack to CurseForge as a release, then the server pack as its additional file.
 usage: ci/upload_curseforge.py VERSION DIST_DIR
 Needs CF_UPLOAD_TOKEN (an Upload API token from https://legacy.curseforge.com/account/api-tokens) and the
 project id in ci/pack.json ("curseforgeProjectId") or CF_PROJECT_ID. Never logs the token."""
@@ -31,7 +31,7 @@ versions = call("/game/versions")
 mc = [v["id"] for v in versions if v["name"] == P["minecraft"]]
 forge = [v["id"] for v in versions if v["name"] == "Forge"]
 notes = open(f"{dist}/notes.md").read() if os.path.exists(f"{dist}/notes.md") else f"GATE Beta {ver}"
-meta = {"changelog": notes, "changelogType": "markdown", "displayName": f"GATE Beta {ver}", "releaseType": "beta",
+meta = {"changelog": notes, "changelogType": "markdown", "displayName": f"GATE Beta {ver}", "releaseType": "release",
         "gameVersions": mc[:1] + forge[:1]}
 client = f"{dist}/{P['exportName']}{ver}.zip"
 if os.environ.get("CF_PARENT_FILE_ID"):   # the pack is already up: only attach the server pack
@@ -42,7 +42,7 @@ else:
 server = f"{dist}/GATEServer{ver}.zip"
 if os.path.exists(server):
     sid = upload(server, {"changelog": f"Server pack for GATE Beta {ver}", "changelogType": "markdown",
-                          "displayName": f"GATE Server {ver}", "releaseType": "beta", "parentFileID": fid})
+                          "displayName": f"GATE Server {ver}", "releaseType": "release", "parentFileID": fid})
     print(f"Uploaded {os.path.basename(server)}: CurseForge file {sid} (server pack of {fid})")
 with open(os.environ.get("GITHUB_STEP_SUMMARY", os.devnull), "a") as f:
     f.write(f"### CurseForge\nUploaded GATE Beta {ver} as file {fid}. It shows after CurseForge's review.\n")
