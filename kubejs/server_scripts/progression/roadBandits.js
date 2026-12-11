@@ -1,5 +1,6 @@
 // Bandits along the roads (Raya, 11 Dec 2026: "bandits to spawn along the road. they can only spawn if the player is
-// following along the road"). RoadWeaver builds the roads; this script spots them by their blocks under the player.
+// following along the road"). RoadWeaver builds the roads and answers "is this spot on a road" (RoadPositionQuery);
+// the road blocks under the player are a fallback.
 // A player who keeps walking a road for ROAD_BLOCKS blocks may be ambushed ahead by 2-3 bandits with guns. Never near a
 // village, never more often than COOLDOWN. Bandits are Easy NPC humans (real player skins, so TaCZ's gun pose shows; Raya:
 // "the gun animation dont work on them bandits" as pillagers). Easy NPC only picks the target; entity/gunners.js keeps
@@ -9,8 +10,8 @@
 (function initializeRoadBandits() {
   let $Attributes = Java.loadClass("net.minecraft.world.entity.ai.attributes.Attributes");
   let CHECK_TICKS = 40;
-  let ROAD_BLOCKS = 120; // blocks walked along a road before an ambush can happen
-  let MIN_STREAK = 8; // checks in a row on the road (16 s)
+  let ROAD_BLOCKS = 100; // blocks walked along a road before an ambush can happen
+  let MIN_STREAK = 6; // checks on the road (12 s)
   let AMBUSH_CHANCE = 0.2; // per check once the above are met
   let COOLDOWN_TICKS = 20 * 60 * 6;
   // While the first story quest (kill 10 bandits, progression/banditHunt.js) is open, ambushes come much sooner.
@@ -53,8 +54,39 @@
     return 0;
   }
 
-  // On a road: the block underfoot is road, and the 5x5 patch around it is mostly road with some strong road blocks.
+  let $RoadQuery = null;
+  try {
+    $RoadQuery = Java.loadClass("net.shiroha233.roadweaver.persistence.RoadPositionQuery");
+  } catch (error) {
+    console.error(`[RoadBandits] RoadWeaver's road lookup not found, using road blocks only: ${error}`);
+  }
+
+  // On a RoadWeaver road (the spot under the player or one block around it).
+  function onRoadWeaverRoad(player) {
+    if (!$RoadQuery) return false;
+    let feet = player.blockPosition();
+    for (let dy = -1; dy <= 0; dy++) {
+      for (let dx = -1; dx <= 1; dx++) {
+        for (let dz = -1; dz <= 1; dz++) {
+          if ($RoadQuery.isOnRoad(player.level, feet.offset(dx, dy, dz))) return true;
+        }
+      }
+    }
+    return false;
+  }
+
   function onRoad(player) {
+    try {
+      if (onRoadWeaverRoad(player)) return true;
+    } catch (error) {
+      console.error(`[RoadBandits] road lookup: ${error}`);
+      $RoadQuery = null;
+    }
+    return onRoadBlocks(player);
+  }
+
+  // Fallback: the block underfoot is road, and the 5x5 patch around it is mostly road with some strong road blocks.
+  function onRoadBlocks(player) {
     let level = player.level;
     let x = Math.floor(player.x), y = Math.floor(player.y - 0.2), z = Math.floor(player.z);
     if (roadKind(level.getBlock(x, y, z).id) == 0 && roadKind(level.getBlock(x, y + 1, z).id) == 0) return false;
@@ -184,8 +216,14 @@
 
   global.gateSpawnBandits = spawnBandits;
   global.gateOnRoad = onRoad;
+  global.gateOnRoadWeaverRoad = onRoadWeaverRoad;
 
-  let state = {}; // uuid -> { x, z, streak, walked, next }
+  let state = {}; // uuid -> { x, z, streak, walked, next, misses }
+  global.gateRoadBanditState = (uuid, reset) => {
+    if (reset) delete state[uuid];
+    let s = state[uuid];
+    return s ? { streak: s.streak, walked: Math.round(s.walked), misses: s.misses, next: s.next, moved: Math.round(s.moved || 0) } : null;
+  };
 
   ServerEvents.tick((event) => {
     let server = event.server;
@@ -194,17 +232,28 @@
       if (player.isSpectator() || player.isCreative()) return;
       if (String(player.level.dimension) != "minecraft:overworld") return;
       let uuid = String(player.uuid);
-      let s = state[uuid] || (state[uuid] = { x: player.x, z: player.z, streak: 0, walked: 0, next: 0 });
+      let s = state[uuid] || (state[uuid] = { x: player.x, z: player.z, streak: 0, walked: 0, next: 0, misses: 0 });
       let dx = player.x - s.x, dz = player.z - s.z;
       let moved = Math.sqrt(dx * dx + dz * dz);
       s.x = player.x;
       s.z = player.z;
-      // Riding counts (horses on roads); teleports do not.
-      if (moved > 60 || moved < 1.5 || !onRoad(player)) {
+      s.moved = moved;
+      // Riding counts (horses on roads); teleports do not. Standing still pauses the count; one check off the road
+      // (a bridge, a bend, stepping aside) is forgiven, two in a row start it over.
+      if (moved > 60) {
         s.streak = 0;
         s.walked = 0;
         return;
       }
+      if (moved < 1.5) return;
+      if (!onRoad(player)) {
+        if (++s.misses >= 2) {
+          s.streak = 0;
+          s.walked = 0;
+        }
+        return;
+      }
+      s.misses = 0;
       s.streak++;
       s.walked += moved;
       let hunt = global.gateBanditHunting && global.gateBanditHunting(player);

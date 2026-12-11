@@ -104,11 +104,41 @@
     if (amount != event.getBaseAmount()) event.setBaseAmount(amount);
   });
 
+  // Guard Villagers gives a guard its melee goal for anything that is not a bow or crossbow, so with a gun it ran up to
+  // targets and swung (Raya, 12 Dec 2026: "the guard villagers still fight like they have melee"). Goals are not saved,
+  // so the melee goal is taken out every time a guard loads (Moonlight makes Mob.goalSelector public); this script
+  // keeps the guard GUARD_RANGE blocks from its target and strafes, like the bandits.
+  let GUARD_RANGE = [6, 16];
+
+  function removeMelee(guard) {
+    let goals = [];
+    guard.goalSelector.getAvailableGoals().forEach((wrapped) => {
+      if (String(wrapped.getGoal().getClass().getName()).indexOf("GuardMeleeGoal") >= 0) goals.push(wrapped.getGoal());
+    });
+    goals.forEach((goal) => guard.goalSelector.removeGoal(goal));
+    return goals.length;
+  }
+
+  global.gateGuardMeleeGoals = function (guard) {
+    let names = [];
+    guard.goalSelector.getAvailableGoals().forEach((wrapped) => names.push(String(wrapped.getGoal().getClass().getSimpleName())));
+    return names;
+  };
+
   // Guards: re-equip once, the first time each guard is seen (new villages and old ones).
   EntityEvents.spawned("guardvillagers:guard", (event) => {
     let guard = event.entity;
-    if (guard.persistentData.getBoolean("gateGunner")) return;
-    global.gateMakeGunner(guard, pick(GUARD_GUNS), GUARD_ARMOR, { delay: 12, spread: 1.5 });
+    try {
+      removeMelee(guard);
+    } catch (error) {
+      console.error(`[Gunners] guard melee goal: ${error}`);
+    }
+    if (!guard.persistentData.getBoolean("gateGunner")) {
+      global.gateMakeGunner(guard, pick(GUARD_GUNS), GUARD_ARMOR, { delay: 12, spread: 1.5, keepDistance: GUARD_RANGE });
+    } else if (!(guard.persistentData.getDouble("gateGunnerMax") > 0)) {
+      guard.persistentData.putDouble("gateGunnerMin", GUARD_RANGE[0]);
+      guard.persistentData.putDouble("gateGunnerMax", GUARD_RANGE[1]);
+    }
   });
 
   let drawn = {}; // uuid -> true once the gun is drawn this session (TaCZ keeps that only in memory)

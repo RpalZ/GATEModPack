@@ -1,10 +1,9 @@
 // The first story quest ("First Quest", Main > Chapter I) asks for 10 road bandits (Raya, 12 Dec 2026: "change the
 // first quest to kill bandits instead of pillagers"). Pillagers lived in camps that could be 1,000+ blocks away (Raya,
 // 11 Dec 2026: "pillagers are hard and far away to find"); bandits wait on the roads between villages.
-// While the quest is open:
-// - a Village Compass points to the next village (players start in one; Raya, 12 Dec 2026: "players alredy spawn in a
-//   village"), so following it walks the road between the two, where bandits wait. Right-click to search again;
-// - road ambushes come sooner (progression/roadBandits.js asks global.gateBanditHunting).
+// A Village Compass (given with the quest book, see the tick below) points to the next village (players start in one;
+// Raya, 12 Dec 2026: "players alredy spawn in a village"), so following it walks the road between the two, where bandits
+// wait. Right-click to search again. While the quest is open, road ambushes come sooner (progression/roadBandits.js asks global.gateBanditHunting).
 // The quest's custom task counts the player's bandit kills (persistentData gateBanditKills, kept by roadBandits.js).
 (function initializeBanditHunt() {
   let INTRO_QUEST = "46B96E1D0D8B7BCA"; // "The Great War"
@@ -103,10 +102,10 @@
     player.tell(Text.gold(`The next village is about ${distance} blocks away. Follow the road there: bandits wait on the way.`));
   }
 
-  function giveCompass(player) {
+  function giveCompass(player, quiet) {
     let village = findVillage(player);
     if (!village) {
-      player.tell(Text.gray("No other village nearby. Any road will do: bandits wait on them."));
+      if (!quiet) player.tell(Text.gray("No other village nearby. Any road will do: bandits wait on them."));
       return false;
     }
     player.give(compassFor(village));
@@ -134,15 +133,18 @@
     player.addItemCooldown(item.item, 100);
   });
 
+  // The compass comes with the quest book, once the race is picked (player/firstSteps.js sets gateQuestBookGiven;
+  // Raya, 12 Dec 2026: "where is the village compass"), or when the bandit quest opens for older players. Until
+  // RoadWeaver has built a road from the player's village, it tries again every 30 s.
   ServerEvents.tick((event) => {
-    if (event.server.tickCount % 40 != 0) return;
+    if (event.server.tickCount % 600 != 0) return;
     event.server.players.forEach((player) => {
       if (!inOverworld(player) || player.isSpectator()) return;
       let data = player.persistentData;
-      if (data.getBoolean("gateVillageCompassGiven") || !hunting(player)) return;
+      if (data.getBoolean("gateVillageCompassGiven")) return;
+      if (!data.getBoolean("gateQuestBookGiven") && !hunting(player)) return;
+      if (!giveCompass(player, true)) return;
       data.putBoolean("gateVillageCompassGiven", true);
-      player.tell(Text.red("Bandits hold the roads. Kill ten of them."));
-      giveCompass(player);
     });
   });
 
