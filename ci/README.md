@@ -56,4 +56,4 @@ JAVA=~/.jabba/jdk/temurin@17.0.19/bin/java BOOT_RAM=5G ci/server_boot.sh PACK_DI
 
 1. **Settings > Environments > New environment** `curseforge`. Under "Required reviewers", add yourself.
 2. In that environment, add a secret `CF_UPLOAD_TOKEN`: an upload token from your CurseForge account's API tokens page. It is stored encrypted; nobody can read it back.
-3. Put the pack's CurseForge project id in `pack.json` (`curseforgeProjectId`).
+3. The project id (1533109, from the CurseForge page) is already in `pack.json`.
