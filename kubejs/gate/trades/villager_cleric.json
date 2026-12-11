@@ -41,6 +41,22 @@
         }
       ],
       "stock": 4
+    },
+    {
+      "id": "powder_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        }
+      ],
+      "stock": 6
     }
   ]
 }
