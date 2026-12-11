@@ -1,0 +1,148 @@
+{
+  "id": "sirith",
+  "stockPer": "player",
+  "discount": {
+    "race": "dragonborne",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 7,
+          "nbt": "{SchoolId:\"irons_spellbooks:fire\"}"
+        }
+      ]
+    },
+    {
+      "id": "blaze_spell_book",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:blaze_spell_book",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:10,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "dragonegg_red",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "iceandfire:dragonegg_red",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "dragonegg_blue",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "iceandfire:dragonegg_blue",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "dragonegg_black",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "iceandfire:dragonegg_black",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "tectonic_crest_armor_helmet",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tectonic_crest_armor_helmet",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "tectonic_crest_armor_chestplate",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tectonic_crest_armor_chestplate",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "tectonic_crest_armor_leggings",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tectonic_crest_armor_leggings",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "tectonic_crest_armor_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:tectonic_crest_armor_boots",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

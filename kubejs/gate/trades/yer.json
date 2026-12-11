@@ -1,0 +1,118 @@
+{
+  "id": "yer",
+  "stockPer": "player",
+  "discount": {
+    "race": "yeti",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 6,
+          "nbt": "{SchoolId:\"irons_spellbooks:ice\"}"
+        }
+      ]
+    },
+    {
+      "id": "cryostorm_bracelet",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:cryostorm_bracelet",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "ice_spell_book",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:ice_spell_book",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:12,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "cursed_wraithguard_crown",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:cursed_wraithguard_crown",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "cursed_wraithguard_chestplate",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:cursed_wraithguard_chestplate",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "cursed_wraithguard_spectral_wrapping",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:cursed_wraithguard_spectral_wrapping",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "cursed_wraithguard_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:cursed_wraithguard_boots",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

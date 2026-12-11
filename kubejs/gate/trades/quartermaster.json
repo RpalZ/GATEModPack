@@ -1,0 +1,222 @@
+{
+  "id": "quartermaster",
+  "stockPer": "entity",
+  "offers": [
+    {
+      "id": "9mm",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 8
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 48,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "stock": 4
+    },
+    {
+      "id": "45acp",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 8
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 5
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 40,
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
+      "id": "12g",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 6
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 24,
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
+      "id": "556",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 8
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 40,
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
+      "id": "762",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 8
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 40,
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        }
+      ],
+      "stock": 3
+    },
+    {
+      "id": "308",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 6
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 24,
+          "nbt": "{AmmoId:\"tacz:308\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "3006",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 6
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 24,
+          "nbt": "{AmmoId:\"tacz:30_06\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "40mm",
+      "give": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 8
+        },
+        {
+          "item": "minecraft:gold_ingot",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 6,
+          "nbt": "{AmmoId:\"tacz:40mm\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "wither"
+      },
+      "lock": "After the Wither"
+    },
+    {
+      "id": "powder",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "minecraft:gunpowder",
+          "count": 6
+        }
+      ],
+      "stock": 4
+    }
+  ]
+}

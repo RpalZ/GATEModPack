@@ -1,0 +1,206 @@
+{
+  "id": "villager_weaponsmith",
+  "stockPer": "entity",
+  "offers": [
+    {
+      "id": "9mm",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 6
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 24,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "stock": 6
+    },
+    {
+      "id": "9mm_raw",
+      "give": [
+        {
+          "item": "minecraft:raw_copper",
+          "count": 8
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 16,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "stock": 4
+    },
+    {
+      "id": "45acp",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 6
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 20,
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        }
+      ],
+      "stock": 4
+    },
+    {
+      "id": "12g",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 5
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 12,
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ],
+      "stock": 4
+    },
+    {
+      "id": "556",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 8
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        }
+      ],
+      "stock": 3,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "762",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 8
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        }
+      ],
+      "stock": 3,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "308",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 6
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 16,
+          "nbt": "{AmmoId:\"tacz:308\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "wither"
+      },
+      "lock": "After the Wither"
+    },
+    {
+      "id": "3006",
+      "give": [
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 6
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 16,
+          "nbt": "{AmmoId:\"tacz:30_06\"}"
+        }
+      ],
+      "stock": 2,
+      "if": {
+        "stage": "wither"
+      },
+      "lock": "After the Wither"
+    }
+  ]
+}

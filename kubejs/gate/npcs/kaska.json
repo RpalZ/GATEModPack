@@ -1,0 +1,206 @@
+{
+  "id": "kaska",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Kaska"
+  },
+  "name": "Kaska",
+  "title": "The Angelic Paladin",
+  "race": "angel",
+  "color": "3AB3DA",
+  "blip": {
+    "sound": "gate:dialogue.airy",
+    "pitch": 1.32,
+    "vary": 0.04
+  },
+  "trade": "kaska",
+  "tradeLine": "Power? With my blessings you shall come forth in victory.",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "Oh, dear. The Pact's envoy, here at last. I am @npc, Paladin of the High Temple.",
+        "I have prayed for your road every morning. I hope it has been kind to you."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "I felt it when he fell. The grief lifted, like a bell going quiet. Thank you for looking, @player. I know you did."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "Go with every blessing I have. And when you reach the end, remember what I asked of you. Look before you strike."
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "When I pray over the Miasma now, the grief is louder. Something in it is tired, @player. So very tired."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "Child of the heavens. Your wings carry you well, @player. How may I serve?"
+        },
+        {
+          "say": "Oh dear @player, I am @npc. Speak your will and I shall fulfill it."
+        }
+      ],
+      "choices": [
+        {
+          "text": "I need more power...",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "angel",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "I want to ascend.",
+          "go": "become",
+          "if": {
+            "notRace": "angel"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "We believed heaven chose our side. So did everyone. A human once begged at our temple for shelter from their own kind. I said a people who threw away magic had no soul to save. I was very young.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "A human. The one who begged at our temple for shelter from his own kind.",
+            "I said a people who threw away magic had no soul to save. I wrote it in the gate log myself. I will not forget it."
+          ]
+        },
+        {
+          "say": "I prayed over the Miasma and expected hatred. I felt grief. I have told no one else. Please, @player, when you find it, look before you strike."
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "angel"
+      },
+      "say": "The gate log. My writing was neater then. I wrote 'no soul' beside his name so the others would not have to feel it. So I would not have to.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You shine, @player. Do not let anyone tell you that is vanity."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "The humans gave up their magic and kept their courage. I was taught they had no souls. I was taught wrong."
+        },
+        {
+          "say": "A @race walking under the heavens. You are welcome here, always."
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "Ascend to become one with the heavens? Bring me the holy orb and 3 Nether Stars.",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "irons_spellbooks:holy_upgrade_orb",
+              "race": "angel"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "Go in light, @player."
+        },
+        {
+          "say": "The heavens keep you. I will ask them to."
+        }
+      ]
+    }
+  }
+}

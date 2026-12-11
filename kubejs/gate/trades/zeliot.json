@@ -1,0 +1,133 @@
+{
+  "id": "zeliot",
+  "stockPer": "player",
+  "discount": {
+    "race": "stormkin",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 5,
+          "nbt": "{SchoolId:\"irons_spellbooks:lightning\"}"
+        }
+      ]
+    },
+    {
+      "id": "essence_of_the_storm",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "cataclysm:essence_of_the_storm",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "hydrocharge_bracelet",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:hydrocharge_bracelet",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "the_diamantic_archive",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:the_diamantic_archive",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:12,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "mechanized_exoskeleton_helmet",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:mechanized_exoskeleton_helmet",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "mechanized_exoskeleton_chestplate",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:mechanized_exoskeleton_chestplate",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "mechanized_exoskeleton_leggings",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:mechanized_exoskeleton_leggings",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "mechanized_exoskeleton_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:mechanized_exoskeleton_boots",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

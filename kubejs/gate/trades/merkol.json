@@ -1,0 +1,103 @@
+{
+  "id": "merkol",
+  "stockPer": "player",
+  "discount": {
+    "race": "merfolk",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 5,
+          "nbt": "{SchoolId:\"traveloptics:aqua\"}"
+        }
+      ]
+    },
+    {
+      "id": "codex_of_the_crushing_depths",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:codex_of_the_crushing_depths",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:affinity_data\":{bonuses:{\"traveloptics:vortex_of_the_deep\":1}},\"irons_spellbooks:spell_container\":{maxSpells:12,mustEquip:1b,data:[{index:0,id:\"traveloptics:aqua_missiles\",locked:1b,level:6}],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "riptide_sovereign_hat",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:riptide_sovereign_hat",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "riptide_sovereign_fincloak",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:riptide_sovereign_fincloak",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "riptide_sovereign_leggings",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:riptide_sovereign_leggings",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "riptide_sovereign_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:riptide_sovereign_boots",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

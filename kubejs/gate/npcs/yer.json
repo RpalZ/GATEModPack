@@ -1,0 +1,206 @@
+{
+  "id": "yer",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Ye'R"
+  },
+  "name": "Ye'R",
+  "title": "The Forsaken Yeti",
+  "race": "yeti",
+  "color": "BFD3DC",
+  "blip": {
+    "sound": "gate:dialogue.rough",
+    "pitch": 0.72,
+    "vary": 0.04
+  },
+  "trade": "yer",
+  "tradeLine": "You wish to trade? Warriors are quite simple once they seek power.",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "Rahhh! ...Just kidding. You should see your face. I am @npc.",
+        "They call me the Forsaken Yeti. Sounds grand. Mostly it means nobody visits."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "It's warm out there now. Real warm. Not empty-house cold. You did that, little one."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "Last stretch, eh? If you need a big furry wall to hide behind, I'll pretend I didn't hear you ask."
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "My fur stands up every night now. The Miasma is close to something big, @player. Bigger than me, even."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "A fellow yeti! Finally someone who doesn't complain about the cold. What do you need?"
+        },
+        {
+          "say": "Rahhh, just kidding. I am @npc. Your request, @player?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Trade me.",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "yeti",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "Tell me how to become a yeti.",
+          "go": "become",
+          "if": {
+            "notRace": "yeti"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "We sat out most of the war. Too hot. One winter a stranger came to our gate, half frozen, carrying more books than food. The elders said no. By morning there were only footprints. I wanted to open that gate.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "That stranger at our gate, half frozen, carrying more books than food... it was him.",
+            "I had the key in my paw. I keep thinking about that key."
+          ]
+        },
+        {
+          "say": "People say it feels nothing. I don't buy it. The Miasma is cold, but not winter cold. It's cold like an empty house."
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "yeti"
+      },
+      "say": "Where'd you dig that up? I was on the gate that night. I had the key in my paw. The elders said no, and I was cold, so I went to bed. I kept the key.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You've got good fur and better manners. The elders would like you. I'm not telling them, though."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "Humans! Tiny, cold all the time, and somehow still the bravest idiots on the mountain."
+        },
+        {
+          "say": "A @race up here? You'll want a coat. Two coats."
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "It's going to be cold, you know? Anyway, bring me the ice orb and hand me 3 Nether Stars.",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "irons_spellbooks:ice_upgrade_orb",
+              "race": "yeti"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "Stay warm. Or don't. I'm not your mother."
+        },
+        {
+          "say": "Off you go. Mind the snow, it bites."
+        }
+      ]
+    }
+  }
+}

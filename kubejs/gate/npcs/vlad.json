@@ -1,0 +1,206 @@
+{
+  "id": "vlad",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Vlad"
+  },
+  "name": "Vlad",
+  "title": "The Dracula",
+  "race": "vampire",
+  "color": "7A1E2A",
+  "blip": {
+    "sound": "gate:dialogue.sharp",
+    "pitch": 0.62,
+    "vary": 0.04
+  },
+  "trade": "vlad",
+  "tradeLine": "Blood magic? You wish to learn the dark arts? Do not blame me for your curses.",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "A visitor. How rare. How fresh. I am @npc, and you may stop staring at my teeth.",
+        "Sit, if you like. The chairs are old, the wine is older, and I am older still."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "So it is done. I find I have no appetite tonight. Sit with me a while, @player."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "One last door. Do try not to die, darling. Good company is so hard to find."
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "The Miasma tastes of iron and old paper lately. Someone, somewhere, is very close to remembering something."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "Ah, family. You look pale, @player. It suits you. What do you want?"
+        },
+        {
+          "say": "A visitor? Namely @player... Tell me your request, for I am @npc."
+        }
+      ],
+      "choices": [
+        {
+          "text": "I come to learn blood magic.",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "vampire",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "I want to be like you.",
+          "go": "become",
+          "if": {
+            "notRace": "vampire"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "Ah, the war. I dined very well. The humans called us monsters, then hanged their own mages in the square. I watched from the rooftops. I have never felt so civilised.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "Human blood, as I said. He sat in that very chair once and begged me to stop the hangings.",
+            "I poured another glass. I have been pouring it ever since."
+          ]
+        },
+        {
+          "say": "I went and smelled this Miasma. Under all that rot there is blood. Old, thin and terribly familiar. The Council says I am mistaken. I am never mistaken about blood."
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "vampire"
+      },
+      "say": "You read my guest book? Rude. Yes, he sat right there. He begged me to stop the hangings. I poured another glass. I have not enjoyed one since.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You hide your hunger well. Not as well as I do, but well."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "Humans. They hanged their own and called it justice. And yet I keep finding them interesting. Annoying, really."
+        },
+        {
+          "say": "A @race. Your blood smells... adventurous. Relax, I have eaten."
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "You want to become a vampire? Sure. Bring me the blood orb and 3 Nether Stars.",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "irons_spellbooks:blood_upgrade_orb",
+              "race": "vampire"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "Do come again. Preferably after dark."
+        },
+        {
+          "say": "Farewell, @player. Try to keep your blood on the inside."
+        }
+      ]
+    }
+  }
+}

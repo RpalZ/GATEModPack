@@ -1,0 +1,206 @@
+{
+  "id": "orfal",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Or'Fal"
+  },
+  "name": "Or'Fal",
+  "title": "The Orc General",
+  "race": "orc",
+  "color": "B02E26",
+  "blip": {
+    "sound": "gate:dialogue.rough",
+    "pitch": 0.95,
+    "vary": 0.04
+  },
+  "trade": "orfal",
+  "tradeLine": "Want to learn our crafts? Dare yourself with a price!",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "Ha! A visitor! Or'Fal sees you! I am @npc, General of the Orc Hordes!",
+        "You are small. Or'Fal likes small warriors. Small warriors try harder."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "You won! Or'Fal will sing songs about you! They will be bad songs. Orcs are bad singers. Very loud, though!"
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "Last battle! Or'Fal is jealous! Bring back a big story, little warrior!"
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "Or'Fal's scouts say the Miasma moves like an army. Not a storm. An army! Or'Fal knows armies."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "Orc blood! Or'Fal is happy! What do you want, warrior?"
+        },
+        {
+          "say": "Puny @player! I am @npc! Tell me what you want!"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Trade?",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "orc",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "Let me join your ranks!",
+          "go": "become",
+          "if": {
+            "notRace": "orc"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "Best days of my life! Elves are smug, angels are loud, humans are tiny. But the humans never ran! No claws, no magic, just guns and nerve. Or'Fal likes that.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "The Warden thought like a general because it was a man. A tiny human mage. The one who fixed Or'Fal's mother's leg.",
+            "She threw him in the river. Or'Fal says orcs take no gifts. Or'Fal says it very loudly, because Or'Fal is ashamed."
+          ]
+        },
+        {
+          "say": "The Warden doesn't fight like a beast! It hits the strong first and cuts the roads. That's a general's head! I told the mages. They told Or'Fal to sit down."
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "orc"
+      },
+      "say": "Ha! Captain's book! Captain was Or'Fal's mother. Tiny mage fixed her leg. She threw tiny mage in the river. Orcs take no gifts. Stupid orcs.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You hit like an orc! Good! Hit harder!"
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "Humans! No claws, no magic, just guns and nerve! Or'Fal respects that very much!"
+        },
+        {
+          "say": "A @race! Skinny! Or'Fal will feed you!"
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "Become an orc, eh? Give Or'Fal the evocation orb and 3 Nether Stars!",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "irons_spellbooks:evocation_upgrade_orb",
+              "race": "orc"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "Go smash things!"
+        },
+        {
+          "say": "Or'Fal says goodbye! LOUDLY!"
+        }
+      ]
+    }
+  }
+}

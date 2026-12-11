@@ -1,0 +1,118 @@
+{
+  "id": "vlad",
+  "stockPer": "player",
+  "discount": {
+    "race": "vampire",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "manuscript",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_restrictions:manuscript",
+          "count": 5,
+          "nbt": "{SchoolId:\"irons_spellbooks:blood\"}"
+        }
+      ]
+    },
+    {
+      "id": "necronomicon_spell_book",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:necronomicon_spell_book",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:affinity_data\":{bonuses:{\"irons_spellbooks:raise_dead\":2}},\"irons_spellbooks:spell_container\":{maxSpells:10,mustEquip:1b,data:[{index:0,id:\"irons_spellbooks:blood_slash\",locked:1b,level:5},{index:1,id:\"irons_spellbooks:blood_step\",locked:1b,level:5},{index:2,id:\"irons_spellbooks:ray_of_siphoning\",locked:1b,level:5},{index:3,id:\"irons_spellbooks:blaze_storm\",locked:1b,level:5}],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "blood_staff",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "irons_spellbooks:blood_staff",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "forlorn_harbinger_hood",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:forlorn_harbinger_hood",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "forlorn_harbinger_robe",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:forlorn_harbinger_robe",
+          "count": 1,
+          "nbt": "{\"irons_spellbooks:spell_container\":{maxSpells:1,mustEquip:1b,data:[],spellWheel:1b}}"
+        }
+      ]
+    },
+    {
+      "id": "forlorn_harbinger_leggings",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:forlorn_harbinger_leggings",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "forlorn_harbinger_boots",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "traveloptics:forlorn_harbinger_boots",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

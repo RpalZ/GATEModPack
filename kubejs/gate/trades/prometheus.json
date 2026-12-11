@@ -1,0 +1,100 @@
+{
+  "id": "prometheus",
+  "stockPer": "player",
+  "discount": {
+    "race": "human",
+    "percent": 20
+  },
+  "offers": [
+    {
+      "id": "javelin_blueprint",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "superbwarfare:javelin_blueprint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "mk_42_blueprint",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "superbwarfare:mk_42_blueprint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "mle_1934_blueprint",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "superbwarfare:mle_1934_blueprint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "hpj_11_blueprint",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "superbwarfare:hpj_11_blueprint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "annihilator_blueprint",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 6
+        }
+      ],
+      "get": [
+        {
+          "item": "superbwarfare:annihilator_blueprint",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "igla_9k38_blueprint",
+      "give": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "get": [
+        {
+          "item": "superbwarfare:igla_9k38_blueprint",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

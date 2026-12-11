@@ -178,5 +178,69 @@
         "stream": true
       }
     ]
+  },
+  "dialogue.deep": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:dialogue/deep"
+      }
+    ]
+  },
+  "dialogue.rough": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:dialogue/rough"
+      }
+    ]
+  },
+  "dialogue.bubbly": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:dialogue/bubbly"
+      }
+    ]
+  },
+  "dialogue.airy": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:dialogue/airy"
+      }
+    ]
+  },
+  "dialogue.sharp": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:dialogue/sharp"
+      }
+    ]
+  },
+  "dialogue.hollow": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:dialogue/hollow"
+      }
+    ]
+  },
+  "dialogue.soft": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:dialogue/soft"
+      }
+    ]
+  },
+  "dialogue.plain": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "gate:dialogue/plain"
+      }
+    ]
   }
 }

@@ -1,0 +1,46 @@
+{
+  "id": "villager_cleric",
+  "stockPer": "entity",
+  "offers": [
+    {
+      "id": "powder_rot",
+      "give": [
+        {
+          "item": "minecraft:rotten_flesh",
+          "count": 6
+        },
+        {
+          "item": "minecraft:bone",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        }
+      ],
+      "stock": 6
+    },
+    {
+      "id": "powder_spider",
+      "give": [
+        {
+          "item": "minecraft:spider_eye",
+          "count": 3
+        },
+        {
+          "item": "minecraft:string",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        }
+      ],
+      "stock": 4
+    }
+  ]
+}

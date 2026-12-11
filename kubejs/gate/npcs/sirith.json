@@ -1,0 +1,206 @@
+{
+  "id": "sirith",
+  "match": {
+    "type": "easy_npc:humanoid",
+    "name": "Sirith"
+  },
+  "name": "Sirith",
+  "title": "The Elder Dragon",
+  "race": "dragonborne",
+  "color": "F9801D",
+  "blip": {
+    "sound": "gate:dialogue.deep",
+    "pitch": 0.72,
+    "vary": 0.04
+  },
+  "trade": "sirith",
+  "tradeLine": "You think you have what it takes to wield fire?",
+  "start": [
+    {
+      "if": {
+        "notSeen": "first"
+      },
+      "go": "first"
+    },
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "first": {
+      "say": [
+        "Ho ho. A mortal from the overworld, walking into my presence unannounced.",
+        "I am @npc, Elder of the Roosts. Speak firmly, @player. I do not repeat myself, and I rarely forgive."
+      ],
+      "go": "hub"
+    },
+    "hub": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": "It is over. I do not say thank you, mortal. I will say this: the Roosts will remember your name."
+        },
+        {
+          "if": {
+            "chapter": "end"
+          },
+          "say": "You have flown higher than any mortal I have known. Do not fall now. I would have to admit I was impressed."
+        },
+        {
+          "if": {
+            "chapter": "three"
+          },
+          "say": "The Ashlord fell, and still the Miasma spreads. Something is feeding it, mortal. Something patient."
+        },
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "Scales and fire. You honour the Roosts, @player. Speak."
+        },
+        {
+          "say": "Ho ho, a mortal from the overworld? Speak firmly to @npc. Your fate depends on your answers, @player..."
+        }
+      ],
+      "choices": [
+        {
+          "text": "I wish to trade...",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "I found this book.",
+          "go": "book",
+          "if": {
+            "raceQuest": [
+              "dragonborne",
+              3
+            ]
+          }
+        },
+        {
+          "text": "What do you make of me?",
+          "go": "opinion"
+        },
+        {
+          "text": "Let me fly with you.",
+          "go": "become",
+          "if": {
+            "notRace": "dragonborne"
+          }
+        },
+        {
+          "text": "Farewell.",
+          "go": "farewell",
+          "leave": true
+        }
+      ]
+    },
+    "war": {
+      "say": "I burned armies before your grandmother drew breath. Then a human shot my brother out of the sky with a tube of iron. I hated them for it. I also respected them. Do not repeat that.",
+      "choices": [
+        {
+          "text": "What is the Warden?",
+          "go": "warden"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "warden": {
+      "variants": [
+        {
+          "if": {
+            "wardenDead": true
+          },
+          "say": [
+            "The one who climbed nine days to warn us. I had him thrown from the ledge.",
+            "He survived the fall. I wish he had not, and I wish I had listened. Both are true."
+          ]
+        },
+        {
+          "say": "The Ashlord was my vice general until the Miasma took him. It did not break him. It promised him something. Mindless beasts do not make promises."
+        }
+      ],
+      "choices": [
+        {
+          "text": "The Great War?",
+          "go": "war"
+        },
+        {
+          "text": "Back.",
+          "go": "hub"
+        }
+      ]
+    },
+    "book": {
+      "do": {
+        "met": "dragonborne"
+      },
+      "say": "He climbed nine days to warn us about the guns. I had him thrown from the ledge. That spring they shot my brother. Do not look at me like that.",
+      "backTo": "hub"
+    },
+    "opinion": {
+      "variants": [
+        {
+          "if": {
+            "ownRace": true
+          },
+          "say": "You carry the fire well. Do not let it carry you."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "Humans shot my brother out of the sky. I have not forgiven it. I have, grudgingly, stopped underestimating it."
+        },
+        {
+          "say": "A @race. Small, soft, and still standing before a dragon. Brave or foolish. We shall see."
+        }
+      ],
+      "backTo": "hub"
+    },
+    "become": {
+      "say": "Charmed by the mighty scales? Give me the fire orb and 3 Nether Stars.",
+      "choices": [
+        {
+          "text": "Hand in the goods.",
+          "do": {
+            "raceChange": {
+              "stars": 3,
+              "item": "irons_spellbooks:fire_upgrade_orb",
+              "race": "dragonborne"
+            }
+          }
+        },
+        {
+          "text": "Not yet.",
+          "go": "hub"
+        }
+      ]
+    },
+    "farewell": {
+      "random": [
+        {
+          "say": "Go. And do not make me regret this audience."
+        },
+        {
+          "say": "Fly well, mortal."
+        }
+      ]
+    }
+  }
+}
