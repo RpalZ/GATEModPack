@@ -1,19 +1,29 @@
 type = fancymenu_layout
 
 layout-meta {
+
   identifier = title_screen
+
   render_custom_elements_behind_vanilla = false
+
   last_edited_time = 1777671643958
+
   is_enabled = true
+
   randommode = false
+
   randomgroup = 1
+
   randomonlyfirsttime = false
+
   layout_index = 0
+
   [loading_requirement_container_meta:621ca084-b00d-43ae-8c85-d10447a56b71-1777671268616] = [groups:][instances:]
+
 }
 
 menu_background {
-  slideshow_name = cool_slideshow
+  slideshow_name = gate_menu_slides
   instance_identifier = 4e531ee2-e7a0-4474-aa9b-1c07003da7bd-1777656106051
   background_type = slideshow
 }
@@ -35,6 +45,7 @@ scroll_list_customization {
 }
 
 layout_action_executable_blocks {
+
 }
 
 element {
@@ -54,15 +65,15 @@ element {
   fade_out = no_fading
   fade_out_speed = 1.0
   base_opacity = 1.0
-  auto_sizing = true
+  auto_sizing = false
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1110
-  sticky_anchor = true
-  anchor_point = top-centered
-  x = 1
-  y = 25
-  width = 143
-  height = 76
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 35
+  y = 10
+  width = 150
+  height = 101
   stretch_x = false
   stretch_y = false
   stay_on_screen = false
@@ -119,12 +130,11 @@ vanilla_button {
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1110
   sticky_anchor = false
-  anchor_point = mid-centered
-  advanced_posx = 20
-  x = -300
-  y = 36
-  width = 100
-  height = 19
+  anchor_point = top-left
+  x = 40
+  y = 122
+  width = 140
+  height = 20
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -146,6 +156,11 @@ vanilla_button {
   advanced_horizontal_tilt_mode = false
   is_hidden = false
   automated_button_clicks = 0
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/btn_singleplayer.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/btn_singleplayer_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/btn_singleplayer.png
+  label = §r
+  hoverlabel = §r
 }
 
 vanilla_button {
@@ -183,11 +198,10 @@ vanilla_button {
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1110
   sticky_anchor = false
-  anchor_point = mid-centered
-  advanced_posx = 20
-  x = -300
-  y = 127
-  width = 100
+  anchor_point = top-left
+  x = 40
+  y = 197
+  width = 140
   height = 20
   stretch_x = false
   stretch_y = false
@@ -210,6 +224,11 @@ vanilla_button {
   advanced_horizontal_tilt_mode = false
   is_hidden = false
   automated_button_clicks = 0
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/btn_options.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/btn_options_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/btn_options.png
+  label = §r
+  hoverlabel = §r
 }
 
 vanilla_button {
@@ -272,7 +291,7 @@ vanilla_button {
   advanced_vertical_tilt_mode = false
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_mode = false
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
 }
 
@@ -374,11 +393,10 @@ vanilla_button {
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1110
   sticky_anchor = false
-  anchor_point = mid-centered
-  advanced_posx = 20
-  x = -300
-  y = 81
-  width = 100
+  anchor_point = top-left
+  x = 40
+  y = 172
+  width = 140
   height = 20
   stretch_x = false
   stretch_y = false
@@ -401,6 +419,11 @@ vanilla_button {
   advanced_horizontal_tilt_mode = false
   is_hidden = false
   automated_button_clicks = 0
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/btn_mods.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/btn_mods_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/btn_mods.png
+  label = §r
+  hoverlabel = §r
 }
 
 vanilla_button {
@@ -527,7 +550,7 @@ vanilla_button {
   advanced_vertical_tilt_mode = false
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_mode = false
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
 }
 
@@ -654,7 +677,7 @@ vanilla_button {
   advanced_vertical_tilt_mode = false
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_mode = false
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
 }
 
@@ -718,7 +741,7 @@ vanilla_button {
   advanced_vertical_tilt_mode = false
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_mode = false
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
 }
 
@@ -782,7 +805,7 @@ vanilla_button {
   advanced_vertical_tilt_mode = false
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_mode = false
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
 }
 
@@ -845,7 +868,7 @@ vanilla_button {
   advanced_vertical_tilt_mode = false
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_mode = false
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
 }
 
@@ -884,11 +907,10 @@ vanilla_button {
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1110
   sticky_anchor = false
-  anchor_point = mid-centered
-  advanced_posx = 20
-  x = -300
-  y = 58
-  width = 100
+  anchor_point = top-left
+  x = 40
+  y = 147
+  width = 140
   height = 20
   stretch_x = false
   stretch_y = false
@@ -911,6 +933,11 @@ vanilla_button {
   advanced_horizontal_tilt_mode = false
   is_hidden = false
   automated_button_clicks = 0
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/btn_multiplayer.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/btn_multiplayer_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/btn_multiplayer.png
+  label = §r
+  hoverlabel = §r
 }
 
 vanilla_button {
@@ -948,11 +975,10 @@ vanilla_button {
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1110
   sticky_anchor = false
-  anchor_point = mid-centered
-  advanced_posx = 20
-  x = -300
-  y = 150
-  width = 100
+  anchor_point = top-left
+  x = 40
+  y = 224
+  width = 140
   height = 20
   stretch_x = false
   stretch_y = false
@@ -975,5 +1001,340 @@ vanilla_button {
   advanced_horizontal_tilt_mode = false
   is_hidden = false
   automated_button_clicks = 0
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/btn_quit.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/btn_quit_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/btn_quit.png
+  label = §r
+  hoverlabel = §r
+}
+
+element {
+  button_element_executable_block_identifier = 8432b945-5911-41ec-baca-1b053a1d23cb-1796960647229
+  [executable_block:8432b945-5911-41ec-baca-1b053a1d23cb-1796960647229][type:generic] = [executables:f37f81c8-aeb1-4ec1-8bae-5d28e33a2734-1796960647229;5390c762-a772-4fcc-9251-93baada6f9f0-1796960647229;]
+  [executable_action_instance:f37f81c8-aeb1-4ec1-8bae-5d28e33a2734-1796960647229][action_type:set_variable] = gate_news_open:true
+  [executable_action_instance:5390c762-a772-4fcc-9251-93baada6f9f0-1796960647229][action_type:update_screen] = 
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/news_closed.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/news_closed_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/news_closed.png
+  label = §r
+  hoverlabel = §r
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 259608cb-6e9f-4a89-bf5a-1150018f6451-1796960647229
+  [loading_requirement_container_meta:259608cb-6e9f-4a89-bf5a-1150018f6451-1796960647229] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  element_type = custom_button
+  instance_identifier = 194a0156-1c10-4864-9f0d-3170d1e62b3f-1796960647229
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 48
+  y = 250
+  width = 130
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 9346649a-981e-497e-b848-c7e8b6830926-1796960647229
+  [loading_requirement_container_meta:9346649a-981e-497e-b848-c7e8b6830926-1796960647229] = [groups:][instances:4b28dbde-6091-4784-996d-94d326d740c2-1796960647229;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if_not][req_id:4b28dbde-6091-4784-996d-94d326d740c2-1796960647229] = gate_news_open:true
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  rotation_degrees = 0.0
+  advanced_rotation_mode = false
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_mode = false
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_mode = false
+}
+
+element {
+  button_element_executable_block_identifier = 2a86dd2b-f86d-4d00-851b-259f57fc21d8-1796960647229
+  [executable_block:2a86dd2b-f86d-4d00-851b-259f57fc21d8-1796960647229][type:generic] = [executables:6f4f9a7d-bc8f-44a0-9d15-ba839ca75b96-1796960647229;394330ea-2d45-4427-9adc-e37f58ef1191-1796960647229;]
+  [executable_action_instance:6f4f9a7d-bc8f-44a0-9d15-ba839ca75b96-1796960647229][action_type:set_variable] = gate_news_open:false
+  [executable_action_instance:394330ea-2d45-4427-9adc-e37f58ef1191-1796960647229][action_type:update_screen] = 
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/news_open.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/news_open_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/news_open.png
+  label = §r
+  hoverlabel = §r
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  widget_active_state_requirement_container_identifier = c69cfdc0-3261-4d0a-b5bd-733fba7503c4-1796960647229
+  [loading_requirement_container_meta:c69cfdc0-3261-4d0a-b5bd-733fba7503c4-1796960647229] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  element_type = custom_button
+  instance_identifier = ad759576-12df-4a47-a561-6b7f195236de-1796960647229
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 48
+  y = 250
+  width = 130
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = bacc0db9-0cd4-4e85-9f19-b60c58e15e9b-1796960647229
+  [loading_requirement_container_meta:bacc0db9-0cd4-4e85-9f19-b60c58e15e9b-1796960647229] = [groups:][instances:35e07ecf-9f73-4692-b2a3-dcf22f856f1d-1796960647229;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:35e07ecf-9f73-4692-b2a3-dcf22f856f1d-1796960647229] = gate_news_open:true
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  rotation_degrees = 0.0
+  advanced_rotation_mode = false
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_mode = false
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_mode = false
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/gate_menu/news_list.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  image_tint = #FFFFFF
+  element_type = image
+  instance_identifier = e03ebedd-45e3-4a4e-b7b3-9fe78056db8b-1796960647229
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 48
+  y = 261
+  width = 130
+  height = 64
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 34decb97-94a8-4133-8f37-8c1bc1840393-1796960647229
+  [loading_requirement_container_meta:34decb97-94a8-4133-8f37-8c1bc1840393-1796960647229] = [groups:][instances:7725c5b5-7676-4a6d-b38a-61607bd42de0-1796960647229;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:7725c5b5-7676-4a6d-b38a-61607bd42de0-1796960647229] = gate_news_open:true
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  rotation_degrees = 0.0
+  advanced_rotation_mode = false
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_mode = false
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_mode = false
+}
+
+element {
+  button_element_executable_block_identifier = b556a0ed-1853-4ae5-8ca9-6267344a5c57-1796960647229
+  [executable_block:b556a0ed-1853-4ae5-8ca9-6267344a5c57-1796960647229][type:generic] = [executables:3b556aa0-7515-4ce3-8323-826c27d39548-1796960647229;]
+  [executable_action_instance:3b556aa0-7515-4ce3-8323-826c27d39548-1796960647229][action_type:openlink] = https://www.curseforge.com/minecraft/modpacks/gate-guns-magic
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/link_curseforge.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/link_curseforge_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/link_curseforge.png
+  label = §r
+  hoverlabel = §r
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  widget_active_state_requirement_container_identifier = bd34674f-1825-4fae-8c17-8fbe0116b8be-1796960647229
+  [loading_requirement_container_meta:bd34674f-1825-4fae-8c17-8fbe0116b8be-1796960647229] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  element_type = custom_button
+  instance_identifier = fb63d7ab-6eef-4e89-9852-f21a2fb207c8-1796960647229
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = bottom-left
+  x = 48
+  y = -24
+  width = 50
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = ee286c8b-4d68-43c7-b248-9b07b975df3e-1796960647229
+  [loading_requirement_container_meta:ee286c8b-4d68-43c7-b248-9b07b975df3e-1796960647229] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  rotation_degrees = 0.0
+  advanced_rotation_mode = false
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_mode = false
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_mode = false
+}
+
+element {
+  button_element_executable_block_identifier = 678afad5-ab3f-4e99-a01a-2806e7cc2e34-1796960647229
+  [executable_block:678afad5-ab3f-4e99-a01a-2806e7cc2e34-1796960647229][type:generic] = [executables:f6eb73fe-3a71-4c47-81a6-595f080bbc32-1796960647229;]
+  [executable_action_instance:f6eb73fe-3a71-4c47-81a6-595f080bbc32-1796960647229][action_type:openlink] = https://github.com/RpalZ/GATEModPack/issues
+  backgroundnormal = [source:local]/config/fancymenu/assets/gate_menu/link_bugs.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/gate_menu/link_bugs_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/gate_menu/link_bugs.png
+  label = §r
+  hoverlabel = §r
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 0d429578-5330-4375-8f10-ec443ce39547-1796960647229
+  [loading_requirement_container_meta:0d429578-5330-4375-8f10-ec443ce39547-1796960647229] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  element_type = custom_button
+  instance_identifier = 06a4855c-657c-4b51-aa26-1cebe7e4daa6-1796960647229
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = bottom-left
+  x = 100
+  y = -24
+  width = 50
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 761af3bc-c895-4b76-b74b-ab33e2f0c065-1796960647229
+  [loading_requirement_container_meta:761af3bc-c895-4b76-b74b-ab33e2f0c065-1796960647229] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  rotation_degrees = 0.0
+  advanced_rotation_mode = false
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_mode = false
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_mode = false
+}
+
+customization {
+  action = setscale
+  scale = 3.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
 }
 
