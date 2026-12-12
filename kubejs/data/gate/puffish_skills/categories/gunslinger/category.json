@@ -1,11 +1,30 @@
 {
-  "title": "Gunslinger",
-  "icon": {
-    "type": "item",
-    "data": {
-      "item": "tacz:modern_kinetic_gun",
-      "nbt": "{GunCurrentAmmoCount:7,GunFireMode:\"SEMI\",GunId:\"ronmc:mkv\",HasBulletInBarrel:1b,\"arsarms:Mana\":0}"
-    }
-  },
-  "background": "textures/gui/advancements/backgrounds/husbandry.png"
+	"title": "Gunslinger",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "tacz:modern_kinetic_gun",
+			"nbt": "{GunCurrentAmmoCount:7,GunFireMode:\"SEMI\",GunId:\"ronmc:mkv\",HasBulletInBarrel:1b,\"arsarms:Mana\":0}"
+		}
+	},
+	"background": {
+		"texture": "gate:textures/gui/gunslinger/background.png",
+		"width": 64,
+		"height": 64,
+		"position": "tile"
+	},
+	"description": {
+		"text": "Six paths, one per kind of gun. Earn points by killing with guns.",
+		"color": "gray"
+	},
+	"colors": {
+		"connections": {
+			"locked": "#3a3e45",
+			"available": "#8c7a3c",
+			"affordable": "#d8b13a",
+			"unlocked": "#ffd166",
+			"excluded": "#5a2a2a"
+		},
+		"points": "#ffd166"
+	}
 }
