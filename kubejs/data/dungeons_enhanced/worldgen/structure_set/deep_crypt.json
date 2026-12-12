@@ -1,0 +1,17 @@
+{
+  "placement": {
+    "type": "structure_gel:grid_placement",
+    "allowed_near_spawn": false,
+    "frequency": 0.87,
+    "offset": 23,
+    "salt": 1710877031,
+    "spacing": 25,
+    "structure": "dungeons_enhanced:deep_crypt"
+  },
+  "structures": [
+    {
+      "structure": "dungeons_enhanced:deep_crypt",
+      "weight": 1
+    }
+  ]
+}

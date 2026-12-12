@@ -1,0 +1,111 @@
+{
+  "content": {
+    "gate_arc_lapis": {
+      "type": "item",
+      "content": "minecraft:lapis_lazuli",
+      "amount": {
+        "min": 12,
+        "max": 40
+      },
+      "unitWorth": 80
+    },
+    "gate_arc_amethyst": {
+      "type": "item",
+      "content": "minecraft:amethyst_shard",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 120
+    },
+    "gate_arc_glowstone": {
+      "type": "item",
+      "content": "minecraft:glowstone_dust",
+      "amount": {
+        "min": 12,
+        "max": 32
+      },
+      "unitWorth": 90
+    },
+    "gate_arc_redstone": {
+      "type": "item",
+      "content": "minecraft:redstone",
+      "amount": {
+        "min": 16,
+        "max": 48
+      },
+      "unitWorth": 50
+    },
+    "gate_arc_ender_pearl": {
+      "type": "item",
+      "content": "minecraft:ender_pearl",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 400
+    },
+    "gate_arc_blaze_rod": {
+      "type": "item",
+      "content": "minecraft:blaze_rod",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 500,
+      "weightMult": 0.7
+    },
+    "gate_arc_phantom": {
+      "type": "item",
+      "content": "minecraft:phantom_membrane",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 450,
+      "weightMult": 0.6
+    },
+    "gate_arc_paper": {
+      "type": "item",
+      "content": "minecraft:paper",
+      "amount": {
+        "min": 16,
+        "max": 48
+      },
+      "unitWorth": 40
+    },
+    "gate_arc_enderman": {
+      "type": "entity",
+      "content": "minecraft:enderman",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 800,
+      "timeMult": 8.0,
+      "weightMult": 0.7
+    },
+    "gate_arc_witch": {
+      "type": "entity",
+      "content": "minecraft:witch",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 900,
+      "timeMult": 8.0,
+      "weightMult": 0.7
+    },
+    "gate_arc_phantom_kill": {
+      "type": "entity",
+      "content": "minecraft:phantom",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 600,
+      "timeMult": 8.0,
+      "weightMult": 0.5
+    }
+  }
+}
