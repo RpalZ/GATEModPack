@@ -1048,7 +1048,7 @@
 		},
 		"description": [
 			{
-				"text": "+8% Shotgun damage",
+				"text": "+8% Reload speed",
 				"color": "green"
 			},
 			{
@@ -1074,7 +1074,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "taa:bullet_gundamage_shotgun",
+					"attribute": "gunsmithlib:reload_speed",
 					"value": 0.08,
 					"operation": "multiply_total"
 				}
@@ -2192,7 +2192,7 @@
 		},
 		"description": [
 			{
-				"text": "+10% damage with every gun\n+15% Armor piercing",
+				"text": "+5% damage with every gun\n+15% Armor piercing",
 				"color": "green"
 			},
 			{
@@ -2225,7 +2225,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "taa:bullet_gundamage",
-					"value": 0.1,
+					"value": 0.05,
 					"operation": "multiply_total"
 				}
 			},
