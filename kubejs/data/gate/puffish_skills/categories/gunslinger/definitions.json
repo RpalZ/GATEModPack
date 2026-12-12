@@ -1,12 +1,1920 @@
 {
-	"reload_speed+5%": {
-		"title": "+5% Reload Speed",
+	"hub": {
+		"title": {
+			"text": "Trigger Discipline",
+			"color": "#c9a227",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+5% Reload speed\n5% faster aiming down sights",
+				"color": "green"
+			},
+			{
+				"text": "\nKey skill · Start of every path",
+				"color": "#c9a227"
+			},
+			{
+				"text": "\nEvery gunslinger starts here. Pick a path, or several.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:m1911\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/hub_goal_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/hub_goal_unlocked.png"
+			}
+		},
+		"size": 1.3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "gunsmithlib:reload_speed",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:ads_time",
+					"value": -0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"marksman_1": {
+		"title": {
+			"text": "Marksman",
+			"color": "#4fb3ff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% Sniper damage",
+				"color": "green"
+			},
+			{
+				"text": "\nMarksman path",
+				"color": "#4fb3ff"
+			},
+			{
+				"text": "\nSnipers. Patience, range, headshots.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:ai_awp\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/marksman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/marksman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_sniper",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"marksman_2": {
+		"title": {
+			"text": "Steady Breath",
+			"color": "#4fb3ff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "6% less spread when aiming",
+				"color": "green"
+			},
+			{
+				"text": "\nMarksman path",
+				"color": "#4fb3ff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/marksman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/marksman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:inaccuracy_aim",
+					"value": -0.06,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"marksman_3": {
+		"title": {
+			"text": "Quick Scope",
+			"color": "#4fb3ff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "8% faster aiming down sights",
+				"color": "green"
+			},
+			{
+				"text": "\nMarksman path",
+				"color": "#4fb3ff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:scope_acog_ta31\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/marksman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/marksman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:ads_time",
+					"value": -0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"marksman_4": {
+		"title": {
+			"text": "Long Shot",
+			"color": "#4fb3ff",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+10% Sniper damage\n+15% Effective range",
+				"color": "green"
+			},
+			{
+				"text": "\nKey skill · Marksman path",
+				"color": "#4fb3ff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:m700\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/marksman_goal_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/marksman_goal_unlocked.png"
+			}
+		},
+		"size": 1.2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_sniper",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:effective_range",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"marksman_5": {
+		"title": {
+			"text": "Deadeye",
+			"color": "#4fb3ff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+12% Headshot damage",
+				"color": "green"
+			},
+			{
+				"text": "\nMarksman path",
+				"color": "#4fb3ff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/marksman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/marksman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:headshot_multiplier",
+					"value": 0.12,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"marksman_6": {
+		"title": {
+			"text": "High Velocity",
+			"color": "#4fb3ff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+10% Bullet speed",
+				"color": "green"
+			},
+			{
+				"text": "\nMarksman path",
+				"color": "#4fb3ff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:ammo",
+				"nbt": "{AmmoId:\"tacz:338\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/marksman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/marksman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:ammo_speed",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"marksman_7": {
+		"title": {
+			"text": "Cold Barrel",
+			"color": "#4fb3ff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "8% less recoil",
+				"color": "green"
+			},
+			{
+				"text": "\nMarksman path",
+				"color": "#4fb3ff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:snowball"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/marksman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/marksman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:recoil",
+					"value": -0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"marksman_8": {
+		"title": {
+			"text": "One Shot, One Kill",
+			"color": "#4fb3ff",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+15% Sniper damage\n+20% Headshot damage",
+				"color": "green"
+			},
+			{
+				"text": "\nCapstone · Marksman path",
+				"color": "#4fb3ff"
+			},
+			{
+				"text": "\nMarksman capstone.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:m95\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/marksman_challenge_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/marksman_challenge_unlocked.png"
+			}
+		},
+		"size": 1.45,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_sniper",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:headshot_multiplier",
+					"value": 0.2,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"rifleman_1": {
+		"title": {
+			"text": "Rifleman",
+			"color": "#7ed957",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% Rifle damage",
+				"color": "green"
+			},
+			{
+				"text": "\nRifleman path",
+				"color": "#7ed957"
+			},
+			{
+				"text": "\nAssault rifles. Control the spray, own mid range.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:ak47\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/rifleman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/rifleman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_rifle",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"rifleman_2": {
+		"title": {
+			"text": "Trigger Control",
+			"color": "#7ed957",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "6% less recoil",
+				"color": "green"
+			},
+			{
+				"text": "\nRifleman path",
+				"color": "#7ed957"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:grip_vertical_military\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/rifleman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/rifleman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:recoil",
+					"value": -0.06,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"rifleman_3": {
+		"title": {
+			"text": "Fast Hands",
+			"color": "#7ed957",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+6% Reload speed",
+				"color": "green"
+			},
+			{
+				"text": "\nRifleman path",
+				"color": "#7ed957"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:ammo",
+				"nbt": "{AmmoId:\"tacz:762x39\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/rifleman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/rifleman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "gunsmithlib:reload_speed",
+					"value": 0.06,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"rifleman_4": {
+		"title": {
+			"text": "Combat Veteran",
+			"color": "#7ed957",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+10% Rifle damage\n8% less spread when aiming",
+				"color": "green"
+			},
+			{
+				"text": "\nKey skill · Rifleman path",
+				"color": "#7ed957"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:m4a1\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/rifleman_goal_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/rifleman_goal_unlocked.png"
+			}
+		},
+		"size": 1.2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_rifle",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:inaccuracy_aim",
+					"value": -0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"rifleman_5": {
+		"title": {
+			"text": "Extended Mags",
+			"color": "#7ed957",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+15% Magazine size",
+				"color": "green"
+			},
+			{
+				"text": "\nRifleman path",
+				"color": "#7ed957"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:extended_mag_2\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/rifleman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/rifleman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:magazine_capacity",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"rifleman_6": {
+		"title": {
+			"text": "Muzzle Discipline",
+			"color": "#7ed957",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "10% less recoil",
+				"color": "green"
+			},
+			{
+				"text": "\nRifleman path",
+				"color": "#7ed957"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:muzzle_compensator_trident\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/rifleman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/rifleman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:recoil",
+					"value": -0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"rifleman_7": {
+		"title": {
+			"text": "Cyclic Rate",
+			"color": "#7ed957",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+6% Fire rate",
+				"color": "green"
+			},
+			{
+				"text": "\nRifleman path",
+				"color": "#7ed957"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:ammo",
+				"nbt": "{AmmoId:\"tacz:556x45\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/rifleman_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/rifleman_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:rounds_per_minute",
+					"value": 0.06,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"rifleman_8": {
+		"title": {
+			"text": "Full Auto",
+			"color": "#7ed957",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+15% Rifle damage\n+8% Fire rate",
+				"color": "green"
+			},
+			{
+				"text": "\nCapstone · Rifleman path",
+				"color": "#7ed957"
+			},
+			{
+				"text": "\nRifleman capstone.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:scar_h\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/rifleman_challenge_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/rifleman_challenge_unlocked.png"
+			}
+		},
+		"size": 1.45,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_rifle",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:rounds_per_minute",
+					"value": 0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"breacher_1": {
+		"title": {
+			"text": "Breacher",
+			"color": "#ff8a3d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% Shotgun damage",
+				"color": "green"
+			},
+			{
+				"text": "\nBreacher path",
+				"color": "#ff8a3d"
+			},
+			{
+				"text": "\nShotguns. Kick the door, clear the room.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:m870\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/breacher_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/breacher_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_shotgun",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"breacher_2": {
+		"title": {
+			"text": "Hip Shooter",
+			"color": "#ff8a3d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "6% less hip-fire spread",
+				"color": "green"
+			},
+			{
+				"text": "\nBreacher path",
+				"color": "#ff8a3d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:laser_compact\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/breacher_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/breacher_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:inaccuracy",
+					"value": -0.06,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"breacher_3": {
+		"title": {
+			"text": "Shell Shuffle",
+			"color": "#ff8a3d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+8% Reload speed",
+				"color": "green"
+			},
+			{
+				"text": "\nBreacher path",
+				"color": "#ff8a3d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:ammo",
+				"nbt": "{AmmoId:\"tacz:12g\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/breacher_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/breacher_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "gunsmithlib:reload_speed",
+					"value": 0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"breacher_4": {
+		"title": {
+			"text": "Door Kicker",
+			"color": "#ff8a3d",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+10% Shotgun damage\n10% less spread while moving",
+				"color": "green"
+			},
+			{
+				"text": "\nKey skill · Breacher path",
+				"color": "#ff8a3d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:spas_12\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/breacher_goal_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/breacher_goal_unlocked.png"
+			}
+		},
+		"size": 1.2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_shotgun",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:inaccuracy_move",
+					"value": -0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"breacher_5": {
+		"title": {
+			"text": "Slug Rounds",
+			"color": "#ff8a3d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+10% Armor piercing",
+				"color": "green"
+			},
+			{
+				"text": "\nBreacher path",
+				"color": "#ff8a3d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:ammo_mod_slug\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/breacher_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/breacher_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:armor_ignore",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"breacher_6": {
+		"title": {
+			"text": "Wide Stance",
+			"color": "#ff8a3d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "10% less hip-fire spread",
+				"color": "green"
+			},
+			{
+				"text": "\nBreacher path",
+				"color": "#ff8a3d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:muzzle_choke_sg\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/breacher_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/breacher_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:inaccuracy",
+					"value": -0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"breacher_7": {
+		"title": {
+			"text": "Close Quarters",
+			"color": "#ff8a3d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+8% Shotgun damage",
+				"color": "green"
+			},
+			{
+				"text": "\nBreacher path",
+				"color": "#ff8a3d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_door"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/breacher_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/breacher_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_shotgun",
+					"value": 0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"breacher_8": {
+		"title": {
+			"text": "Room Clearer",
+			"color": "#ff8a3d",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+15% Shotgun damage\n+15% Shotgun pellets",
+				"color": "green"
+			},
+			{
+				"text": "\nCapstone · Breacher path",
+				"color": "#ff8a3d"
+			},
+			{
+				"text": "\nBreacher capstone.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:aa12\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/breacher_challenge_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/breacher_challenge_unlocked.png"
+			}
+		},
+		"size": 1.45,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_shotgun",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_count",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"runandgun_1": {
+		"title": {
+			"text": "Run & Gun",
+			"color": "#ffd23f",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% SMG damage\n+5% Pistol damage",
+				"color": "green"
+			},
+			{
+				"text": "\nRun & Gun path",
+				"color": "#ffd23f"
+			},
+			{
+				"text": "\nSMGs and pistols. Never stop moving.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:hk_mp5a5\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/runandgun_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/runandgun_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_smg",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_pistol",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"runandgun_2": {
+		"title": {
+			"text": "Light Feet",
+			"color": "#ffd23f",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% Movement speed",
+				"color": "green"
+			},
+			{
+				"text": "\nRun & Gun path",
+				"color": "#ffd23f"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/runandgun_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/runandgun_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:move_speed",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"runandgun_3": {
+		"title": {
+			"text": "Spray Control",
+			"color": "#ffd23f",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "6% less spread while moving",
+				"color": "green"
+			},
+			{
+				"text": "\nRun & Gun path",
+				"color": "#ffd23f"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:ammo",
+				"nbt": "{AmmoId:\"tacz:9mm\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/runandgun_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/runandgun_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:inaccuracy_move",
+					"value": -0.06,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"runandgun_4": {
+		"title": {
+			"text": "Quickdraw",
+			"color": "#ffd23f",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "10% faster aiming down sights\n+8% Reload speed",
+				"color": "green"
+			},
+			{
+				"text": "\nKey skill · Run & Gun path",
+				"color": "#ffd23f"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:glock_17\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/runandgun_goal_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/runandgun_goal_unlocked.png"
+			}
+		},
+		"size": 1.2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:ads_time",
+					"value": -0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "gunsmithlib:reload_speed",
+					"value": 0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"runandgun_5": {
+		"title": {
+			"text": "Sidearm Expert",
+			"color": "#ffd23f",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+10% Pistol damage",
+				"color": "green"
+			},
+			{
+				"text": "\nRun & Gun path",
+				"color": "#ffd23f"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:deagle\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/runandgun_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/runandgun_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_pistol",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"runandgun_6": {
+		"title": {
+			"text": "Bullet Hose",
+			"color": "#ffd23f",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+10% SMG damage",
+				"color": "green"
+			},
+			{
+				"text": "\nRun & Gun path",
+				"color": "#ffd23f"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:p90\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/runandgun_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/runandgun_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_smg",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"runandgun_7": {
+		"title": {
+			"text": "Slide",
+			"color": "#ffd23f",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% Movement speed",
+				"color": "green"
+			},
+			{
+				"text": "\nRun & Gun path",
+				"color": "#ffd23f"
+			}
+		],
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:feather"
 			}
 		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/runandgun_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/runandgun_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:move_speed",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"runandgun_8": {
+		"title": {
+			"text": "Gun Kata",
+			"color": "#ffd23f",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+10% SMG damage\n+10% Pistol damage\n+6% Fire rate",
+				"color": "green"
+			},
+			{
+				"text": "\nCapstone · Run & Gun path",
+				"color": "#ffd23f"
+			},
+			{
+				"text": "\nRun & Gun capstone.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:deagle_golden\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/runandgun_challenge_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/runandgun_challenge_unlocked.png"
+			}
+		},
+		"size": 1.45,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_smg",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_pistol",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:rounds_per_minute",
+					"value": 0.06,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"heavy_1": {
+		"title": {
+			"text": "Heavy Gunner",
+			"color": "#ff4d4d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% LMG damage",
+				"color": "green"
+			},
+			{
+				"text": "\nHeavy path",
+				"color": "#ff4d4d"
+			},
+			{
+				"text": "\nLMGs and launchers. Suppress everything.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:m249\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/heavy_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/heavy_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_lmg",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"heavy_2": {
+		"title": {
+			"text": "Belt Feed",
+			"color": "#ff4d4d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+10% Magazine size",
+				"color": "green"
+			},
+			{
+				"text": "\nHeavy path",
+				"color": "#ff4d4d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:extended_mag_3\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/heavy_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/heavy_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:magazine_capacity",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"heavy_3": {
+		"title": {
+			"text": "Brace",
+			"color": "#ff4d4d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "6% less recoil",
+				"color": "green"
+			},
+			{
+				"text": "\nHeavy path",
+				"color": "#ff4d4d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/heavy_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/heavy_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:recoil",
+					"value": -0.06,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"heavy_4": {
+		"title": {
+			"text": "Demolitions",
+			"color": "#ff4d4d",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+10% Launcher damage\n+10% Blast radius",
+				"color": "green"
+			},
+			{
+				"text": "\nKey skill · Heavy path",
+				"color": "#ff4d4d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:rpg7\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/heavy_goal_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/heavy_goal_unlocked.png"
+			}
+		},
+		"size": 1.2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_launcher",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:explosion_radius",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"heavy_5": {
+		"title": {
+			"text": "Suppressive Fire",
+			"color": "#ff4d4d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+10% LMG damage",
+				"color": "green"
+			},
+			{
+				"text": "\nHeavy path",
+				"color": "#ff4d4d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:rpk\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/heavy_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/heavy_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_lmg",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"heavy_6": {
+		"title": {
+			"text": "Bigger Boom",
+			"color": "#ff4d4d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+10% Blast damage",
+				"color": "green"
+			},
+			{
+				"text": "\nHeavy path",
+				"color": "#ff4d4d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/heavy_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/heavy_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:explosion_damage",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"heavy_7": {
+		"title": {
+			"text": "Pack Mule",
+			"color": "#ff4d4d",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+8% Reload speed",
+				"color": "green"
+			},
+			{
+				"text": "\nHeavy path",
+				"color": "#ff4d4d"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chest"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/heavy_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/heavy_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "gunsmithlib:reload_speed",
+					"value": 0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"heavy_8": {
+		"title": {
+			"text": "Walking Arsenal",
+			"color": "#ff4d4d",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+15% LMG damage\n+15% Launcher damage\n+15% Magazine size",
+				"color": "green"
+			},
+			{
+				"text": "\nCapstone · Heavy path",
+				"color": "#ff4d4d"
+			},
+			{
+				"text": "\nHeavy capstone.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:modern_kinetic_gun",
+				"nbt": "{GunId:\"tacz:minigun\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/heavy_challenge_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/heavy_challenge_unlocked.png"
+			}
+		},
+		"size": 1.45,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_lmg",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage_launcher",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:magazine_capacity",
+					"value": 0.15,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"operator_1": {
+		"title": {
+			"text": "Operator",
+			"color": "#b48cff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% Reload speed",
+				"color": "green"
+			},
+			{
+				"text": "\nOperator path",
+				"color": "#b48cff"
+			},
+			{
+				"text": "\nTactics for every gun. Armor breaking.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:muzzle_silencer_mirage\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/operator_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/operator_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -18,77 +1926,314 @@
 			}
 		]
 	},
-	"aim_speed+5%": {
-		"title": "+5% Aim Speed",
+	"operator_2": {
+		"title": {
+			"text": "Ready Up",
+			"color": "#b48cff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "6% faster aiming down sights",
+				"color": "green"
+			},
+			{
+				"text": "\nOperator path",
+				"color": "#b48cff"
+			}
+		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:spyglass"
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:laser_peq15\"}"
 			}
 		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/operator_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/operator_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "taa:ads_time",
-					"value": -0.05,
+					"value": -0.06,
 					"operation": "multiply_total"
 				}
 			}
 		]
 	},
-	"accuracy+5%": {
-		"title": "+5% Accuracy",
+	"operator_3": {
+		"title": {
+			"text": "AP Rounds",
+			"color": "#b48cff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+8% Armor piercing",
+				"color": "green"
+			},
+			{
+				"text": "\nOperator path",
+				"color": "#b48cff"
+			}
+		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:spectral_arrow"
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:ammo_mod_fmj\"}"
 			}
 		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/operator_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/operator_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "taa:inaccuracy_aim",
-					"value": -0.05,
+					"attribute": "taa:armor_ignore",
+					"value": 0.08,
 					"operation": "multiply_total"
 				}
 			}
 		]
 	},
-	"hipfire_accuracy+5%": {
-		"title": "+5% Hipfire Accuracy",
+	"operator_4": {
+		"title": {
+			"text": "Tactical Reload",
+			"color": "#b48cff",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+10% Reload speed\n+5% Movement speed",
+				"color": "green"
+			},
+			{
+				"text": "\nKey skill · Operator path",
+				"color": "#b48cff"
+			}
+		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:bow"
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:light_extended_mag_2\"}"
 			}
 		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/operator_goal_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/operator_goal_unlocked.png"
+			}
+		},
+		"size": 1.2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "taa:inaccuracy",
-					"value": -0.05,
+					"attribute": "gunsmithlib:reload_speed",
+					"value": 0.1,
 					"operation": "multiply_total"
 				}
-			}
-		]
-	},
-	"sprint_speed+5%": {
-		"title": "+5% Sprint Speed",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:rabbit_foot"
-			}
-		},
-		"rewards": [
+			},
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "taa:move_speed",
 					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"operator_5": {
+		"title": {
+			"text": "Armor Breaker",
+			"color": "#b48cff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+10% Armor piercing",
+				"color": "green"
+			},
+			{
+				"text": "\nOperator path",
+				"color": "#b48cff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_scrap"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/operator_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/operator_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:armor_ignore",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"operator_6": {
+		"title": {
+			"text": "Laser Sight",
+			"color": "#b48cff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "8% less hip-fire spread",
+				"color": "green"
+			},
+			{
+				"text": "\nOperator path",
+				"color": "#b48cff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:laser_nightstick\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/operator_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/operator_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:inaccuracy",
+					"value": -0.08,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"operator_7": {
+		"title": {
+			"text": "Field Expert",
+			"color": "#b48cff",
+			"bold": false
+		},
+		"description": [
+			{
+				"text": "+5% damage with every gun",
+				"color": "green"
+			},
+			{
+				"text": "\nOperator path",
+				"color": "#b48cff"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/operator_task_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/operator_task_unlocked.png"
+			}
+		},
+		"size": 1.0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"operator_8": {
+		"title": {
+			"text": "Ghost",
+			"color": "#b48cff",
+			"bold": true
+		},
+		"description": [
+			{
+				"text": "+10% damage with every gun\n+15% Armor piercing",
+				"color": "green"
+			},
+			{
+				"text": "\nCapstone · Operator path",
+				"color": "#b48cff"
+			},
+			{
+				"text": "\nOperator capstone.",
+				"color": "gray",
+				"italic": true
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "tacz:attachment",
+				"nbt": "{AttachmentId:\"tacz:muzzle_silencer_knight_qd\"}"
+			}
+		},
+		"frame": {
+			"type": "texture",
+			"data": {
+				"available": "gate:textures/gui/gunslinger/frames/operator_challenge_available.png",
+				"unlocked": "gate:textures/gui/gunslinger/frames/operator_challenge_unlocked.png"
+			}
+		},
+		"size": 1.45,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:bullet_gundamage",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "taa:armor_ignore",
+					"value": 0.15,
 					"operation": "multiply_total"
 				}
 			}
