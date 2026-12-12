@@ -146,7 +146,7 @@
 		}
 		{
 			dependencies: ["7C4474A24A9EF35C"]
-			description: ["&2If you havent already noticed, you are given a nature echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
+			description: ["&2If you havent already noticed, you are given a nature echo. This is a special necklace that allows you to use a random imbued spell. Right-click it to imbue it: no levels needed.&r"]
 			entity_vis_size: 1.0f
 			id: "0AF286964246E0A0"
 			shape: "rsquare"

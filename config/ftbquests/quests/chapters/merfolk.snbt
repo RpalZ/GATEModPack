@@ -113,7 +113,7 @@
 		}
 		{
 			dependencies: ["4632A6E031717E3B"]
-			description: ["&9If you havent already noticed, you are given an aqua echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
+			description: ["&9If you havent already noticed, you are given an aqua echo. This is a special necklace that allows you to use a random imbued spell. Right-click it to imbue it: no levels needed.&r"]
 			entity_vis_size: 1.0f
 			id: "3E32EA47C98F158A"
 			shape: "rsquare"
