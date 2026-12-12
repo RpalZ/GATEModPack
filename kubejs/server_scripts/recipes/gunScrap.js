@@ -78,6 +78,11 @@
   };
 
   ServerEvents.recipes((event) => {
+    // Gun Scrap smelts back into steel (Raya, 12 Dec 2026: "make it so that u can also smelt gun scrap back to steel"):
+    // one scrap, one Mekanism steel ingot, in a furnace or (twice as fast) a blast furnace.
+    event.smelting("mekanism:ingot_steel", "kubejs:gun_scrap").xp(0.5).id("gate:gun_scrap/smelt_steel");
+    event.blasting("mekanism:ingot_steel", "kubejs:gun_scrap").xp(0.5).id("gate:gun_scrap/blast_steel");
+
     Object.keys(GUNS).forEach((type) => {
       GUNS[type].forEach((id) => {
         event
