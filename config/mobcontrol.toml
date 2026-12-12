@@ -832,7 +832,7 @@ type="all"
 [[mob]]
 name="minecraft:pillager"
 [[mob.rule]]
-set.health=[25, 50]
+set.health=[24, 30]
 type="all"
 
 [[mob]]

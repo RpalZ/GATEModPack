@@ -54,11 +54,15 @@
 
   function findNpc(entity) {
     let type = String(entity.type), name = String(entity.getName().getString());
-    for (let i = 0; i < npcs.length; i++) {
-      let m = npcs[i].match || {};
-      if (m.type && m.type !== type) continue;
-      if (m.name && name.indexOf(m.name) !== 0) continue;
-      return npcs[i];
+    // Speakers matched by name first (the Gun Dealer is a villager too), then by type alone.
+    for (let pass = 0; pass < 2; pass++) {
+      for (let i = 0; i < npcs.length; i++) {
+        let m = npcs[i].match || {};
+        if (pass === 0 && !m.name) continue;
+        if (m.type && m.type !== type) continue;
+        if (m.name && name.indexOf(m.name) !== 0) continue;
+        return npcs[i];
+      }
     }
     return null;
   }

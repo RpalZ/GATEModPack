@@ -1,0 +1,412 @@
+{
+  "id": "gun_dealer",
+  "stockPer": "entity",
+  "offers": [
+    {
+      "id": "9mm_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 2
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "stock": 8
+    },
+    {
+      "id": "9mm_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        }
+      ],
+      "stock": 8
+    },
+    {
+      "id": "45acp_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 25,
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        }
+      ],
+      "stock": 8
+    },
+    {
+      "id": "45acp_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 25,
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        }
+      ],
+      "stock": 8
+    },
+    {
+      "id": "12g_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 12,
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ],
+      "stock": 8
+    },
+    {
+      "id": "12g_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 4
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 12,
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ],
+      "stock": 8
+    },
+    {
+      "id": "556x45_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 5
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        }
+      ],
+      "stock": 6,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "556x45_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 6
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        }
+      ],
+      "stock": 6,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "762x39_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 5
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        }
+      ],
+      "stock": 6,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "762x39_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 6
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:ammo",
+          "count": 30,
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        }
+      ],
+      "stock": 6,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "uzi_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 16
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:uzi\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:20,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1
+    },
+    {
+      "id": "uzi_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 20
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:uzi\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:20,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1
+    },
+    {
+      "id": "hk_mp5a5_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 20
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:30,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1
+    },
+    {
+      "id": "hk_mp5a5_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 24
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:30,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1
+    },
+    {
+      "id": "ump45_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 20
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:ump45\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:25,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1
+    },
+    {
+      "id": "ump45_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 24
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:ump45\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:25,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1
+    },
+    {
+      "id": "m870_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 18
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:5,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1
+    },
+    {
+      "id": "m870_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 22
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:5,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1
+    },
+    {
+      "id": "ak47_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 28
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:30,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "ak47_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 32
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:30,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "m4a1_em",
+      "give": [
+        {
+          "item": "minecraft:emerald",
+          "count": 30
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:30,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    },
+    {
+      "id": "m4a1_scrap",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 34
+        }
+      ],
+      "get": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:30,HasBulletInBarrel:1b}"
+        }
+      ],
+      "stock": 1,
+      "if": {
+        "stage": "umvuthi"
+      },
+      "lock": "After Umvuthi"
+    }
+  ]
+}

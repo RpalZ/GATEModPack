@@ -1,0 +1,103 @@
+{
+  "id": "gun_dealer",
+  "match": {
+    "type": "minecraft:villager",
+    "name": "Gun Dealer"
+  },
+  "name": "Gun Dealer",
+  "title": "Rounds and iron for the road",
+  "color": "7A5A2A",
+  "blip": {
+    "sound": "gate:dialogue.plain",
+    "pitch": 0.95,
+    "vary": 0.05
+  },
+  "trade": "gun_dealer",
+  "tradeLine": "Emeralds or scrap, I take both. Scrap's worth more to me than you'd think.",
+  "start": [
+    {
+      "go": "hub"
+    }
+  ],
+  "nodes": {
+    "hub": {
+      "random": [
+        {
+          "say": "Every village needs someone selling rounds. Out here, that's me."
+        },
+        {
+          "say": "Bring me gun scrap. Bandits on the roads carry plenty, and they won't miss it."
+        },
+        {
+          "say": "Rounds for the pistols, the shotguns, the little sprayers. The rifles come later."
+        },
+        {
+          "if": {
+            "race": "human"
+          },
+          "say": "A human! You know what these are for. No speeches needed."
+        },
+        {
+          "if": {
+            "race": [
+              "elf",
+              "vampire",
+              "orc",
+              "merfolk",
+              "dragonborne",
+              "angel",
+              "stormkin",
+              "yeti",
+              "enderian"
+            ]
+          },
+          "say": "Even a mage can pull a trigger. Want to try?"
+        },
+        {
+          "if": {
+            "stage": "umvuthi"
+          },
+          "say": "Heard you put down Umvuthi. I can sell you the real rifles now."
+        },
+        {
+          "if": {
+            "time": "night"
+          },
+          "say": "Night trade costs the same. I'm not a thief, whatever the guards say."
+        }
+      ],
+      "choices": [
+        {
+          "text": "Show me your guns and ammo.",
+          "do": {
+            "trade": true
+          }
+        },
+        {
+          "text": "Where do I find scrap?",
+          "go": "scrap"
+        },
+        {
+          "text": "Goodbye.",
+          "go": "bye",
+          "leave": true
+        }
+      ]
+    },
+    "scrap": {
+      "say": "Bandits on the roads, pillagers in their camps, old chests. Walk the roads and you'll find both bandits and scrap.",
+      "backTo": "hub",
+      "backText": "Thanks."
+    },
+    "bye": {
+      "random": [
+        {
+          "say": "Keep your powder dry."
+        },
+        {
+          "say": "Come back with scrap."
+        }
+      ]
+    }
+  }
+}
