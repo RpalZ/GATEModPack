@@ -110,6 +110,9 @@
   // so the melee goal is taken out every time a guard loads (Moonlight makes Mob.goalSelector public); this script
   // keeps the guard GUARD_RANGE blocks from its target and strafes, like the bandits.
   let GUARD_RANGE = [6, 16];
+  // Aim: 6 degrees of spread plus burst recoil (Raya, 12 Dec 2026, after bandits went from 4 to 9: "same thing with the
+  // guards"; it was 1.5). Set on every load, so guards placed before this change aim the same.
+  let GUARD_SPREAD = 6;
 
   function removeMelee(guard) {
     let goals = [];
@@ -135,10 +138,13 @@
       console.error(`[Gunners] guard melee goal: ${error}`);
     }
     if (!guard.persistentData.getBoolean("gateGunner")) {
-      global.gateMakeGunner(guard, pick(GUARD_GUNS), GUARD_ARMOR, { delay: 12, spread: 1.5, keepDistance: GUARD_RANGE });
-    } else if (!(guard.persistentData.getDouble("gateGunnerMax") > 0)) {
-      guard.persistentData.putDouble("gateGunnerMin", GUARD_RANGE[0]);
-      guard.persistentData.putDouble("gateGunnerMax", GUARD_RANGE[1]);
+      global.gateMakeGunner(guard, pick(GUARD_GUNS), GUARD_ARMOR, { delay: 12, spread: GUARD_SPREAD, keepDistance: GUARD_RANGE });
+    } else {
+      guard.persistentData.putDouble("gateGunnerSpread", GUARD_SPREAD);
+      if (!(guard.persistentData.getDouble("gateGunnerMax") > 0)) {
+        guard.persistentData.putDouble("gateGunnerMin", GUARD_RANGE[0]);
+        guard.persistentData.putDouble("gateGunnerMax", GUARD_RANGE[1]);
+      }
     }
   });
 
