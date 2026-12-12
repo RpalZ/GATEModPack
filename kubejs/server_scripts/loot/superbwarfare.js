@@ -7,8 +7,9 @@ LootJS.modifiers((event) => {
     .removeLoot("superbwarfare:handgun_ammo_box")
     .removeLoot("superbwarfare:heavy_ammo")
     .pool((p) => {
-      p.rolls([1, 5]);
-      p.randomChance(0.03);
+      // Ammo was in 3% of chests and the early game ran dry (Raya, 11 Dec 2026): now about 1 chest in 4.
+      p.rolls([1, 2]);
+      p.randomChance(0.25);
       p.addWeightedLoot(
         [1,2],
         [
@@ -21,6 +22,13 @@ LootJS.modifiers((event) => {
           Item.of('tacz:ammo', 60, '{AmmoId:"tacz:45acp"}').withChance(30)
         ],
       );
+    });
+
+    // Gun Scrap for the village Gun Dealers (Raya, 11 Dec 2026): about 1 chest in 5.
+    event.addLootTypeModifier(LootType.CHEST).pool((p) => {
+      p.randomChance(0.2);
+      p.rolls([1, 4]);
+      p.addLoot("kubejs:gun_scrap");
     });
 
     event.addLootTypeModifier(LootType.CHEST)
