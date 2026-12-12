@@ -251,7 +251,9 @@
       bandit.getAttribute($Attributes.MOVEMENT_SPEED).setBaseValue(0.25);
       bandit.persistentData.putBoolean("gateBandit", true);
       bandit.persistentData.putLong("gateBanditUntil", Date.now() + BANDIT_LIFETIME_MS);
-      global.gateMakeGunner(bandit, pickGun(), BANDIT_ARMOR, { delay: 28, spread: 4, damage: 0.7, keepDistance: [7, 14] });
+      // Aim: 9 degrees of spread, plus recoil in a burst (Raya, 12 Dec 2026: "these npcs are deadly bro. maybe reduce
+      // accuracy a bit"; it was 4).
+      global.gateMakeGunner(bandit, pickGun(), BANDIT_ARMOR, { delay: 28, spread: 9, damage: 0.7, keepDistance: [7, 14] });
     });
     if (bandits.length) player.tell(Text.red("Bandits block the road ahead!"));
     return bandits.length;

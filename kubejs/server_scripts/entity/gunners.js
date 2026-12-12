@@ -16,6 +16,7 @@
   // delay * (1 + shots) / 2, so a burst of 4 rounds costs a longer pause and the damage per minute stays close to
   // single shots (bandit damage was tuned on single shots). Shots per burst by fire mode; shotguns fire one at a time.
   let BURST_GAP = 4;
+  let BURST_RECOIL = 2; // degrees of extra spread per shot already fired in the burst
   let BURSTS = { AUTO: [3, 5], SEMI: [1, 2], SHOTGUN: [1, 1] };
   let SHOTGUNS = { "tacz:m870": 1, "tacz:spas_12": 1, "tacz:db_short": 1, "tacz:aa12": 1 };
 
@@ -144,7 +145,8 @@
   let drawn = {}; // uuid -> true once the gun is drawn this session (TaCZ keeps that only in memory)
 
   // One shot at the target with the mob's TaCZ gun. Returns TaCZ's result ("SUCCESS", "COOL_DOWN"...) or "drawing".
-  global.gateGunnerFire = function (shooter, target) {
+  // extraSpread: degrees added on top of the mob's spread (recoil in a burst).
+  global.gateGunnerFire = function (shooter, target, extraSpread) {
     let gun = shooter.mainHandItem;
     if (!gun || gun.id != "tacz:modern_kinetic_gun") return "no gun";
     let nbt = gun.getOrCreateTag();
@@ -166,7 +168,7 @@
     let dy = target.y + target.getBbHeight() * 0.6 - (shooter.y + shooter.getEyeHeight());
     let dz = target.z - shooter.z;
     let flat = Math.sqrt(dx * dx + dz * dz);
-    let spread = shooter.persistentData.getDouble("gateGunnerSpread");
+    let spread = shooter.persistentData.getDouble("gateGunnerSpread") + (extraSpread || 0);
     let yaw = new $Float(Math.atan2(dz, dx) * DEG - 90 + (Math.random() * 2 - 1) * spread);
     let pitch = new $Float(-Math.atan2(dy, flat) * DEG + (Math.random() * 2 - 1) * spread);
     let result = String(operator.shoot(() => pitch, () => yaw));
@@ -230,7 +232,7 @@
         let pause = Math.round(((mob.persistentData.getInt("gateGunnerDelay") || 10) * (1 + burstShots[uuid])) / 2);
         nextShot[uuid] = server.tickCount + (left > 0 ? BURST_GAP : pause);
         try {
-          global.gateGunnerFire(mob, target);
+          global.gateGunnerFire(mob, target, (burstShots[uuid] - left - 1) * BURST_RECOIL);
         } catch (error) {
           console.error(`[Gunners] ${mob.type}: ${error}`);
         }
