@@ -3,6 +3,22 @@
   "stockPer": "entity",
   "offers": [
     {
+      "id": "scrap_em",
+      "give": [
+        {
+          "item": "kubejs:gun_scrap",
+          "count": 3
+        }
+      ],
+      "get": [
+        {
+          "item": "minecraft:emerald",
+          "count": 1
+        }
+      ],
+      "stock": 16
+    },
+    {
       "id": "9mm_em",
       "give": [
         {

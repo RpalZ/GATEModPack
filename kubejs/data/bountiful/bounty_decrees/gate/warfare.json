@@ -1,0 +1,10 @@
+{
+  "objectives": [
+    "gate_war_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "gate_war_rews",
+    "_all_rews"
+  ]
+}

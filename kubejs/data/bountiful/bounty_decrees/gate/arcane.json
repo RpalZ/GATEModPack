@@ -1,0 +1,10 @@
+{
+  "objectives": [
+    "gate_arcane_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "gate_arcane_rews",
+    "_all_rews"
+  ]
+}
