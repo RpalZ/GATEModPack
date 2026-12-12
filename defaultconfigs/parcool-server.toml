@@ -26,7 +26,7 @@
 		permit_SkyDive = true
 		permit_Slide = true
 		permit_Tap = true
-		permit_Vault = true
+		permit_Vault = false
 		permit_VerticalWallRun = true
 		permit_WallJump = true
 		permit_WallSlide = true
