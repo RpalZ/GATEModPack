@@ -9,8 +9,9 @@
   );
   let COST = 10;
 
-  ItemEvents.rightClicked(ECHOES, (event) => {
+  ItemEvents.rightClicked((event) => {
     let item = event.item;
+    if (ECHOES.indexOf(String(item.id)) < 0) return;
     if (item.nbt && item.nbt.contains("spellAssigned")) return;
     let player = event.player;
     let before = player.experienceLevel;
