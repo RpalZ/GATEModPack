@@ -1,0 +1,88 @@
+{
+  "content": {
+    "gate_war_rew_9mm": {
+      "type": "item",
+      "content": "tacz:ammo",
+      "amount": {
+        "min": 20,
+        "max": 60
+      },
+      "unitWorth": 45,
+      "weightMult": 1.3,
+      "nbt": "{AmmoId:\"tacz:9mm\"}"
+    },
+    "gate_war_rew_45acp": {
+      "type": "item",
+      "content": "tacz:ammo",
+      "amount": {
+        "min": 15,
+        "max": 45
+      },
+      "unitWorth": 60,
+      "nbt": "{AmmoId:\"tacz:45acp\"}"
+    },
+    "gate_war_rew_12g": {
+      "type": "item",
+      "content": "tacz:ammo",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 90,
+      "nbt": "{AmmoId:\"tacz:12g\"}"
+    },
+    "gate_war_rew_556": {
+      "type": "item",
+      "content": "tacz:ammo",
+      "amount": {
+        "min": 15,
+        "max": 45
+      },
+      "unitWorth": 110,
+      "weightMult": 0.5,
+      "nbt": "{AmmoId:\"tacz:556x45\"}",
+      "rarity": "UNCOMMON"
+    },
+    "gate_war_rew_762": {
+      "type": "item",
+      "content": "tacz:ammo",
+      "amount": {
+        "min": 15,
+        "max": 45
+      },
+      "unitWorth": 110,
+      "weightMult": 0.5,
+      "nbt": "{AmmoId:\"tacz:762x39\"}",
+      "rarity": "UNCOMMON"
+    },
+    "gate_war_rew_scrap": {
+      "type": "item",
+      "content": "kubejs:gun_scrap",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 300,
+      "weightMult": 1.2
+    },
+    "gate_war_rew_copper": {
+      "type": "item",
+      "content": "minecraft:copper_ingot",
+      "amount": {
+        "min": 8,
+        "max": 32
+      },
+      "unitWorth": 60
+    },
+    "gate_war_rew_gunpowder": {
+      "type": "item",
+      "content": "minecraft:gunpowder",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 100,
+      "weightMult": 0.8
+    }
+  }
+}

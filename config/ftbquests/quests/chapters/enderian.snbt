@@ -85,7 +85,7 @@
 		}
 		{
 			dependencies: ["429C8953BABD6340"]
-			description: ["&5If you havent already noticed, you are given an ender echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
+			description: ["&5If you havent already noticed, you are given an ender echo. This is a special necklace that allows you to use a random imbued spell. Right-click it to imbue it: no levels needed.&r"]
 			entity_vis_size: 1.0f
 			id: "7840358FA3B8C6EE"
 			shape: "rsquare"

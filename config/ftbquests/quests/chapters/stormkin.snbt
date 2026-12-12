@@ -125,7 +125,7 @@
 		}
 		{
 			dependencies: ["3082533183B9DA39"]
-			description: ["&bIf you havent already noticed, you are given a lightning echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
+			description: ["&bIf you havent already noticed, you are given a lightning echo. This is a special necklace that allows you to use a random imbued spell. Right-click it to imbue it: no levels needed.&r"]
 			entity_vis_size: 1.0f
 			id: "66AAEDE44E555E93"
 			shape: "rsquare"

@@ -33,6 +33,398 @@
       "structure_weights": {
         "abridged:bridge": 3
       }
+    },
+    {
+      "spacing": 22,
+      "separation": 16,
+      "name": "dungeons_arise:minor_structures",
+      "is_disabled": false,
+      "salt": 342415935,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "dungeons_arise:fishing_hut": 1,
+        "dungeons_arise:wishing_well": 1,
+        "dungeons_arise:jungle_tree_house": 1,
+        "dungeons_arise:bathhouse": 2,
+        "dungeons_arise:abandoned_temple": 1,
+        "dungeons_arise:lighthouse": 2
+      }
+    },
+    {
+      "spacing": 20,
+      "separation": 8,
+      "name": "explorify:badlands_pyramids",
+      "is_disabled": false,
+      "salt": 63294721,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:badlands_pyramid": 1
+      }
+    },
+    {
+      "spacing": 25,
+      "separation": 11,
+      "name": "explorify:black_spirals",
+      "is_disabled": false,
+      "salt": 30184232,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:black_spiral": 1
+      }
+    },
+    {
+      "spacing": 20,
+      "separation": 10,
+      "name": "explorify:campsites",
+      "is_disabled": false,
+      "salt": 51363271,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:campsite": 1
+      }
+    },
+    {
+      "spacing": 20,
+      "separation": 10,
+      "name": "explorify:dark_forest_settlements",
+      "is_disabled": false,
+      "salt": 10128856,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:dark_forest_settlement": 1
+      }
+    },
+    {
+      "spacing": 15,
+      "separation": 5,
+      "name": "explorify:desert_shrines",
+      "is_disabled": false,
+      "salt": 89294828,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:desert_shrine": 1
+      }
+    },
+    {
+      "spacing": 15,
+      "separation": 4,
+      "name": "explorify:end_shipwrecks",
+      "is_disabled": false,
+      "salt": 12394461,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:end_shipwreck": 1
+      }
+    },
+    {
+      "spacing": 24,
+      "separation": 18,
+      "name": "explorify:farmsteads",
+      "is_disabled": false,
+      "salt": 70128199,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:farmstead": 1
+      }
+    },
+    {
+      "spacing": 20,
+      "separation": 6,
+      "name": "explorify:guide_posts",
+      "is_disabled": false,
+      "salt": 31205983,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:guide_post_cold": 1,
+        "explorify:guide_post_warm": 1
+      }
+    },
+    {
+      "spacing": 18,
+      "separation": 8,
+      "name": "explorify:mangrove_huts",
+      "is_disabled": false,
+      "salt": 2063493658,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:mangrove_hut": 1
+      }
+    },
+    {
+      "spacing": 30,
+      "separation": 10,
+      "name": "explorify:mausoleums",
+      "is_disabled": false,
+      "salt": 535694654,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:mausoleum": 1
+      }
+    },
+    {
+      "spacing": 30,
+      "separation": 15,
+      "name": "explorify:ruins",
+      "is_disabled": false,
+      "salt": 1428017473,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:ruins": 1
+      }
+    },
+    {
+      "spacing": 20,
+      "separation": 13,
+      "name": "explorify:supply_caches",
+      "is_disabled": false,
+      "salt": 12413523,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:supply_cache/birch": 1,
+        "explorify:supply_cache/dark": 1,
+        "explorify:supply_cache/desert": 1,
+        "explorify:supply_cache/forest": 1,
+        "explorify:supply_cache/jungle": 1,
+        "explorify:supply_cache/mangrove": 1,
+        "explorify:supply_cache/taiga": 1
+      }
+    },
+    {
+      "spacing": 23,
+      "separation": 11,
+      "name": "explorify:taverns",
+      "is_disabled": false,
+      "salt": 15731481,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:tavern": 1
+      }
+    },
+    {
+      "spacing": 30,
+      "separation": 15,
+      "name": "explorify:watchtowers",
+      "is_disabled": false,
+      "salt": 17906333,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "explorify:watchtower/plains": 1,
+        "explorify:watchtower/taiga": 1,
+        "explorify:watchtower/savanna": 1
+      }
+    },
+    {
+      "spacing": 26,
+      "separation": 12,
+      "name": "minecraft:villages",
+      "is_disabled": false,
+      "salt": 10387312,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "minecraft:village_plains": 1,
+        "minecraft:village_desert": 1,
+        "minecraft:village_savanna": 1,
+        "minecraft:village_snowy": 1,
+        "minecraft:village_taiga": 1,
+        "ivp:small_village_desert": 1,
+        "ivp:small_village_plains": 1,
+        "ivp:small_village_savanna": 1,
+        "ivp:small_village_snowy": 1,
+        "ivp:small_village_taiga": 1,
+        "ctov:large/village_beach": 1,
+        "ctov:large/village_christmas": 1,
+        "ctov:large/village_desert": 1,
+        "ctov:large/village_desert_oasis": 1,
+        "ctov:large/village_dark_forest": 1,
+        "ctov:large/village_jungle": 1,
+        "ctov:large/village_jungle_tree": 1,
+        "ctov:large/village_mesa": 1,
+        "ctov:large/village_mesa_fortified": 1,
+        "ctov:large/village_mountain": 1,
+        "ctov:large/village_mountain_alpine": 1,
+        "ctov:large/village_mushroom": 1,
+        "ctov:large/village_plains": 1,
+        "ctov:large/village_plains_fortified": 1,
+        "ctov:large/village_savanna": 1,
+        "ctov:large/village_savanna_na": 1,
+        "ctov:large/village_snowy_igloo": 1,
+        "ctov:large/village_swamp": 1,
+        "ctov:large/village_swamp_fortified": 1,
+        "ctov:large/village_taiga": 1,
+        "ctov:large/village_taiga_fortified": 1,
+        "ctov:medium/village_beach": 1,
+        "ctov:medium/village_christmas": 1,
+        "ctov:medium/village_desert": 1,
+        "ctov:medium/village_desert_oasis": 1,
+        "ctov:medium/village_dark_forest": 1,
+        "ctov:medium/village_jungle": 1,
+        "ctov:medium/village_jungle_tree": 1,
+        "ctov:medium/village_mesa": 1,
+        "ctov:medium/village_mesa_fortified": 1,
+        "ctov:medium/village_mountain": 1,
+        "ctov:medium/village_mountain_alpine": 1,
+        "ctov:medium/village_mushroom": 1,
+        "ctov:medium/village_plains": 1,
+        "ctov:medium/village_plains_fortified": 1,
+        "ctov:medium/village_savanna": 1,
+        "ctov:medium/village_savanna_na": 1,
+        "ctov:medium/village_snowy_igloo": 1,
+        "ctov:medium/village_swamp": 1,
+        "ctov:medium/village_swamp_fortified": 1,
+        "ctov:medium/village_taiga": 1,
+        "ctov:medium/village_taiga_fortified": 1,
+        "ctov:small/village_beach": 1,
+        "ctov:small/village_christmas": 1,
+        "ctov:small/village_desert": 1,
+        "ctov:small/village_desert_oasis": 1,
+        "ctov:small/village_dark_forest": 1,
+        "ctov:small/village_jungle": 1,
+        "ctov:small/village_jungle_tree": 1,
+        "ctov:small/village_mesa": 1,
+        "ctov:small/village_mesa_fortified": 1,
+        "ctov:small/village_mountain": 1,
+        "ctov:small/village_mountain_alpine": 1,
+        "ctov:small/village_mushroom": 1,
+        "ctov:small/village_plains": 1,
+        "ctov:small/village_plains_fortified": 1,
+        "ctov:small/village_savanna": 1,
+        "ctov:small/village_savanna_na": 1,
+        "ctov:small/village_snowy_igloo": 1,
+        "ctov:small/village_swamp": 1,
+        "ctov:small/village_swamp_fortified": 1,
+        "ctov:small/village_taiga": 1,
+        "ctov:small/village_taiga_fortified": 1
+      }
+    },
+    {
+      "spacing": 18,
+      "separation": 10,
+      "name": "terralith:mage",
+      "is_disabled": false,
+      "salt": 2358902,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "terralith:mage_tower": 1,
+        "terralith:mage_complex": 1,
+        "terralith:mage_tower_summer": 1,
+        "terralith:mage_tower_autumn": 1,
+        "terralith:mage_tower_winter": 1,
+        "terralith:mage_tower_spring": 1
+      }
+    },
+    {
+      "spacing": 29,
+      "separation": 11,
+      "name": "terralith:rare_village",
+      "is_disabled": false,
+      "salt": 1798451114,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "terralith:fortified_village": 1,
+        "terralith:fortified_desert_village": 1
+      }
+    },
+    {
+      "spacing": 17,
+      "separation": 9,
+      "name": "terralith:regular",
+      "is_disabled": false,
+      "salt": 2358902,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "terralith:witch_hut": 1,
+        "terralith:desert_outpost": 1,
+        "terralith:valley_lodge": 1,
+        "terralith:glacial_hut": 1,
+        "terralith:igloo": 1
+      }
+    },
+    {
+      "spacing": 11,
+      "separation": 8,
+      "name": "terralith:rubble",
+      "is_disabled": false,
+      "salt": 920145,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "terralith:rubble_forest": 1,
+        "terralith:rubble_taiga": 1,
+        "terralith:rubble_jungle": 1,
+        "terralith:rubble_mesa": 1,
+        "terralith:rubble_mountain": 1,
+        "terralith:rubble_desert": 1
+      }
+    },
+    {
+      "spacing": 20,
+      "separation": 10,
+      "name": "towns_and_towers:other",
+      "is_disabled": false,
+      "salt": 30084234,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "towns_and_towers:mimic_desert": 1,
+        "towns_and_towers:wreckage_ocean": 1
+      }
+    },
+    {
+      "spacing": 28,
+      "separation": 14,
+      "name": "towns_and_towers:towns",
+      "is_disabled": false,
+      "salt": 10587309,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "towns_and_towers:village_badlands": 5,
+        "towns_and_towers:village_beach": 5,
+        "towns_and_towers:village_birch_forest": 5,
+        "towns_and_towers:village_flower_forest": 5,
+        "towns_and_towers:village_forest": 5,
+        "towns_and_towers:village_snowy_slopes": 5,
+        "towns_and_towers:village_jungle": 5,
+        "towns_and_towers:village_meadow": 5,
+        "towns_and_towers:village_mushroom_fields": 5,
+        "towns_and_towers:village_ocean": 2,
+        "towns_and_towers:village_old_growth_taiga": 5,
+        "towns_and_towers:village_grove": 5,
+        "towns_and_towers:village_savanna_plateau": 5,
+        "towns_and_towers:village_sunflower_plains": 5,
+        "towns_and_towers:village_snowy_taiga": 5,
+        "towns_and_towers:village_sparse_jungle": 5,
+        "towns_and_towers:village_swamp": 5,
+        "towns_and_towers:village_wooded_badlands": 5,
+        "towns_and_towers:exclusives/village_mediterranean": 5,
+        "towns_and_towers:exclusives/village_swedish": 5,
+        "towns_and_towers:exclusives/village_tudor": 5,
+        "towns_and_towers:exclusives/village_wandering_trader_camp": 5,
+        "towns_and_towers:exclusives/village_classic": 5,
+        "towns_and_towers:exclusives/village_rustic": 5,
+        "towns_and_towers:exclusives/village_iberian": 5,
+        "towns_and_towers:exclusives/village_nilotic": 5,
+        "towns_and_towers:exclusives/village_piglin": 5
+      }
     }
   ]
 }

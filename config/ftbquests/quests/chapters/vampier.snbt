@@ -129,7 +129,7 @@
 		}
 		{
 			dependencies: ["08124073C05A5A54"]
-			description: ["&4If you havent already noticed, you are given a blood echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
+			description: ["&4If you havent already noticed, you are given a blood echo. This is a special necklace that allows you to use a random imbued spell. Right-click it to imbue it: no levels needed.&r"]
 			entity_vis_size: 1.0f
 			id: "525CCD65EAC44ED0"
 			shape: "rsquare"

@@ -1,0 +1,17 @@
+{
+  "placement": {
+    "type": "structure_gel:grid_placement",
+    "allowed_near_spawn": true,
+    "frequency": 0.88,
+    "offset": 24,
+    "salt": 277049707,
+    "spacing": 26,
+    "structure": "dungeons_enhanced:druid_circle"
+  },
+  "structures": [
+    {
+      "structure": "dungeons_enhanced:druid_circle",
+      "weight": 1
+    }
+  ]
+}

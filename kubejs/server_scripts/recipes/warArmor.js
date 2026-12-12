@@ -39,6 +39,8 @@ ServerEvents.recipes((event) => {
     "pastgt-white", "press-helmet", "press-vest", "warmor-black",
   ].map((p) => "warbornrenewed:" + p));
 
+  // Gun Scrap from breaking a piece down, by frame (a chest frame takes 7 carbide, a helmet 5, boots 4).
+  const SCRAP = { head: 2, chest: 3, legs: 2, feet: 1, backpack: 2, shoulder: 1 };
   let made = 0;
   for (let id of ARMOR) {
     if (!Item.exists(id)) continue;
@@ -48,6 +50,9 @@ ServerEvents.recipes((event) => {
     else if (/ghillie/.test(id)) frame = "ghillie";
     else frame = { head: "head", chest: "chest", legs: "legs", feet: "feet" }[String(Item.of(id).item.getEquipmentSlot().getName())] || "chest";
     event.stonecutting(id, F(frame));
+    // Break it back down into Gun Scrap at a crafting table (Raya, 12 Dec 2026: "make modern armor pieces turn to gun
+    // scrap too"); any plates inside are lost. The ghillie suits are cloth, so they give none.
+    if (SCRAP[frame]) event.shapeless(Item.of("kubejs:gun_scrap", SCRAP[frame]), [id]).id("gate:gun_scrap/" + id.replace(":", "/"));
     made++;
   }
   // the two bandages are worn like armor: cloth and string
@@ -61,5 +66,5 @@ ServerEvents.recipes((event) => {
   event.shaped(FP("polyethylene_plate_level_iii"), ["HHH", "HKH", "HHH"], { H: "mekanism:hdpe_sheet", K: FP("kevlar_plate_level_iiia") });
   event.shaped(FP("ceramic_plate_level_iv"), ["BCB", "CPC", "BCB"], { B: "minecraft:brick", C: CARBIDE, P: FP("steel_plate_level_iii") });
   event.shaped(FP("composite_plate_level_iv"), ["HCH", "CPC", "HCH"], { H: "mekanism:hdpe_sheet", C: CARBIDE, P: FP("polyethylene_plate_level_iii") });
-  console.info("[warArmor] 7 frames, " + made + " armor pieces at the stonecutter, 2 bandages and 5 plates");
+  console.info("[warArmor] 7 frames, " + made + " armor pieces at the stonecutter (and back to Gun Scrap), 2 bandages and 5 plates");
 });

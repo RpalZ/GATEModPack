@@ -80,7 +80,7 @@
 		}
 		{
 			dependencies: ["296B59F4C152F4F7"]
-			description: ["&6If you havent already noticed, you are given a fire echo. This is a special necklace that allows you to use a random imbued spell. However, you do need 10 levels prior to start imbuing.&r"]
+			description: ["&6If you havent already noticed, you are given a fire echo. This is a special necklace that allows you to use a random imbued spell. Right-click it to imbue it: no levels needed.&r"]
 			entity_vis_size: 1.0f
 			id: "29E73F772FC6F42E"
 			shape: "rsquare"

@@ -1,0 +1,17 @@
+{
+  "placement": {
+    "type": "structure_gel:grid_placement",
+    "allowed_near_spawn": true,
+    "frequency": 0.68,
+    "offset": 31,
+    "salt": 688530662,
+    "spacing": 33,
+    "structure": "dungeons_enhanced:stables"
+  },
+  "structures": [
+    {
+      "structure": "dungeons_enhanced:stables",
+      "weight": 1
+    }
+  ]
+}

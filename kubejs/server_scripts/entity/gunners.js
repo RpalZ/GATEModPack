@@ -129,6 +129,44 @@
     return names;
   };
 
+  // Guards' armor is hidden (Raya, 12 Dec 2026: "Can u hide the armor guard villagers wear"): they wear nothing, but keep
+  // the armor and toughness it gave as their own base stats, so they are as tough as before. A new guard counts the NATO
+  // helmet and chestplate (GUARD_ARMOR) plus whatever legs and boots Guard Villagers gave it; an older guard counts what
+  // it wears. Done once per guard; armor a player gives a guard afterwards still shows.
+  let $Attributes = Java.loadClass("net.minecraft.world.entity.ai.attributes.Attributes");
+  let $Guard = Java.loadClass("tallestegg.guardvillagers.entities.Guard");
+  let GUARD_SLOTS = { head: $EquipmentSlot.HEAD, chest: $EquipmentSlot.CHEST, legs: $EquipmentSlot.LEGS, feet: $EquipmentSlot.FEET };
+
+  function sumModifiers(stack, slot, attribute) {
+    let total = 0;
+    let it = stack.getAttributeModifiers(slot).get(attribute).iterator();
+    while (it.hasNext()) total += it.next().getAmount();
+    return total;
+  }
+
+  function hideGuardArmor(guard, isNew) {
+    if (guard.persistentData.getBoolean("gateArmorHidden")) return;
+    let armor = 0, toughness = 0;
+    for (let key in GUARD_SLOTS) {
+      let slot = GUARD_SLOTS[key];
+      let stack = isNew && GUARD_ARMOR[key] && Item.exists(GUARD_ARMOR[key]) ? Item.of(GUARD_ARMOR[key]) : guard.getItemBySlot(slot);
+      if (!stack.isEmpty()) {
+        armor += sumModifiers(stack, slot, $Attributes.ARMOR);
+        toughness += sumModifiers(stack, slot, $Attributes.ARMOR_TOUGHNESS);
+      }
+      // Guard Villagers draws and saves armor from its own guardInventory, so clear it there too.
+      guard.setItemSlot(slot, Item.of("minecraft:air"));
+      if (guard.guardInventory) guard.guardInventory.setItem($Guard.slotToInventoryIndex(slot), Item.of("minecraft:air"));
+    }
+    let a = guard.getAttribute($Attributes.ARMOR);
+    let t = guard.getAttribute($Attributes.ARMOR_TOUGHNESS);
+    if (a) a.setBaseValue(a.getBaseValue() + armor);
+    if (t) t.setBaseValue(t.getBaseValue() + toughness);
+    guard.persistentData.putBoolean("gateArmorHidden", true);
+  }
+
+  global.gateHideGuardArmor = hideGuardArmor;
+
   // Guards: re-equip once, the first time each guard is seen (new villages and old ones).
   EntityEvents.spawned("guardvillagers:guard", (event) => {
     let guard = event.entity;
@@ -137,8 +175,9 @@
     } catch (error) {
       console.error(`[Gunners] guard melee goal: ${error}`);
     }
-    if (!guard.persistentData.getBoolean("gateGunner")) {
-      global.gateMakeGunner(guard, pick(GUARD_GUNS), GUARD_ARMOR, { delay: 12, spread: GUARD_SPREAD, keepDistance: GUARD_RANGE });
+    let isNew = !guard.persistentData.getBoolean("gateGunner");
+    if (isNew) {
+      global.gateMakeGunner(guard, pick(GUARD_GUNS), {}, { delay: 12, spread: GUARD_SPREAD, keepDistance: GUARD_RANGE });
     } else {
       guard.persistentData.putDouble("gateGunnerSpread", GUARD_SPREAD);
       if (!(guard.persistentData.getDouble("gateGunnerMax") > 0)) {
@@ -146,6 +185,15 @@
         guard.persistentData.putDouble("gateGunnerMax", GUARD_RANGE[1]);
       }
     }
+    // A tick later: Guard Villagers hands out its own armor while the guard is still being set up.
+    event.server.scheduleInTicks(2, () => {
+      if (!guard.isAlive()) return;
+      try {
+        hideGuardArmor(guard, isNew);
+      } catch (error) {
+        console.error(`[Gunners] hide guard armor: ${error}`);
+      }
+    });
   });
 
   let drawn = {}; // uuid -> true once the gun is drawn this session (TaCZ keeps that only in memory)
