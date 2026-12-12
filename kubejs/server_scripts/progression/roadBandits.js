@@ -1,6 +1,8 @@
 // Bandits along the roads (Raya, 11 Dec 2026: "bandits to spawn along the road. they can only spawn if the player is
-// following along the road"). RoadWeaver builds the roads and answers "is this spot on a road" (RoadPositionQuery);
-// the road blocks under the player are a fallback.
+// following along the road"). RoadWeaver builds the roads and answers "is this spot on a road" (RoadPositionQuery).
+// That answer comes from RoadWeaver's own map of every road it laid (position and width), so it covers every road type
+// (Raya, 12 Dec 2026: "there are multiple types of roads"): stone streets, mud and nether roads, the per-biome natural
+// roads (grass, sand, snow...), bridges and, if turned on, highways. The road blocks under the player are a fallback.
 // A player who keeps walking a road for ROAD_BLOCKS blocks may be ambushed ahead by 2-3 bandits with guns. Never near a
 // village, never more often than COOLDOWN. Bandits are Easy NPC humans (real player skins, so TaCZ's gun pose shows; Raya:
 // "the gun animation dont work on them bandits" as pillagers). Easy NPC only picks the target; entity/gunners.js keeps
@@ -9,6 +11,7 @@
 // Bandits drop Gun Scrap for the village Gun Dealer; every pillager or vindicator has a chance to drop some too.
 (function initializeRoadBandits() {
   let $Attributes = Java.loadClass("net.minecraft.world.entity.ai.attributes.Attributes");
+  let $BlockPos = Java.loadClass("net.minecraft.core.BlockPos");
   let CHECK_TICKS = 40;
   let ROAD_BLOCKS = 100; // blocks walked along a road before an ambush can happen
   let MIN_STREAK = 6; // checks on the road (12 s)
@@ -113,11 +116,64 @@
     let ground = level.getBlock(x, y - 1, z);
     if (!ground.blockState.isSolid()) return null;
     if (!level.getBlock(x, y, z).blockState.isAir() || !level.getBlock(x, y + 1, z).blockState.isAir()) return null;
-    return { x: x + 0.5, y: y, z: z + 0.5, road: roadKind(ground.id) > 0 };
+    let road = roadKind(ground.id) > 0;
+    try {
+      if (!road && $RoadQuery) road = roadColumn(level, x, z);
+    } catch (error) {}
+    return { x: x + 0.5, y: y, z: z + 0.5, road: road };
+  }
+
+  // On a RoadWeaver road at this column (the road can sit a block or two off the height map: paths, slabs, bridges).
+  function roadColumn(level, x, z) {
+    let y = level.getHeight("motion_blocking_no_leaves", x, z);
+    for (let dy = -2; dy <= 1; dy++) if ($RoadQuery.isOnRoad(level, new $BlockPos(x, y + dy, z))) return true;
+    return false;
+  }
+
+  // Follow the road ahead of the player: three hops of 7-9 blocks, each to the road spot that keeps going the most in
+  // the walking direction, so bandits stand on the road around bends too. null without RoadWeaver's lookup.
+  function roadAhead(player, dirX, dirZ) {
+    if (!$RoadQuery) return null;
+    let level = player.level;
+    let cx = Math.floor(player.x), cz = Math.floor(player.z);
+    for (let hop = 0; hop < 3; hop++) {
+      let best = null, bestDot = 0.3;
+      for (let k = 0; k < 24; k++) {
+        let angle = (k / 24) * 6.283185307179586;
+        for (let r = 7; r <= 9; r++) {
+          let x = Math.round(cx + Math.cos(angle) * r), z = Math.round(cz + Math.sin(angle) * r);
+          let dot = ((x - cx) * dirX + (z - cz) * dirZ) / r;
+          if (dot <= bestDot || !roadColumn(level, x, z)) continue;
+          best = [x, z];
+          bestDot = dot;
+        }
+      }
+      if (!best) return null;
+      let len = Math.sqrt((best[0] - cx) * (best[0] - cx) + (best[1] - cz) * (best[1] - cz));
+      dirX = (best[0] - cx) / len;
+      dirZ = (best[1] - cz) / len;
+      cx = best[0];
+      cz = best[1];
+    }
+    for (let r = 0; r <= 2; r++) {
+      for (let dx = -r; dx <= r; dx++) {
+        for (let dz = -r; dz <= r; dz++) {
+          let spot = surfaceAt(level, cx + dx, cz + dz);
+          if (spot && spot.road) return spot;
+        }
+      }
+    }
+    return null;
   }
 
   // A spot ahead of the player, on the road if one is found there.
   function ambushSpot(player, dirX, dirZ) {
+    try {
+      let spot = roadAhead(player, dirX, dirZ);
+      if (spot) return spot;
+    } catch (error) {
+      console.error(`[RoadBandits] road ahead: ${error}`);
+    }
     let level = player.level;
     let fallback = null;
     for (let distance = 30; distance >= 20; distance -= 5) {
