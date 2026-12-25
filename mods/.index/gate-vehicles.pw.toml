@@ -1,0 +1,21 @@
+filename = 'gatevehicles-0.1.0.jar'
+name = 'GATE Vehicles'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'gatevehicles-0.1.0.jar'
+
+[download]
+hash = '40905acc0f48ba249d553f9c1c8f9e1fba946065'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10600094
+project-id = 1903142
+
+[[x-prismlauncher-dependencies]]
+addonId = '1218165'
+type = 'REQUIRED'
