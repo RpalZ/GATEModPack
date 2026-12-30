@@ -242,6 +242,14 @@ key_gui.xaero_map_zoom_in:key.keyboard.unknown:NONE
 key_gui.xaero_map_zoom_out:key.keyboard.unknown:NONE
 key_gui.xaero_quick_confirm:key.keyboard.right.shift:NONE
 key_gui.xaero_toggle_dimension:key.keyboard.unknown:NONE
+key_key.gatecore.plane_aim:key.keyboard.f6:NONE
+key_key.gatecore.track:key.keyboard.f8:NONE
+key_key.gatecore.radar_range:key.keyboard.f9:NONE
+key_key.gatecore.extinguish:key.keyboard.f10:NONE
+key_key.gatecore.flaps:key.keyboard.home:NONE
+key_key.gatecore.boost:key.keyboard.insert:NONE
+key_key.gatecore.eject:key.keyboard.end:NONE
+key_key.gatecore.airbrake:key.keyboard.right.control:NONE
 key_key.superbwarfare.reload:key.keyboard.r:NONE
 key_key.superbwarfare.fire_mode:key.keyboard.n:NONE
 key_key.superbwarfare.sensitivity_increase:key.keyboard.page.up:NONE
